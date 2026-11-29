@@ -1,0 +1,44 @@
+name: Field report extraction
+on:
+  workflow_dispatch:
+    inputs:
+      discover:
+        description: Search the known Supertransporte folders for reports without a URL first
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/field_reports.py'
+      - 'research/field_reports.csv'
+      - '.github/workflows/field-reports.yml'
+permissions:
+  contents: write
+concurrency:
+  group: fluvial-research-main
+  cancel-in-progress: false
+jobs:
+  extract:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install PDF dependencies
+        run: python -m pip install pdfplumber==0.11.10
+      - name: Discover missing report URLs
+        if: github.event_name == 'push' || inputs.discover == true
+        run: python scripts/field_reports.py discover
+      - name: Download reports temporarily and parse
+        run: python scripts/field_reports.py parse
+      - name: Commit derived registers only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add research/field_reports.csv research/field/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Update field report registers"
+          git pull --rebase origin main
+          git push origin HEAD:main
