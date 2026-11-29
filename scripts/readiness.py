@@ -1,0 +1,133 @@
+"""Combine departure data with landing evidence per candidate route and assign a GTFS readiness tier.
+
+Inputs: research/generated/candidate_routes.csv, research/field/candidate_stop_evidence.csv,
+research/field/candidate_route_evidence.csv, research/osm/endpoint_osm_summary.csv.
+Outputs (research/readiness/):
+  route_readiness.csv    one row per candidate route
+  network_readiness.csv  routes and weekly departures per network and tier
+
+Endpoint location (best available, in this order):
+  registered_site      nearest registered infrastructure point within 250 m and active
+  osm_landing          OSM pier / terminal / slipway / dock / harbour / mooring within 500 m
+  osm_place_on_bank    name-matched OSM place moved to the nearest water edge or river centreline
+  registered_site_weak registered point within 1 km but beyond 250 m or not active
+  osm_landing_weak     OSM landing feature 500–1500 m away
+  none
+Departures:
+  clean   single time or clean list of times, daily or explicit days
+  review  two-token rows (departures or window?), operational text, ordering or day text to interpret
+Tiers (research priorities, not publication approval):
+  T1 clean departures and both endpoints registered_site / osm_landing
+  T2 clean departures, both endpoints located, at least one only as osm_place_on_bank
+  T3 review departures with both endpoints located, or clean departures with a weak endpoint
+  T4 an endpoint without location, or review departures with a weak endpoint
+All tiers still need: current operation, sailing durations, direction/return trips and intermediate stops.
+"""
+import csv
+from collections import defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+GEN, FIELD, OSM, OUT = (ROOT / "research" / d for d in ("generated", "field", "osm", "readiness"))
+STRONG = {"registered_site", "osm_landing"}
+LOCATED = STRONG | {"osm_place_on_bank"}
+
+
+def read(path):
+    if not path.exists():
+        return []
+    with open(path, encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def write(path, rows, fields):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore", lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+
+
+def endpoint_location(stop, osm):
+    src = (osm or {}).get("suggested_source", "")
+    if stop and stop["within_250m"] == "True" and stop["site_status"].lower().startswith("activ"):
+        return "registered_site", stop["site_name"]
+    if src == "osm_landing_within_500m":
+        return "osm_landing", osm.get("best_landing_name") or osm.get("best_landing_kind")
+    if src.startswith("osm_named_place_") and src != "osm_named_place_centre":
+        return "osm_place_on_bank", osm.get("best_place_name")
+    if stop:
+        return "registered_site_weak", stop["site_name"]
+    if src == "osm_landing_500_1500m":
+        return "osm_landing_weak", osm.get("best_landing_name") or osm.get("best_landing_kind")
+    return "none", ""
+
+
+def main():
+    routes = read(GEN / "candidate_routes.csv")
+    stops = {(s["route_id"], s["geometry_endpoint"]): s for s in read(FIELD / "candidate_stop_evidence.csv")
+             if s["rank"] == "1"}
+    field = {r["route_id"]: r for r in read(FIELD / "candidate_route_evidence.csv")}
+    osm = {(o["route_id"], o["geometry_endpoint"]): o for o in read(OSM / "endpoint_osm_summary.csv")}
+
+    rows = []
+    for r in routes:
+        rid = r["route_id"]
+        tokens = [t for t in r["departure_tokens"].split("|") if t]
+        days = [d for d in r["service_days"].split("|") if d]
+        clean = r["time_status"] in ("single_time", "time_list") and r["day_status"] in ("daily", "explicit_days")
+        locs = {}
+        for end, key in (("geometry_start", "start"), ("geometry_end", "end")):
+            locs[key] = endpoint_location(stops.get((rid, end)), osm.get((rid, end)))
+        classes = {locs["start"][0], locs["end"][0]}
+        if classes <= STRONG:
+            location = "both_located"
+        elif classes <= LOCATED:
+            location = "approximate"
+        elif "none" in classes:
+            location = "missing"
+        else:
+            location = "weak"
+        if clean and location == "both_located":
+            tier = "T1"
+        elif clean and location == "approximate":
+            tier = "T2"
+        elif (not clean and location in ("both_located", "approximate")) or (clean and location == "weak"):
+            tier = "T3"
+        else:
+            tier = "T4"
+        fflags = field.get(rid, {}).get("flags", "")
+        rows.append(dict(
+            route_id=rid, network=r["network"], operator=r["operator"], origin=r["origin"],
+            destination=r["destination"], priority=r["priority"], timetable=r["timetable"],
+            departures=len(tokens), first_departure=min(tokens) if tokens else "",
+            last_departure=max(tokens) if tokens else "", service_days="|".join(days),
+            departures_per_week=len(tokens) * len(days) if days else "",
+            departure_quality="clean" if clean else "review", time_status=r["time_status"],
+            day_status=r["day_status"],
+            start_location=locs["start"][0], start_place=locs["start"][1],
+            end_location=locs["end"][0], end_place=locs["end"][1], location=location,
+            field_informal_endpoint="1" if "field_informal" in fflags else "",
+            municipality_informal="1" if "municipality_informal" in fflags else "",
+            tier=tier))
+    rows.sort(key=lambda x: (x["tier"], x["network"], -int(x["departures_per_week"] or 0)))
+    write(OUT / "route_readiness.csv", rows, list(rows[0].keys()))
+
+    agg = defaultdict(lambda: defaultdict(int))
+    for x in rows:
+        a = agg[x["network"]]
+        a["routes"] += 1
+        a[x["tier"] + "_routes"] += 1
+        a[x["tier"] + "_departures_per_week"] += int(x["departures_per_week"] or 0)
+        a["departures_per_week"] += int(x["departures_per_week"] or 0)
+    tiers = ["T1", "T2", "T3", "T4"]
+    net = [dict(network=n, **{k: a.get(k, 0) for k in ["routes", "departures_per_week"]
+                              + [f"{t}_routes" for t in tiers] + [f"{t}_departures_per_week" for t in tiers]})
+           for n, a in agg.items()]
+    net.sort(key=lambda x: (-(x["T1_departures_per_week"] + x["T2_departures_per_week"]), -x["routes"]))
+    write(OUT / "network_readiness.csv", net, list(net[0].keys()))
+    print({t: sum(1 for x in rows if x["tier"] == t) for t in tiers})
+
+
+if __name__ == "__main__":
+    main()

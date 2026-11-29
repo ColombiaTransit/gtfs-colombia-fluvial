@@ -12,6 +12,7 @@ on:
     branches: [main]
     paths:
       - 'scripts/osm_landings.py'
+      - 'scripts/readiness.py'
       - '.github/workflows/osm-landings.yml'
 permissions:
   contents: write
@@ -31,12 +32,14 @@ jobs:
         env:
           OVERPASS_URL: ${{ secrets.OVERPASS_URL || vars.OVERPASS_URL }}
         run: python scripts/osm_landings.py ${{ inputs.all_endpoints && '--all' || '' }}
-      - name: Commit OSM candidate registers only
+      - name: Combine departures and landing evidence
+        run: python scripts/readiness.py
+      - name: Commit OSM candidate and readiness registers only
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add research/osm/
+          git add research/osm/ research/readiness/
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Update OSM landing candidates"
+          git commit -m "Update OSM landing candidates and route readiness"
           git pull --rebase origin main
           git push origin HEAD:main
