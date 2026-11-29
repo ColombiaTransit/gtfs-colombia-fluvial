@@ -284,8 +284,13 @@ def parse_pdf(path, report):
                         vessel = r[2] if len(r) > 3 else ""
                         zone = r[-1]
                         if node1 or node2:
+                            # Some source tables list only one node (e.g. Istmina, Chocó). Keep the source as is;
+                            # the report municipality is only suggested as the probable other end.
+                            single = not (node1 and node2)
                             routes.append(dict(report_id=rid, department=dept, municipality=muni["municipality"],
-                                               node_1=node1, node_2=node2, vessel=vessel, operating_zone=zone, page=pno))
+                                               node_1=node1, node_2=node2, vessel=vessel, operating_zone=zone,
+                                               single_node_in_source="1" if single else "",
+                                               probable_other_node=muni["municipality"] if single else "", page=pno))
                 else:
                     last_table_kind = "other"
     close_sub()
@@ -381,7 +386,7 @@ def parse(paths=None):
               "caption", "margin", "informal", "page"])
     write_csv(OUT / "operators.csv", allo, ["report_id", "department", "municipality", "operator", "page"])
     write_csv(OUT / "authorized_routes.csv", allr, ["report_id", "department", "municipality", "node_1", "node_2",
-              "vessel", "operating_zone", "page"])
+              "vessel", "operating_zone", "single_node_in_source", "probable_other_node", "page"])
     write_csv(OUT / "landing_infra_matches.csv", matches, ["report_id", "municipality", "section", "landing_title",
               "infra_objectid", "infra_name", "infra_status", "infra_margin", "lat", "lon", "score"])
     if not paths:
