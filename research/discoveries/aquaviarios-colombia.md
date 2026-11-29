@@ -56,3 +56,7 @@ Recorded 2026-11-24 from a user-supplied Supertransporte route popup. Matches th
 - Timetable and frequency: blank in the stored source
 
 The supplied NIT matches the identifier in the earlier user-supplied Córdoba popup; it is not reproduced in the public repository. The department and municipality are registration attributes, not necessarily the route origin. This is not an additional route or proof of current scheduled operation. Keep separate from the regular passenger registration Cartagena–Calamar attributed to Transportes del Mar SAS.
+
+## Identity: TAQSAS (recorded 2026-11-29)
+
+The MinTransporte *aviso único* of 18 June 2026 names the company "Transportes Aquaviarios de Colombia S.A.S. - TAQSAS", headquartered in Barranquilla, with two vessels. TAQSAS is therefore the same operator as the six tourism registrations above and as the external schedule leads EXT03/EXT04 (TAQ SAS, Leticia – San Juan de Atacuary). The 2026 request (filed 2 June 2026) extends its *servicio especial* operating zone to Caribbean ciénagas in Magdalena, Atlántico, Bolívar, La Guajira, Córdoba and Sucre; it does not cover Leticia. The aviso is not an authorization and contains no timetable. See `research/mintransporte_notices.csv` (notice 14) and `research/operation_evidence.csv` (OE05).
