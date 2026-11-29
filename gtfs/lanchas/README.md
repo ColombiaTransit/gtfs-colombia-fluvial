@@ -1,6 +1,6 @@
 # Lancha-feeds (statisch)
 
-Bijgewerkte versies van drie lancha-feeds en de planchón-feed, plus een nieuwe feed Leticia – Puerto Nariño. De eerste vier komen uit ColombiaInfo (planner.colombiainfo.org, 2022). De oorspronkelijke feeds waren verlopen (calendar tot 31-12-2025).
+Bijgewerkte versies van drie lancha-feeds en de planchón-feed, plus nieuwe feeds Leticia – Puerto Nariño en Barrancabermeja. De eerste vier komen uit ColombiaInfo (planner.colombiainfo.org, 2022). De oorspronkelijke feeds waren verlopen (calendar tot 31-12-2025).
 
 **Geldigheid:** 1 december 2026 t/m 31 december 2027 · feed_version `2026-11-29`
 
@@ -46,6 +46,32 @@ Nieuwe feed, niet uit ColombiaInfo. Expreso fluvial (chalupa) Leticia – Puerto
 - **Niet gemodelleerd:** verstoringen bij laagwater (ongeveer aug–okt) en stops onderweg (Macedonia, Mocagua, Amacayacu).
 - Script: `build_leticia.py` (leest `data/processed/supertransporte/`).
 
+## Lancha_Barrancabermeja.gtfs.zip (fluviaal)
+Nieuwe feed: de chalupa's van en naar Barrancabermeja op de Magdalena (Magdalena Medio). Het is de eerste feed voor de Magdalena-corridor.
+- **Inhoud:** 15 routes, 41 dagelijkse ritten, 11 haltes.
+- **Agencies:** Cootransfluviales, Transportadora San Pablo Ltda. en Cootragam.
+- **Tijden:** de vergunde dienstregeling per route uit de Supertransporte-routelaag. De laag heeft geen datum; de tijden zijn niet met een actuele bron vergeleken. Op de website van Cootransfluviales staan geen vertrektijden.
+- **Richtingen:** de tijden zijn vertrektijden vanaf de eerste plaats van de vergunning.
+  - Voor heen-en-terugroutes geeft de laag maar één reeks tijden. Er is **geen terugrit verzonnen**.
+  - Richting Barrancabermeja staan alleen de ritten die een eigen vergunning met tijden hebben: Cantagallo, Puerto Wilches, Cerro de Burgos/Simití (Cootragam) en Gamarra (Cootragam).
+  - Vanuit Puerto Berrío, El Banco, Magangué en San Rafael ontbreekt de terugweg dus.
+- **Vaartijd:** **aangenomen** 40 km/u over de routelijn, afgerond op 5 minuten. Bijvoorbeeld Barrancabermeja – San Pablo 1 u 15, – El Banco 6 u 25, – Magangué ongeveer 10 u. Er zijn geen tussenstops gemodelleerd.
+- **Haltes:**
+  - Terminal fluvial Yuma, met een nieuwe drijvende steiger sinds 2024. Voor de route van Transportadora San Pablo begint de routelijn 1,3 km verderop; die rit is toch aan Yuma gekoppeld.
+  - Overige haltes zijn geregistreerde aanlegplaatsen van Supertransporte of aanlegplaatsen uit OSM.
+  - San Rafael de Chucurí ligt bij benadering: de plaatsnaam op de rivier.
+  - Simití wordt bediend via de haven van Cerro de Burgos.
+- **Shapes:** de routelijnen uit de laag, grof (tot ~8 km tussen punten).
+- **Laagwater:** niet als reden genomen dat er niet gevaren wordt; er zijn geen ritten weggelaten.
+- **Bekende kanttekeningen:**
+  - De steiger (boya) van Puerto Wilches is in februari 2025 gezonken; herstel is niet bevestigd.
+  - De terminal van Magangué is sinds 2021 dicht; daar wordt van informele punten gevaren.
+- **Niet opgenomen:**
+  - Cootraimag Magangué – Barrancabermeja (om de dag, onduidelijk welke dagen).
+  - Gamarra – Cerro Burgos (Cootragam), opgeschort sinds september 2026.
+  - Geen tarieven.
+- Script: `build_barrancabermeja.py` (leest `data/processed/supertransporte/`, `research/generated/candidate_routes.csv`).
+
 ## Bronnen
 - Supertransporte, Caracterización Córdoba (https://www.supertransporte.gov.co/documentos/2022/Julio/Puertos_05/13.Cordoba.pdf); El Heraldo (2017, 2019) over werking en aantallen planchones; OpenStreetMap (© OSM-bijdragers, ODbL)
 - geckoroutes.com Cartagena–Isla Grande (bijgewerkt 1 nov 2025); ferryscanner.com (2026)
@@ -53,5 +79,6 @@ Nieuwe feed, niet uit ColombiaInfo. Expreso fluvial (chalupa) Leticia – Puerto
 - Parques Nacionales / Infobae / parquetayrona.org over sluitingen en heropening Tayrona (2026)
 
 - Supertransporte, brief 22 juli 2026 over de route Puerto Nariño – Leticia (https://www.supertransporte.gov.co/documentos/2026/Septiembre/DPPP_01/20266300465041.pdf); getmyboat.com (Leticia – Puerto Nariño, 2026); Supertransporte-routelaag en infraestructura no concesionada (data/processed)
+- Supertransporte-routelaag rutas_fluvial_pasajeros (vergunde tijden Magdalena Medio); cootransfluviales.com (kantooruren Terminal Yuma, geen dienstregeling); Vanguardia (2024, muelle flotante Yuma; 2025, boya Puerto Wilches)
 
 `enrich.py` is het script waarmee de drie lancha-feeds uit de originelen zijn gebouwd.

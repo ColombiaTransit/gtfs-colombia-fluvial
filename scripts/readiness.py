@@ -33,10 +33,11 @@ ROOT = Path(__file__).resolve().parents[1]
 GEN, FIELD, OSM, OUT = (ROOT / "research" / d for d in ("generated", "field", "osm", "readiness"))
 EVIDENCE = ROOT / "research" / "operation_evidence.csv"
 STRONG = {"registered_site", "osm_landing"}
-# most severe first; used for operation_hint
-EFFECT_ORDER = ["suspended", "disrupted_low_water", "landing_disrupted", "landing_informal", "informal_history",
+# most severe first; used for operation_hint. Low water is listed last: it is seasonal and
+# not taken as a reason that a route is not running.
+EFFECT_ORDER = ["suspended", "landing_disrupted", "landing_informal", "informal_history",
                 "landing_planned", "operating_2026", "permit_activity_2026", "schedule_2026", "operating_2025",
-                "schedule_historical"]
+                "schedule_historical", "disrupted_low_water"]
 
 
 def norm(s):
