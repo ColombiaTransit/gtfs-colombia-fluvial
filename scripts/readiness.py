@@ -24,12 +24,41 @@ Tiers (research priorities, not publication approval):
 All tiers still need: current operation, sailing durations, direction/return trips and intermediate stops.
 """
 import csv
+import re
+import unicodedata
 from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 GEN, FIELD, OSM, OUT = (ROOT / "research" / d for d in ("generated", "field", "osm", "readiness"))
+EVIDENCE = ROOT / "research" / "operation_evidence.csv"
 STRONG = {"registered_site", "osm_landing"}
+# most severe first; used for operation_hint
+EFFECT_ORDER = ["suspended", "disrupted_low_water", "landing_disrupted", "landing_informal", "informal_history",
+                "landing_planned", "permit_activity_2026", "schedule_2026"]
+
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", s)).strip()
+
+
+def evidence_for(route, evidence):
+    """Evidence rows matching a route: operator substring and/or place in origin/destination.
+    Places match as whole words. When both are given, both must match. National-scope rows are not
+    attached to routes. Low-confidence rows are listed in operation_evidence but not used for operation_hint."""
+    op, places = norm(route["operator"]), norm(route["origin"] + " | " + route["destination"])
+    hits = []
+    for e in evidence:
+        if e["scope"] == "national":
+            continue
+        mo = norm(e["match_operator"])
+        mp = [norm(x) for x in e["match_place"].split("|") if x.strip()]
+        ok_op = bool(mo) and mo in op
+        ok_pl = bool(mp) and any(re.search(rf"\b{re.escape(x)}\b", places) for x in mp)
+        if (mo and mp and ok_op and ok_pl) or (mo and not mp and ok_op) or (mp and not mo and ok_pl):
+            hits.append(e)
+    return hits
 LOCATED = STRONG | {"osm_place_on_bank"}
 
 
@@ -69,6 +98,7 @@ def main():
              if s["rank"] == "1"}
     field = {r["route_id"]: r for r in read(FIELD / "candidate_route_evidence.csv")}
     osm = {(o["route_id"], o["geometry_endpoint"]): o for o in read(OSM / "endpoint_osm_summary.csv")}
+    evidence = read(EVIDENCE)
 
     rows = []
     for r in routes:
@@ -97,6 +127,10 @@ def main():
         else:
             tier = "T4"
         fflags = field.get(rid, {}).get("flags", "")
+        ev = evidence_for(r, evidence)
+        effects = [e["effect"] for e in ev]
+        strong = [e["effect"] for e in ev if e.get("confidence") != "low"]
+        hint = next((x for x in EFFECT_ORDER if x in strong), "")
         rows.append(dict(
             route_id=rid, network=r["network"], operator=r["operator"], origin=r["origin"],
             destination=r["destination"], priority=r["priority"], timetable=r["timetable"],
@@ -109,7 +143,8 @@ def main():
             end_location=locs["end"][0], end_place=locs["end"][1], location=location,
             field_informal_endpoint="1" if "field_informal" in fflags else "",
             municipality_informal="1" if "municipality_informal" in fflags else "",
-            tier=tier))
+            operation_evidence="|".join(f'{e["evidence_id"]}:{e["effect"]}' for e in ev),
+            operation_hint=hint, tier=tier))
     rows.sort(key=lambda x: (x["tier"], x["network"], -int(x["departures_per_week"] or 0)))
     write(OUT / "route_readiness.csv", rows, list(rows[0].keys()))
 

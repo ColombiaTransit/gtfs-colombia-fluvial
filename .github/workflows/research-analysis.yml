@@ -13,6 +13,8 @@ on:
       - 'scripts/details.py'
       - 'scripts/select_candidates.py'
       - 'research/external_schedule_leads.csv'
+      - 'research/operation_evidence.csv'
+      - 'scripts/readiness.py'
       - 'scripts/refresh.py'
       - '.github/workflows/research-analysis.yml'
       - 'data/processed/supertransporte/**'
