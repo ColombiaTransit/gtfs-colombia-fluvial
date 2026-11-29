@@ -4,7 +4,7 @@ Statische GTFS-feeds voor boten in Colombia: drie maritieme lancha-diensten, twe
 
 **Geldigheid:** alle feeds 1 december 2026 t/m 31 december 2027 · `feed_version` `2026-11-29` · tijdzone `America/Bogota` · route_type 4 (veerboot).
 
-> ⚠️ **Voorlopig.** De feeds zijn nog niet door de MobilityData GTFS-validator gehaald. Een eigen controle (unieke id's, verwijzingen tussen bestanden, tijdsvolgorde, shape-eindpunten bij haltes) gaf geen fouten. Geen enkele dienstregeling komt rechtstreeks van een vervoerder. Boten vertrekken in de praktijk vaak pas als ze vol zijn.
+> ⚠️ **Validatie:** elke wijziging in `gtfs/` wordt door de MobilityData GTFS-validator gehaald (workflow `gtfs-validate-release.yml`). Daarnaast is er een eigen controle (unieke id's, verwijzingen tussen bestanden, tijdsvolgorde, shape-eindpunten bij haltes). Geen enkele dienstregeling komt rechtstreeks van een vervoerder. Boten vertrekken in de praktijk vaak pas als ze vol zijn.
 
 ## Overzicht
 
@@ -30,6 +30,13 @@ Alle scripts met `python3 -I`, vanuit de root van de repo.
 | Leticia – Puerto Nariño | `build_leticia.py <out_zip>` | `data/processed/supertransporte/` |
 | Barrancabermeja | `build_barrancabermeja.py <out_zip>` | `data/processed/supertransporte/`, `research/generated/candidate_routes.csv` |
 
+## Validatie en releases
+
+De workflow `.github/workflows/gtfs-validate-release.yml` haalt de nieuwste MobilityData GTFS-validator op en valideert alle zips in deze map met `scripts/validate_gtfs.py`.
+- **Pull request:** alleen validatie. De samenvatting staat op de jobpagina; de volledige rapporten (report.html per feed) staan bij de run als artifact `gtfs-validation`.
+- **Push naar main of handmatig starten:** als geen enkele feed een ERROR heeft, publiceert de workflow een release `gtfs-<datum>-<run>` met alle zips, de validatierapporten en de samenvatting. Waarschuwingen houden een release niet tegen.
+- Heeft één feed een ERROR, dan komt er geen release.
+
 ## Afspraken
 
 - **Bronnen per feed** staan hieronder; elke aanname is **vet** als aanname gemarkeerd.
@@ -41,7 +48,7 @@ Alle scripts met `python3 -I`, vanuit de root van de repo.
 
 ## Open punten
 
-- Validatie met de MobilityData GTFS-validator.
+- Waarschuwingen uit de validator nalopen.
 - Barrancabermeja: terugritten uit Puerto Berrío, El Banco, Magangué en San Rafael; actuele vertrektijden (bijv. via een derecho de petición); tussenstops.
 - Leticia – Puerto Nariño: tarief, en of de terugvaart korter duurt.
 - Tayrona: sluitingsdata 2027 bevestigen zodra Parques Nacionales ze aankondigt.
