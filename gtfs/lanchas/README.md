@@ -1,6 +1,6 @@
 # Lancha-feeds (statisch)
 
-Bijgewerkte versies van drie lancha-feeds en de planchón-feed van ColombiaInfo (planner.colombiainfo.org, 2022). De oorspronkelijke feeds waren verlopen (calendar tot 31-12-2025).
+Bijgewerkte versies van drie lancha-feeds en de planchón-feed, plus een nieuwe feed Leticia – Puerto Nariño. De eerste vier komen uit ColombiaInfo (planner.colombiainfo.org, 2022). De oorspronkelijke feeds waren verlopen (calendar tot 31-12-2025).
 
 **Geldigheid:** 1 december 2026 t/m 31 december 2027 · feed_version `2026-11-29`
 
@@ -34,10 +34,24 @@ Planchones zijn houten kabelponten zonder motor die de río Sinú in Montería o
 - Niet gemodelleerd: Businú (rivierbus Rancho Grande – Calle 22 – Centro Verde, start aangekondigd voor de eerste week van december 2026).
 - Scripts: `planchon_landings.py` (haltes uit Overpass-export van straten en rivier) en `build_planchones.py`.
 
+## Lancha_Leticia_Puerto_Narino.gtfs.zip (fluviaal)
+Nieuwe feed, niet uit ColombiaInfo. Expreso fluvial (chalupa) Leticia – Puerto Nariño, ongeveer 70 km over de Amazone en de Loretoyacu.
+- **Agency:** één agency voor de drie vervoerders die de route in 2026 bedienen: Transfluviam, Expresos Unidos Tres Fronteras en Líneas Amazonas (Supertransporte, brief van 22 juli 2026). Een reisgids zegt dat ze om beurten varen; welk bedrijf welke afvaart heeft, is niet bekend.
+- **Tijden (dagelijks):** Leticia 09:00, 12:00 en 14:00; Puerto Nariño 10:00, 13:30 en 15:30. Bron: makelaar getmyboat (aanbod 2026).
+- **Vaartijd:** 1 u 45. Voor de terugweg (stroomafwaarts, vermoedelijk sneller) is dezelfde tijd **aangenomen**.
+- **Andere tijden in de bronnen:** de vergunde dienstregeling van Transportes Amazónicos in de Supertransporte-routelaag noemt 08:00, 10:00 en 14:00. Een oudere reisgids noemt vertrek uit Puerto Nariño om 07:30, 11:00, 14:00 en 16:00.
+- **Haltes:** Malecón turístico de Leticia en Muelle flotante de pasajeros in Puerto Nariño (Supertransporte, infraestructura no concesionada).
+- **Shape:** Supertransporte-routelaag, 13 punten. **Grof**: de lijn snijdt bochten af.
+- **Geen tarief:** geen actuele bron gevonden. Een reisgids noemt 24.000 COP (oud), een hostelsite 31.000 COP (zonder datum). Toeristenbelasting Puerto Nariño apart, ongeveer 20.000 COP.
+- **Niet gemodelleerd:** verstoringen bij laagwater (ongeveer aug–okt) en stops onderweg (Macedonia, Mocagua, Amacayacu).
+- Script: `build_leticia.py` (leest `data/processed/supertransporte/`).
+
 ## Bronnen
 - Supertransporte, Caracterización Córdoba (https://www.supertransporte.gov.co/documentos/2022/Julio/Puertos_05/13.Cordoba.pdf); El Heraldo (2017, 2019) over werking en aantallen planchones; OpenStreetMap (© OSM-bijdragers, ODbL)
 - geckoroutes.com Cartagena–Isla Grande (bijgewerkt 1 nov 2025); ferryscanner.com (2026)
 - hotelislamucura.com (Múcura Express); colombiamove.com gids Tolú/San Bernardo (jun 2026)
 - Parques Nacionales / Infobae / parquetayrona.org over sluitingen en heropening Tayrona (2026)
+
+- Supertransporte, brief 22 juli 2026 over de route Puerto Nariño – Leticia (https://www.supertransporte.gov.co/documentos/2026/Septiembre/DPPP_01/20266300465041.pdf); getmyboat.com (Leticia – Puerto Nariño, 2026); Supertransporte-routelaag en infraestructura no concesionada (data/processed)
 
 `enrich.py` is het script waarmee de drie lancha-feeds uit de originelen zijn gebouwd.
