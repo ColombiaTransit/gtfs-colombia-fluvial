@@ -1,0 +1,82 @@
+name: GTFS validate and release
+# Validates every GTFS zip in gtfs/lanchas/ with the MobilityData GTFS validator (latest release).
+# Pull requests: validation only. Push to main or manual run: when every feed has no ERROR,
+# a release is published with all zips and the validation summary attached.
+on:
+  pull_request:
+    paths:
+      - 'gtfs/**'
+      - 'scripts/validate_gtfs.py'
+      - '.github/workflows/gtfs-validate-release.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'gtfs/**'
+      - 'scripts/validate_gtfs.py'
+      - '.github/workflows/gtfs-validate-release.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: gtfs-validate-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Download the latest GTFS validator
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download --repo MobilityData/gtfs-validator --pattern '*-cli.jar' --output validator.jar
+          gh release view --repo MobilityData/gtfs-validator --json tagName --jq .tagName > validator-version.txt
+          echo "Validator $(cat validator-version.txt)"
+      - name: Validate all feeds
+        run: python3 scripts/validate_gtfs.py validator.jar gtfs/lanchas validation
+      - name: Add summary to the job page
+        if: always()
+        run: |
+          if [ -f validation/summary.md ]; then
+            { echo "### GTFS-validatie ($(cat validator-version.txt))"; echo; cat validation/summary.md; } >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Keep the reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gtfs-validation
+          path: |
+            validation/
+            validator-version.txt
+
+  release:
+    needs: validate
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: gtfs-validation
+      - name: Publish release with all feeds
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="gtfs-$(date -u +%Y-%m-%d)-${GITHUB_RUN_NUMBER}"
+          {
+            echo "Statische GTFS-feeds uit \`gtfs/lanchas/\` (commit ${GITHUB_SHA::7})."
+            echo
+            echo "Gevalideerd met de MobilityData GTFS-validator $(cat validator-version.txt): geen fouten."
+            echo "Aannames en bronnen per feed: \`gtfs/lanchas/README.md\`."
+            echo
+            cat validation/summary.md
+          } > notes.md
+          (cd validation && zip -qr ../validation-reports.zip . -x summary.md)
+          gh release create "$tag" gtfs/lanchas/*.zip validation-reports.zip \
+            --title "GTFS-feeds $(date -u +%Y-%m-%d)" --notes-file notes.md --target "$GITHUB_SHA"
