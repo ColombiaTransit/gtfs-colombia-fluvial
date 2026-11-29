@@ -6,7 +6,7 @@ Gebruik: python3 -I build_planchones.py <oude_feed_dir> <landings.json> <out_zip
   met straatverwijzingen ("calle N con avenida primera / carrera 1W").
 - Rechteroever: kruising Calle N x Avenida 1 in OSM, geprojecteerd op de rivieroever.
 - Linkeroever: loodrecht over de rivier vanaf de rechteroever (kabelpont).
-- "El Sinú" staat niet in de Supertransporte-lijst; overgenomen uit de ColombiaInfo-feed (2022).
+- "El Sinú" uit de ColombiaInfo-feed is weggelaten (niet in de Supertransporte-lijst).
 """
 import csv, io, json, os, sys, zipfile
 
@@ -44,11 +44,8 @@ for p in land:
     planchones.append(dict(id=p["id"], name=p["name"], operator=p["operator"],
                            der=p["der"][:2], izq=p["izq_perp"][:2],
                            ref="calle " + " y ".join(str(c) for c in p["calles"])))
-# El Sinú: coördinaten uit de oude feed (t0j0 rechteroever, ifxq linkeroever)
-planchones.append(dict(id="el-sinu", name="El Sinú", operator="Informal",
-                       der=(float(old_stops["t0j0"]["stop_lat"]), float(old_stops["t0j0"]["stop_lon"])),
-                       izq=(float(old_stops["ifxq"]["stop_lat"]), float(old_stops["ifxq"]["stop_lon"])),
-                       ref="calle 23 (ColombiaInfo 2022)"))
+# "El Sinú" uit de oude feed (route tw74) is bewust weggelaten: niet in de Supertransporte-lijst
+# en vrijwel op dezelfde plek als La Esmeralda.
 
 agency = [dict(agency_id="TSINU", agency_name="Transbordamos Sinú S.A.S.", agency_url="https://planner.colombiainfo.org",
                agency_timezone=TZ, agency_lang="es"),
