@@ -13,10 +13,11 @@ Candidate route endpoints flagged in `research/field/candidate_route_evidence.cs
 | File | Content |
 |---|---|
 | `endpoint_osm_candidates.csv` | Every landing feature within 1.5 km (`amenity=ferry_terminal`, `man_made=pier`, `leisure=slipway`, `waterway=dock/boatyard`, `mooring`, `harbour`, `landuse=port`, seamark harbour/mooring, `route=ferry`) and every named place within 5 km, with distance and name similarity to the route's origin/destination |
-| `endpoint_osm_summary.csv` | One row per endpoint: nearest landing feature, best named place and a suggested point. `suggested_source`: `osm_landing_within_500m`, `osm_named_place` (name similarity ≥ 0.8), `osm_landing_500_1500m` or `none` |
+| `endpoint_osm_summary.csv` | One row per endpoint: nearest landing feature, nearest ferry-route end, best named place with its riverbank snap, and a suggested point. `suggested_source`, in order of preference: `osm_landing_within_500m` (pier, terminal, slipway, dock, harbour, mooring), `osm_named_place_water_edge` / `osm_named_place_river_centreline` (name similarity ≥ 0.8, moved to the nearest water polygon edge, else river/canal centreline, within 2 km of the place), `osm_ferry_route_end_within_500m`, `osm_named_place_centre` (no water found), `osm_landing_500_1500m`, `none` |
 
 ## Limitations
 
 - Suggested points are for manual review, not confirmed stops. Rural landings in Colombia are often not mapped in OSM; `none` is common.
 - A named place gives the settlement, not the landing; the landing still has to be placed on the riverbank.
-- Ferry routes (`route=ferry`) are measured to their nearest vertex, which can be mid-river.
+- Ferry routes (`route=ferry`) count only with the first/last vertex of each way, so long river routes mapped along the channel do not match every point they pass. They rank below piers and terminals and below a snapped named place.
+- The riverbank snap takes the nearest water edge to the settlement centre; the actual landing may be elsewhere along the bank.
