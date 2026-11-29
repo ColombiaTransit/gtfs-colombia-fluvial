@@ -35,7 +35,8 @@ EVIDENCE = ROOT / "research" / "operation_evidence.csv"
 STRONG = {"registered_site", "osm_landing"}
 # most severe first; used for operation_hint
 EFFECT_ORDER = ["suspended", "disrupted_low_water", "landing_disrupted", "landing_informal", "informal_history",
-                "landing_planned", "permit_activity_2026", "schedule_2026"]
+                "landing_planned", "operating_2026", "permit_activity_2026", "schedule_2026", "operating_2025",
+                "schedule_historical"]
 
 
 def norm(s):
@@ -45,7 +46,7 @@ def norm(s):
 
 def evidence_for(route, evidence):
     """Evidence rows matching a route: operator substring and/or place in origin/destination.
-    Places match as whole words. When both are given, both must match. National-scope rows are not
+    Places match as whole words; "a|b" means any of them, "a&b" means all of them. When both are given, both must match. National-scope rows are not
     attached to routes. Low-confidence rows are listed in operation_evidence but not used for operation_hint."""
     op, places = norm(route["operator"]), norm(route["origin"] + " | " + route["destination"])
     hits = []
@@ -53,9 +54,11 @@ def evidence_for(route, evidence):
         if e["scope"] == "national":
             continue
         mo = norm(e["match_operator"])
-        mp = [norm(x) for x in e["match_place"].split("|") if x.strip()]
+        need_all = "&" in e["match_place"]
+        mp = [norm(x) for x in re.split(r"[|&]", e["match_place"]) if x.strip()]
         ok_op = bool(mo) and mo in op
-        ok_pl = bool(mp) and any(re.search(rf"\b{re.escape(x)}\b", places) for x in mp)
+        hits_pl = [bool(re.search(rf"\b{re.escape(x)}\b", places)) for x in mp]
+        ok_pl = bool(mp) and (all(hits_pl) if need_all else any(hits_pl))
         if (mo and mp and ok_op and ok_pl) or (mo and not mp and ok_op) or (mp and not mo and ok_pl):
             hits.append(e)
     return hits
