@@ -1,0 +1,601 @@
+route_id,geometry_endpoint,rank,site_id,site_name,site_municipality,site_status,distance_m,within_250m,field_report_id,field_municipality,field_section,field_title,field_formality,field_flags,field_operators,match_score,match_strength,muni_report_id,muni_informal_observed,muni_licensed_observed
+rutas_fluvial_pasajeros:2,geometry_start,1,179,Muelle del Corregimiento de Río Negro,PUERTO RICO,Activa,297,False,08,Puerto Rico,7.1.1,Embarcadero Corregimiento Río Negro,unknown,,,1.0,strong,08,Si,No
+rutas_fluvial_pasajeros:2,geometry_end,1,165,Muelle Principal de Cartagena del Chairá,CARTAGENA DEL CHAIRÁ,Activa,37,True,,,,,,,,,,08,Si,Si
+rutas_fluvial_pasajeros:2,geometry_end,2,162,Muelle de Chalupas o Zapatico Viejo de Cartagena del Chairá,CARTAGENA DEL CHAIRÁ,Activa,87,True,08,Cartagena del Chairá,6.3.1,Muelle de Chalupas o Zapatico Viejo,unknown,,,0.65,strong,08,Si,Si
+rutas_fluvial_pasajeros:2,geometry_end,3,166,Embarcadero Quesillera,CARTAGENA DEL CHAIRÁ,Activa,167,True,08,Cartagena del Chairá,6.3.6,Embarcadero Quesillera,unknown,,,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:3,geometry_start,1,701,MUELLE DE PUERTO FRASQUILLO,Tierralta,Activa,45,True,13,Tierralta,3.3.6,Puerto Frasquillo,mixed,informal|licensed_operator,,1.0,strong,13,Si,Si
+rutas_fluvial_pasajeros:3,geometry_start,2,703,PUERTO INFORMAL EN PUERTO FRASQUILLO,Tierralta,Activa,78,True,13,Tierralta,3.3.6,Puerto Frasquillo,mixed,informal|licensed_operator,,0.77,strong,13,Si,Si
+rutas_fluvial_pasajeros:3,geometry_start,3,702,PUERTO DE CARGA PUERTO FRASQUILLO,Tierralta,Activa,146,True,13,Tierralta,3.3.6,Puerto Frasquillo,mixed,informal|licensed_operator,,0.61,strong,13,Si,Si
+rutas_fluvial_pasajeros:4,geometry_end,1,165,Muelle Principal de Cartagena del Chairá,CARTAGENA DEL CHAIRÁ,Activa,37,True,,,,,,,,,,08,Si,Si
+rutas_fluvial_pasajeros:4,geometry_end,2,162,Muelle de Chalupas o Zapatico Viejo de Cartagena del Chairá,CARTAGENA DEL CHAIRÁ,Activa,87,True,08,Cartagena del Chairá,6.3.1,Muelle de Chalupas o Zapatico Viejo,unknown,,,0.65,strong,08,Si,Si
+rutas_fluvial_pasajeros:4,geometry_end,3,166,Embarcadero Quesillera,CARTAGENA DEL CHAIRÁ,Activa,167,True,08,Cartagena del Chairá,6.3.6,Embarcadero Quesillera,unknown,,,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:5,geometry_end,1,200,Embarcadero de Carga de El Banco,EL BANCO,Activa,15,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:5,geometry_end,2,199,Muelle El Peñon - Asotrapacape,EL BANCO,Inactiva,29,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:5,geometry_end,3,339,Muelle de Cormagdalena o Cootransflumag,EL BANCO,Inactiva,30,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:6,geometry_start,1,165,Muelle Principal de Cartagena del Chairá,CARTAGENA DEL CHAIRÁ,Activa,49,True,,,,,,,,,,08,Si,Si
+rutas_fluvial_pasajeros:6,geometry_start,2,162,Muelle de Chalupas o Zapatico Viejo de Cartagena del Chairá,CARTAGENA DEL CHAIRÁ,Activa,75,True,08,Cartagena del Chairá,6.3.1,Muelle de Chalupas o Zapatico Viejo,unknown,,,0.65,strong,08,Si,Si
+rutas_fluvial_pasajeros:6,geometry_start,3,166,Embarcadero Quesillera,CARTAGENA DEL CHAIRÁ,Activa,179,True,08,Cartagena del Chairá,6.3.6,Embarcadero Quesillera,unknown,,,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:7,geometry_start,1,495,PUERTO LOS JHONSON,VALDIVIA,Activa,37,True,,,,,,,,,,02,Si,No
+rutas_fluvial_pasajeros:8,geometry_start,1,157,Puerto del El Bagre - Sector Las Piñas,ZARAGOZA,Activa,1,True,,,,,,,,,,02,Si,Si
+rutas_fluvial_pasajeros:8,geometry_start,2,153,Puerto de Cootransunidos,ZARAGOZA,Activa,108,True,02,Zaragoza,6.2.1,Embarcadero Puerto de Cootransunidos,informal,informal,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:8,geometry_start,3,673,Embarcadero Coostransunidos - Sector Bomba Terpel,Zaragoza,Activa,176,True,,,,,,,,,,02,Si,Si
+rutas_fluvial_pasajeros:10,geometry_start,1,668,Puerto de Sabanagrande,SABANAGRANDE,Activa,247,True,,,,,,,,,,04,Si,Si
+rutas_fluvial_pasajeros:10,geometry_start,2,667,Sin nombre,SABANAGRANDE,Activa,294,False,,,,,,,,,,04,Si,Si
+rutas_fluvial_pasajeros:10,geometry_end,1,391,Muelle Turístico Remolino,REMOLINO,Activa,14,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:10,geometry_end,2,783,Puerto Remolino,Remolino,Activa,58,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:11,geometry_end,1,26,Puerto de Cootraflucan,NECHÍ,Activa,265,False,02,Nechí,8.2.2,Embarcadero Puerto Cootraflucan,licensed,licensed_operator,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:11,geometry_end,2,11,Puerto El Migue,NECHÍ,Activa,335,False,02,Nechí,8.2.1,Embarcadero Puerto El Migue,informal,informal,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:11,geometry_end,3,30,PUERTO LA CASONA,NECHÍ,Activa,397,False,02,Nechí,8.2.3,Embarcadero Puerto de la Casona,informal,informal|cargo,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:13,geometry_end,1,200,Embarcadero de Carga de El Banco,EL BANCO,Activa,15,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:13,geometry_end,2,199,Muelle El Peñon - Asotrapacape,EL BANCO,Inactiva,29,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:13,geometry_end,3,339,Muelle de Cormagdalena o Cootransflumag,EL BANCO,Inactiva,30,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:14,geometry_end,1,587,Puerto de la playa,Guaranda,Activa,20,True,,,,,,,,,,26,Si,Si
+rutas_fluvial_pasajeros:14,geometry_end,2,808,Puerto Las Canoas,Guaranda,Activa,114,True,,,,,,,,,,26,Si,Si
+rutas_fluvial_pasajeros:14,geometry_end,3,588,Muelle Flotante Cootrafluvsuc,Guaranda,Activa,136,True,,,,,,,,,,26,Si,Si
+rutas_fluvial_pasajeros:15,geometry_start,1,580,propiedad privada de la transportadora COOTRANSPIÑUÑA,Puerto Asís,Activa,71,True,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:15,geometry_start,2,581,Muelle móvil - Flotante transportadora COOTRANSPUERTO ASÍS LTDA.,Puerto Asís,Activa,289,False,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:17,geometry_start,1,157,Puerto del El Bagre - Sector Las Piñas,ZARAGOZA,Activa,1,True,,,,,,,,,,02,Si,Si
+rutas_fluvial_pasajeros:17,geometry_start,2,153,Puerto de Cootransunidos,ZARAGOZA,Activa,108,True,02,Zaragoza,6.2.1,Embarcadero Puerto de Cootransunidos,informal,informal,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:17,geometry_start,3,673,Embarcadero Coostransunidos - Sector Bomba Terpel,Zaragoza,Activa,176,True,,,,,,,,,,02,Si,Si
+rutas_fluvial_pasajeros:18,geometry_start,1,157,Puerto del El Bagre - Sector Las Piñas,ZARAGOZA,Activa,1,True,,,,,,,,,,02,Si,Si
+rutas_fluvial_pasajeros:18,geometry_start,2,153,Puerto de Cootransunidos,ZARAGOZA,Activa,108,True,02,Zaragoza,6.2.1,Embarcadero Puerto de Cootransunidos,informal,informal,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:18,geometry_start,3,673,Embarcadero Coostransunidos - Sector Bomba Terpel,Zaragoza,Activa,176,True,,,,,,,,,,02,Si,Si
+rutas_fluvial_pasajeros:19,geometry_end,1,200,Embarcadero de Carga de El Banco,EL BANCO,Activa,15,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:19,geometry_end,2,199,Muelle El Peñon - Asotrapacape,EL BANCO,Inactiva,29,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:19,geometry_end,3,339,Muelle de Cormagdalena o Cootransflumag,EL BANCO,Inactiva,30,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:20,geometry_start,1,505,EMBARCADERO EL JAUNO,PUERTO GUZMÁN,Activa,457,False,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:20,geometry_end,1,505,EMBARCADERO EL JAUNO,PUERTO GUZMÁN,Activa,122,True,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:21,geometry_start,1,547,,Pinillos,,277,False,,,,,,,,,,,,
+rutas_fluvial_pasajeros:21,geometry_end,1,200,Embarcadero de Carga de El Banco,EL BANCO,Activa,15,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:21,geometry_end,2,199,Muelle El Peñon - Asotrapacape,EL BANCO,Inactiva,29,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:21,geometry_end,3,339,Muelle de Cormagdalena o Cootransflumag,EL BANCO,Inactiva,30,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:22,geometry_end,1,587,Puerto de la playa,Guaranda,Activa,20,True,,,,,,,,,,26,Si,Si
+rutas_fluvial_pasajeros:22,geometry_end,2,808,Puerto Las Canoas,Guaranda,Activa,114,True,,,,,,,,,,26,Si,Si
+rutas_fluvial_pasajeros:22,geometry_end,3,588,Muelle Flotante Cootrafluvsuc,Guaranda,Activa,136,True,,,,,,,,,,26,Si,Si
+rutas_fluvial_pasajeros:23,geometry_end,1,339,Muelle de Cormagdalena o Cootransflumag,EL BANCO,Inactiva,162,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:23,geometry_end,2,836,Muelle fluvial de Carga del el Banco Magdalena,El Banco,Inactiva,162,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:23,geometry_end,3,199,Muelle El Peñon - Asotrapacape,EL BANCO,Inactiva,173,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:24,geometry_end,1,26,Puerto de Cootraflucan,NECHÍ,Activa,107,True,02,Nechí,8.2.2,Embarcadero Puerto Cootraflucan,licensed,licensed_operator,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:24,geometry_end,2,30,PUERTO LA CASONA,NECHÍ,Activa,239,True,02,Nechí,8.2.3,Embarcadero Puerto de la Casona,informal,informal|cargo,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:24,geometry_end,3,43,Puerto Las flores,NECHÍ,Activa,330,False,02,Nechí,8.2.4,Embarcadero Puerto Las Flores,informal,informal,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:25,geometry_end,1,587,Puerto de la playa,Guaranda,Activa,20,True,,,,,,,,,,26,Si,Si
+rutas_fluvial_pasajeros:25,geometry_end,2,808,Puerto Las Canoas,Guaranda,Activa,114,True,,,,,,,,,,26,Si,Si
+rutas_fluvial_pasajeros:25,geometry_end,3,588,Muelle Flotante Cootrafluvsuc,Guaranda,Activa,136,True,,,,,,,,,,26,Si,Si
+rutas_fluvial_pasajeros:27,geometry_end,1,595,Terminal de Transporte Multimodal de Magangué,Magangué,Inactiva,56,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:27,geometry_end,2,225,Muelle Cootraimag,MAGANGUÉ,Activa,95,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:27,geometry_end,3,227,Embarcadero Informal de Carga,MAGANGUÉ,Activa,157,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:29,geometry_start,1,161,Puerto de Carga,FLORENCIA,Activa,28,True,08,Florencia,5.3.3,Puerto de Carga,unknown,cargo,,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:29,geometry_start,2,159,Puerto Transfluvial del Sur,FLORENCIA,Activa,380,False,08,Florencia,5.3.1,Puerto Transfluvial del Sur,unknown,,,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:29,geometry_start,3,160,Muelle de Pasajeros Expreso Solano,FLORENCIA,Activa,636,False,08,Florencia,5.3.2,Muelle de Pasajeros Expreso Solano,unknown,,Transfluviales Caquetá S.A.S,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:30,geometry_start,1,557,,LLORO,,20,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:30,geometry_end,1,17,Malecón Jairo Varela,QUIBDÓ,Activa,3,True,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:30,geometry_end,2,63,Muelle Mercado de Quibdó 2,QUIBDÓ,Activa,249,True,12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,mixed,informal|licensed_operator|cargo|mixed,,0.73,strong,12,Si,Si
+rutas_fluvial_pasajeros:30,geometry_end,3,62,Muelle Mercado de Quibdó 1,QUIBDÓ,Activa,302,False,12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,mixed,informal|licensed_operator|cargo|mixed,,0.73,strong,12,Si,Si
+rutas_fluvial_pasajeros:31,geometry_end,1,595,Terminal de Transporte Multimodal de Magangué,Magangué,Inactiva,56,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:31,geometry_end,2,225,Muelle Cootraimag,MAGANGUÉ,Activa,95,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:31,geometry_end,3,227,Embarcadero Informal de Carga,MAGANGUÉ,Activa,157,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:32,geometry_start,1,162,Muelle de Chalupas o Zapatico Viejo de Cartagena del Chairá,CARTAGENA DEL CHAIRÁ,Activa,15,True,08,Cartagena del Chairá,6.3.1,Muelle de Chalupas o Zapatico Viejo,unknown,,,0.65,strong,08,Si,Si
+rutas_fluvial_pasajeros:32,geometry_start,2,165,Muelle Principal de Cartagena del Chairá,CARTAGENA DEL CHAIRÁ,Activa,110,True,,,,,,,,,,08,Si,Si
+rutas_fluvial_pasajeros:32,geometry_start,3,166,Embarcadero Quesillera,CARTAGENA DEL CHAIRÁ,Activa,234,True,08,Cartagena del Chairá,6.3.6,Embarcadero Quesillera,unknown,,,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:33,geometry_end,1,99,Muelle Platanero,ARAUCA,Activa,36,True,,,,,,,,,,03,Si,No
+rutas_fluvial_pasajeros:33,geometry_end,2,109,Muelle La media Agua,ARAUCA,Activa,419,False,,,,,,,,,,03,Si,No
+rutas_fluvial_pasajeros:33,geometry_end,3,110,Muelle El Mirador,ARAUCA,Activa,658,False,,,,,,,,,,03,Si,No
+rutas_fluvial_pasajeros:34,geometry_start,1,549,Puerto Meluk,Puerto Meluk,,182,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:34,geometry_end,1,309,Malecón Pizarro,BAJO BAUDÓ,Activa,78,True,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:34,geometry_end,2,317,Muelle de Santos,BAJO BAUDÓ,Activa,136,True,12,Bajo Baudó,7.2.5,Muelle de Santos,unknown,,,1.0,strong,12,Si,Si
+rutas_fluvial_pasajeros:34,geometry_end,3,313,Muelle el Chino,BAJO BAUDÓ,Activa,156,True,12,Bajo Baudó,7.2.4,Muelle El Chino,unknown,,,1.0,strong,12,Si,Si
+rutas_fluvial_pasajeros:37,geometry_end,1,595,Terminal de Transporte Multimodal de Magangué,Magangué,Inactiva,56,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:37,geometry_end,2,225,Muelle Cootraimag,MAGANGUÉ,Activa,95,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:37,geometry_end,3,227,Embarcadero Informal de Carga,MAGANGUÉ,Activa,157,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:39,geometry_end,1,595,Terminal de Transporte Multimodal de Magangué,Magangué,Inactiva,56,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:39,geometry_end,2,225,Muelle Cootraimag,MAGANGUÉ,Activa,95,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:39,geometry_end,3,227,Embarcadero Informal de Carga,MAGANGUÉ,Activa,157,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:40,geometry_start,1,701,MUELLE DE PUERTO FRASQUILLO,Tierralta,Activa,45,True,13,Tierralta,3.3.6,Puerto Frasquillo,mixed,informal|licensed_operator,,1.0,strong,13,Si,Si
+rutas_fluvial_pasajeros:40,geometry_start,2,703,PUERTO INFORMAL EN PUERTO FRASQUILLO,Tierralta,Activa,78,True,13,Tierralta,3.3.6,Puerto Frasquillo,mixed,informal|licensed_operator,,0.77,strong,13,Si,Si
+rutas_fluvial_pasajeros:40,geometry_start,3,702,PUERTO DE CARGA PUERTO FRASQUILLO,Tierralta,Activa,146,True,13,Tierralta,3.3.6,Puerto Frasquillo,mixed,informal|licensed_operator,,0.61,strong,13,Si,Si
+rutas_fluvial_pasajeros:43,geometry_end,1,595,Terminal de Transporte Multimodal de Magangué,Magangué,Inactiva,27,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:43,geometry_end,2,225,Muelle Cootraimag,MAGANGUÉ,Activa,108,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:43,geometry_end,3,227,Embarcadero Informal de Carga,MAGANGUÉ,Activa,173,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:44,geometry_end,1,595,Terminal de Transporte Multimodal de Magangué,Magangué,Inactiva,27,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:44,geometry_end,2,225,Muelle Cootraimag,MAGANGUÉ,Activa,108,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:44,geometry_end,3,227,Embarcadero Informal de Carga,MAGANGUÉ,Activa,173,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:45,geometry_start,1,142,Muelle Fluvial Santa Bárbara de Pinto,SANTA BÁRBARA DE PINTO,Activa,188,True,19,Santa Barbara de Pinto,1.1.1,Muelle Fluvial de Santa Bárbara de Pinto:,unknown,,,1.0,strong,19,Si,No
+rutas_fluvial_pasajeros:45,geometry_start,2,840,Muelle principal santa barbara de pinto,Santa Barbara de Pinto,Inactiva,536,False,19,Santa Barbara de Pinto,1.1.1,Muelle Fluvial de Santa Bárbara de Pinto:,unknown,,,0.63,strong,19,Si,No
+rutas_fluvial_pasajeros:45,geometry_start,3,782,Puerto la manga,Santa Barbara de Pinto,Activa,568,False,,,,,,,,,,19,Si,No
+rutas_fluvial_pasajeros:45,geometry_end,1,595,Terminal de Transporte Multimodal de Magangué,Magangué,Inactiva,56,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:45,geometry_end,2,225,Muelle Cootraimag,MAGANGUÉ,Activa,94,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:45,geometry_end,3,227,Embarcadero Informal de Carga,MAGANGUÉ,Activa,157,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:49,geometry_start,1,580,propiedad privada de la transportadora COOTRANSPIÑUÑA,Puerto Asís,Activa,71,True,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:49,geometry_start,2,581,Muelle móvil - Flotante transportadora COOTRANSPUERTO ASÍS LTDA.,Puerto Asís,Activa,289,False,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:50,geometry_start,1,527,MUELLE EL MATADERO,PUERTO LEGUIZAMO,Activa,206,True,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:50,geometry_start,2,869,MUELLE DE LA MAGDALENA,Puerto Leguizamó,Inactiva,393,False,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:50,geometry_start,3,865,MUELLE DE LA CALLE NOVENA,Puerto Leguizamó,Inactiva,665,False,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:52,geometry_start,1,580,propiedad privada de la transportadora COOTRANSPIÑUÑA,Puerto Asís,Activa,71,True,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:52,geometry_start,2,581,Muelle móvil - Flotante transportadora COOTRANSPUERTO ASÍS LTDA.,Puerto Asís,Activa,289,False,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:53,geometry_end,1,587,Puerto de la playa,Guaranda,Activa,13,True,,,,,,,,,,26,Si,Si
+rutas_fluvial_pasajeros:53,geometry_end,2,808,Puerto Las Canoas,Guaranda,Activa,118,True,,,,,,,,,,26,Si,Si
+rutas_fluvial_pasajeros:53,geometry_end,3,588,Muelle Flotante Cootrafluvsuc,Guaranda,Activa,140,True,,,,,,,,,,26,Si,Si
+rutas_fluvial_pasajeros:54,geometry_start,1,580,propiedad privada de la transportadora COOTRANSPIÑUÑA,Puerto Asís,Activa,71,True,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:54,geometry_start,2,581,Muelle móvil - Flotante transportadora COOTRANSPUERTO ASÍS LTDA.,Puerto Asís,Activa,289,False,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:55,geometry_start,1,580,propiedad privada de la transportadora COOTRANSPIÑUÑA,Puerto Asís,Activa,71,True,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:55,geometry_start,2,581,Muelle móvil - Flotante transportadora COOTRANSPUERTO ASÍS LTDA.,Puerto Asís,Activa,289,False,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:56,geometry_start,1,162,Muelle de Chalupas o Zapatico Viejo de Cartagena del Chairá,CARTAGENA DEL CHAIRÁ,Activa,8,True,08,Cartagena del Chairá,6.3.1,Muelle de Chalupas o Zapatico Viejo,unknown,,,0.65,strong,08,Si,Si
+rutas_fluvial_pasajeros:56,geometry_start,2,165,Muelle Principal de Cartagena del Chairá,CARTAGENA DEL CHAIRÁ,Activa,125,True,,,,,,,,,,08,Si,Si
+rutas_fluvial_pasajeros:56,geometry_start,3,166,Embarcadero Quesillera,CARTAGENA DEL CHAIRÁ,Activa,249,True,08,Cartagena del Chairá,6.3.6,Embarcadero Quesillera,unknown,,,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:57,geometry_start,1,580,propiedad privada de la transportadora COOTRANSPIÑUÑA,Puerto Asís,Activa,71,True,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:57,geometry_start,2,581,Muelle móvil - Flotante transportadora COOTRANSPUERTO ASÍS LTDA.,Puerto Asís,Activa,289,False,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:58,geometry_end,1,339,Muelle de Cormagdalena o Cootransflumag,EL BANCO,Inactiva,61,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:58,geometry_end,2,836,Muelle fluvial de Carga del el Banco Magdalena,El Banco,Inactiva,61,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:58,geometry_end,3,199,Muelle El Peñon - Asotrapacape,EL BANCO,Inactiva,72,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:65,geometry_end,1,589,Muelle el Pescador,Riosucio,Activa,422,False,,,,,,,,,,12,No,Si
+rutas_fluvial_pasajeros:65,geometry_end,2,364,Muelle Bocachico,RIOSUCIO,Activa,428,False,,,,,,,,,,12,No,Si
+rutas_fluvial_pasajeros:65,geometry_end,3,362,Embarcadero Barrio Escolar - Riosucio Chocó,RIOSUCIO,Activa,645,False,12,Riosucio,12.1.2,Muelle Barrio Escolar Riosucio,mixed,informal|licensed_operator|not_operating_at_visit|no_public_passenger_service|cargo|mixed,,0.74,strong,12,No,Si
+rutas_fluvial_pasajeros:68,geometry_start,1,4,Embarcadero Pachanga,NECHÍ,Activa,174,True,,,,,,,,,,02,Si,Si
+rutas_fluvial_pasajeros:68,geometry_start,2,601,Muelles de Puerto Berrio,Puerto Berrío,Activa,197,True,02,Puerto Berrío,1.3.1,Verificación de la Infraestructura y el Transporte Fluvial en el Municipio:,informal,informal|cargo,,0.53,weak,02,Si,Si
+rutas_fluvial_pasajeros:68,geometry_start,3,602,El Muelle,Puerto Berrío,Activa,254,False,,,,,,,,,,02,Si,Si
+rutas_fluvial_pasajeros:69,geometry_end,1,807,Sector el arenero o puerto arena,Puerto Wilches,Activa,174,True,,,,,,,,,,25,Si,Si
+rutas_fluvial_pasajeros:70,geometry_start,1,150,Muelle Barranco de Loba,BARRANCO DE LOBA,Activa,172,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:70,geometry_end,1,339,Muelle de Cormagdalena o Cootransflumag,EL BANCO,Inactiva,51,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:70,geometry_end,2,836,Muelle fluvial de Carga del el Banco Magdalena,El Banco,Inactiva,51,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:70,geometry_end,3,200,Embarcadero de Carga de El Banco,EL BANCO,Activa,58,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:73,geometry_start,1,166,Embarcadero Quesillera,CARTAGENA DEL CHAIRÁ,Activa,2,True,08,Cartagena del Chairá,6.3.6,Embarcadero Quesillera,unknown,,,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:73,geometry_start,2,165,Muelle Principal de Cartagena del Chairá,CARTAGENA DEL CHAIRÁ,Activa,136,True,,,,,,,,,,08,Si,Si
+rutas_fluvial_pasajeros:73,geometry_start,3,162,Muelle de Chalupas o Zapatico Viejo de Cartagena del Chairá,CARTAGENA DEL CHAIRÁ,Activa,251,False,08,Cartagena del Chairá,6.3.1,Muelle de Chalupas o Zapatico Viejo,unknown,,,0.65,strong,08,Si,Si
+rutas_fluvial_pasajeros:75,geometry_start,1,497,MELECON TURISTICO DE LETICIA,LETICIA,Activa,3,True,,,,,,,,,,01,Si,Si
+rutas_fluvial_pasajeros:75,geometry_start,2,498,MUELLE INTERNACIONAL VICTORIA REGIA,LETICIA,Activa,823,False,,,,,,,,,,01,Si,Si
+rutas_fluvial_pasajeros:75,geometry_end,1,496,MUELLE FLOTANTE DE PASAJEROS,PUERTO NARIÑO,Activa,13,True,,,,,,,,,,01,Si,Si
+rutas_fluvial_pasajeros:79,geometry_start,1,227,Embarcadero Informal de Carga,MAGANGUÉ,Activa,39,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:79,geometry_start,2,225,Muelle Cootraimag,MAGANGUÉ,Activa,51,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:79,geometry_start,3,595,Terminal de Transporte Multimodal de Magangué,Magangué,Inactiva,175,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:80,geometry_start,1,290,Malecón Ecoturístico de Sabanagrande,SABANAGRANDE,Activa,137,True,,,,,,,,,,04,Si,Si
+rutas_fluvial_pasajeros:80,geometry_end,1,668,Puerto de Sabanagrande,SABANAGRANDE,Activa,243,True,,,,,,,,,,04,Si,Si
+rutas_fluvial_pasajeros:80,geometry_end,2,667,Sin nombre,SABANAGRANDE,Activa,290,False,,,,,,,,,,04,Si,Si
+rutas_fluvial_pasajeros:81,geometry_start,1,187,Puerto Betania,SAN VICENTE DEL CAGUÁN,Activa,9,True,08,San Vicente del Caguán,8.1.3,Puerto Betania,unknown,,,1.0,strong,08,Si,No
+rutas_fluvial_pasajeros:81,geometry_end,1,165,Muelle Principal de Cartagena del Chairá,CARTAGENA DEL CHAIRÁ,Activa,9,True,,,,,,,,,,08,Si,Si
+rutas_fluvial_pasajeros:81,geometry_end,2,162,Muelle de Chalupas o Zapatico Viejo de Cartagena del Chairá,CARTAGENA DEL CHAIRÁ,Activa,116,True,08,Cartagena del Chairá,6.3.1,Muelle de Chalupas o Zapatico Viejo,unknown,,,0.65,strong,08,Si,Si
+rutas_fluvial_pasajeros:81,geometry_end,3,166,Embarcadero Quesillera,CARTAGENA DEL CHAIRÁ,Activa,140,True,08,Cartagena del Chairá,6.3.6,Embarcadero Quesillera,unknown,,,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:82,geometry_start,1,682,Puerto de los Jhonson,Puerto Boyacá,Activa,87,True,,,,,,,,,,06,Si,Si
+rutas_fluvial_pasajeros:82,geometry_start,2,681,Muelle Los Pescadores,Puerto Boyacá,Activa,646,False,,,,,,,,,,06,Si,Si
+rutas_fluvial_pasajeros:82,geometry_start,3,615,Muelle Puerto Perales,Puerto Triunfo -  corregimiento Puerto Perales,Inactiva,907,False,,,,,,,,,,,,
+rutas_fluvial_pasajeros:82,geometry_end,1,616,Embarcadero el Ferry,Puerto Triunfo - Corregimiento de Puerto Perales,Activa,29,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:82,geometry_end,2,741,Sector el Ferry,Puerto Boyacá,Activa,646,False,,,,,,,,,,06,Si,Si
+rutas_fluvial_pasajeros:82,geometry_end,3,615,Muelle Puerto Perales,Puerto Triunfo -  corregimiento Puerto Perales,Inactiva,816,False,,,,,,,,,,,,
+rutas_fluvial_pasajeros:83,geometry_start,1,162,Muelle de Chalupas o Zapatico Viejo de Cartagena del Chairá,CARTAGENA DEL CHAIRÁ,Activa,27,True,08,Cartagena del Chairá,6.3.1,Muelle de Chalupas o Zapatico Viejo,unknown,,,0.65,strong,08,Si,Si
+rutas_fluvial_pasajeros:83,geometry_start,2,165,Muelle Principal de Cartagena del Chairá,CARTAGENA DEL CHAIRÁ,Activa,125,True,,,,,,,,,,08,Si,Si
+rutas_fluvial_pasajeros:83,geometry_start,3,166,Embarcadero Quesillera,CARTAGENA DEL CHAIRÁ,Activa,242,True,08,Cartagena del Chairá,6.3.6,Embarcadero Quesillera,unknown,,,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:84,geometry_start,1,162,Muelle de Chalupas o Zapatico Viejo de Cartagena del Chairá,CARTAGENA DEL CHAIRÁ,Activa,30,True,08,Cartagena del Chairá,6.3.1,Muelle de Chalupas o Zapatico Viejo,unknown,,,0.65,strong,08,Si,Si
+rutas_fluvial_pasajeros:84,geometry_start,2,165,Muelle Principal de Cartagena del Chairá,CARTAGENA DEL CHAIRÁ,Activa,101,True,,,,,,,,,,08,Si,Si
+rutas_fluvial_pasajeros:84,geometry_start,3,166,Embarcadero Quesillera,CARTAGENA DEL CHAIRÁ,Activa,221,True,08,Cartagena del Chairá,6.3.6,Embarcadero Quesillera,unknown,,,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:84,geometry_end,1,870,LA TAGUA,Puerto Leguizamó,Activa,16,True,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:84,geometry_end,2,871,MUELLE DE TRANSFUVIAL CAQUETÁ,Puerto Leguizamó,Activa,50,True,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:84,geometry_end,3,872,MUELLE DE LA ESTACIÓN DE POLICÍA (LA TAGUA),Puerto Leguizamó,Inactiva,192,True,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:87,geometry_start,1,672,Embarcadero Cootraflucan,Caucasia,Inactiva,101,True,,,,,,,,,,02,Si,Si
+rutas_fluvial_pasajeros:87,geometry_start,2,395,Puerto España,CAUCASIA,Activa,104,True,02,Caucasia,9.2.2,Embarcadero Puerto España,unknown,,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:87,geometry_start,3,214,Puerto Los Plátanos,CAUCASIA,Activa,131,True,02,Caucasia,9.2.1,Embarcadero Puerto Los Plátanos,licensed,licensed_operator,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:87,geometry_end,1,30,PUERTO LA CASONA,NECHÍ,Activa,74,True,02,Nechí,8.2.3,Embarcadero Puerto de la Casona,informal,informal|cargo,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:87,geometry_end,2,26,Puerto de Cootraflucan,NECHÍ,Activa,127,True,02,Nechí,8.2.2,Embarcadero Puerto Cootraflucan,licensed,licensed_operator,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:87,geometry_end,3,43,Puerto Las flores,NECHÍ,Activa,155,True,02,Nechí,8.2.4,Embarcadero Puerto Las Flores,informal,informal,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:88,geometry_start,1,162,Muelle de Chalupas o Zapatico Viejo de Cartagena del Chairá,CARTAGENA DEL CHAIRÁ,Activa,11,True,08,Cartagena del Chairá,6.3.1,Muelle de Chalupas o Zapatico Viejo,unknown,,,0.65,strong,08,Si,Si
+rutas_fluvial_pasajeros:88,geometry_start,2,165,Muelle Principal de Cartagena del Chairá,CARTAGENA DEL CHAIRÁ,Activa,118,True,,,,,,,,,,08,Si,Si
+rutas_fluvial_pasajeros:88,geometry_start,3,166,Embarcadero Quesillera,CARTAGENA DEL CHAIRÁ,Activa,246,True,08,Cartagena del Chairá,6.3.6,Embarcadero Quesillera,unknown,,,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:89,geometry_start,1,162,Muelle de Chalupas o Zapatico Viejo de Cartagena del Chairá,CARTAGENA DEL CHAIRÁ,Activa,16,True,08,Cartagena del Chairá,6.3.1,Muelle de Chalupas o Zapatico Viejo,unknown,,,0.65,strong,08,Si,Si
+rutas_fluvial_pasajeros:89,geometry_start,2,165,Muelle Principal de Cartagena del Chairá,CARTAGENA DEL CHAIRÁ,Activa,117,True,,,,,,,,,,08,Si,Si
+rutas_fluvial_pasajeros:89,geometry_start,3,166,Embarcadero Quesillera,CARTAGENA DEL CHAIRÁ,Activa,239,True,08,Cartagena del Chairá,6.3.6,Embarcadero Quesillera,unknown,,,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:90,geometry_start,1,48,Puerto Colorado,NECHÍ,Inactiva,32,True,02,Nechí,8.2.8,Embarcadero Puerto Colorado,informal,informal|cargo,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:90,geometry_start,2,47,Zona de atraque de embarcaciones pesqueras,NECHÍ,Activa,293,False,02,Nechí,8.2.7,Atracadero de embarcaciones pesqueras de Colorado,unknown,,,0.49,weak,02,Si,Si
+rutas_fluvial_pasajeros:90,geometry_end,1,30,PUERTO LA CASONA,NECHÍ,Activa,105,True,02,Nechí,8.2.3,Embarcadero Puerto de la Casona,informal,informal|cargo,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:90,geometry_end,2,26,Puerto de Cootraflucan,NECHÍ,Activa,121,True,02,Nechí,8.2.2,Embarcadero Puerto Cootraflucan,licensed,licensed_operator,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:90,geometry_end,3,43,Puerto Las flores,NECHÍ,Activa,188,True,02,Nechí,8.2.4,Embarcadero Puerto Las Flores,informal,informal,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:91,geometry_end,1,30,PUERTO LA CASONA,NECHÍ,Activa,62,True,02,Nechí,8.2.3,Embarcadero Puerto de la Casona,informal,informal|cargo,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:91,geometry_end,2,26,Puerto de Cootraflucan,NECHÍ,Activa,131,True,02,Nechí,8.2.2,Embarcadero Puerto Cootraflucan,licensed,licensed_operator,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:91,geometry_end,3,43,Puerto Las flores,NECHÍ,Activa,141,True,02,Nechí,8.2.4,Embarcadero Puerto Las Flores,informal,informal,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:92,geometry_start,1,162,Muelle de Chalupas o Zapatico Viejo de Cartagena del Chairá,CARTAGENA DEL CHAIRÁ,Activa,17,True,08,Cartagena del Chairá,6.3.1,Muelle de Chalupas o Zapatico Viejo,unknown,,,0.65,strong,08,Si,Si
+rutas_fluvial_pasajeros:92,geometry_start,2,165,Muelle Principal de Cartagena del Chairá,CARTAGENA DEL CHAIRÁ,Activa,108,True,,,,,,,,,,08,Si,Si
+rutas_fluvial_pasajeros:92,geometry_start,3,166,Embarcadero Quesillera,CARTAGENA DEL CHAIRÁ,Activa,233,True,08,Cartagena del Chairá,6.3.6,Embarcadero Quesillera,unknown,,,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:93,geometry_start,1,164,Muelle Flotante de Asotaxi,CARTAGENA DEL CHAIRÁ,Activa,12,True,08,Cartagena del Chairá,6.3.4,Muelle Flotante de Asotaxi,licensed,licensed_operator,ASOCANOAS S.A.S,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:93,geometry_start,2,423,Puerto Madera,CARTAGENA DEL CHAIRÁ,Activa,32,True,08,Cartagena del Chairá,6.3.3,Puerto Madera,unknown,,,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:93,geometry_start,3,163,Embarcadero Puerto Relleno,CARTAGENA DEL CHAIRÁ,Activa,131,True,08,Cartagena del Chairá,6.3.2,Embarcadero Puerto Relleno,unknown,,,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:95,geometry_end,1,200,Embarcadero de Carga de El Banco,EL BANCO,Activa,15,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:95,geometry_end,2,155,MUELLE COOTRANSFLUCAP,EL BANCO,Activa,20,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:95,geometry_end,3,199,Muelle El Peñon - Asotrapacape,EL BANCO,Inactiva,43,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:96,geometry_start,1,339,Muelle de Cormagdalena o Cootransflumag,EL BANCO,Inactiva,230,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:96,geometry_start,2,836,Muelle fluvial de Carga del el Banco Magdalena,El Banco,Inactiva,230,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:96,geometry_start,3,199,Muelle El Peñon - Asotrapacape,EL BANCO,Inactiva,241,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:96,geometry_end,1,150,Muelle Barranco de Loba,BARRANCO DE LOBA,Activa,20,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:98,geometry_start,1,161,Puerto de Carga,FLORENCIA,Activa,7,True,08,Florencia,5.3.3,Puerto de Carga,unknown,cargo,,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:98,geometry_start,2,159,Puerto Transfluvial del Sur,FLORENCIA,Activa,382,False,08,Florencia,5.3.1,Puerto Transfluvial del Sur,unknown,,,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:98,geometry_start,3,160,Muelle de Pasajeros Expreso Solano,FLORENCIA,Activa,640,False,08,Florencia,5.3.2,Muelle de Pasajeros Expreso Solano,unknown,,Transfluviales Caquetá S.A.S,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:98,geometry_end,1,147,Puerto La Pequeza,MILÁN,Activa,6,True,08,Milan,4.1.2,Puerto La Pequeza de Milán,unknown,,,0.58,weak,08,Si,No
+rutas_fluvial_pasajeros:98,geometry_end,2,145,Muelle de San Antonio,MILÁN,Activa,12,True,08,Milan,4.1.1,Muelle Principal de San Antonio,unknown,,,0.68,strong,08,Si,No
+rutas_fluvial_pasajeros:102,geometry_end,1,339,Muelle de Cormagdalena o Cootransflumag,EL BANCO,Inactiva,438,False,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:102,geometry_end,2,836,Muelle fluvial de Carga del el Banco Magdalena,El Banco,Inactiva,438,False,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:102,geometry_end,3,199,Muelle El Peñon - Asotrapacape,EL BANCO,Inactiva,449,False,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:103,geometry_end,1,200,Embarcadero de Carga de El Banco,EL BANCO,Activa,37,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:103,geometry_end,2,339,Muelle de Cormagdalena o Cootransflumag,EL BANCO,Inactiva,44,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:103,geometry_end,3,836,Muelle fluvial de Carga del el Banco Magdalena,El Banco,Inactiva,44,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:104,geometry_end,1,200,Embarcadero de Carga de El Banco,EL BANCO,Activa,42,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:104,geometry_end,2,339,Muelle de Cormagdalena o Cootransflumag,EL BANCO,Inactiva,56,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:104,geometry_end,3,836,Muelle fluvial de Carga del el Banco Magdalena,El Banco,Inactiva,57,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:105,geometry_start,1,231,Embarcadero Sector Naviera,MAGANGUÉ,Activa,10,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:105,geometry_start,2,652,La Marquetalia – Naviera Central S.A,MAGANGUE,Inactiva,22,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:105,geometry_start,3,650,MUELLE LA CANDELARIA,MAGANGUE,Activa,532,False,,,,,,,,,,,,
+rutas_fluvial_pasajeros:105,geometry_end,1,155,MUELLE COOTRANSFLUCAP,EL BANCO,Activa,311,False,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:105,geometry_end,2,200,Embarcadero de Carga de El Banco,EL BANCO,Activa,326,False,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:105,geometry_end,3,199,Muelle El Peñon - Asotrapacape,EL BANCO,Inactiva,349,False,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:111,geometry_start,1,587,Puerto de la playa,Guaranda,Activa,24,True,,,,,,,,,,26,Si,Si
+rutas_fluvial_pasajeros:111,geometry_start,2,809,Puerto Coca Cola,Guaranda,Activa,134,True,,,,,,,,,,26,Si,Si
+rutas_fluvial_pasajeros:111,geometry_start,3,808,Puerto Las Canoas,Guaranda,Activa,135,True,,,,,,,,,,26,Si,Si
+rutas_fluvial_pasajeros:111,geometry_end,1,595,Terminal de Transporte Multimodal de Magangué,Magangué,Inactiva,83,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:111,geometry_end,2,225,Muelle Cootraimag,MAGANGUÉ,Activa,84,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:111,geometry_end,3,227,Embarcadero Informal de Carga,MAGANGUÉ,Activa,142,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:112,geometry_end,1,595,Terminal de Transporte Multimodal de Magangué,Magangué,Inactiva,65,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:112,geometry_end,2,225,Muelle Cootraimag,MAGANGUÉ,Activa,119,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:112,geometry_end,3,227,Embarcadero Informal de Carga,MAGANGUÉ,Activa,179,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:113,geometry_end,1,225,Muelle Cootraimag,MAGANGUÉ,Activa,52,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:113,geometry_end,2,227,Embarcadero Informal de Carga,MAGANGUÉ,Activa,89,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:113,geometry_end,3,595,Terminal de Transporte Multimodal de Magangué,Magangué,Inactiva,135,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:114,geometry_start,1,587,Puerto de la playa,Guaranda,Activa,47,True,,,,,,,,,,26,Si,Si
+rutas_fluvial_pasajeros:114,geometry_start,2,809,Puerto Coca Cola,Guaranda,Activa,110,True,,,,,,,,,,26,Si,Si
+rutas_fluvial_pasajeros:114,geometry_start,3,808,Puerto Las Canoas,Guaranda,Activa,159,True,,,,,,,,,,26,Si,Si
+rutas_fluvial_pasajeros:114,geometry_end,1,50,Muelle de Nechí o Puerto Libano,NECHÍ,Activa,94,True,02,Nechí,8.2.5,Muelle de Nechí,informal,informal,,0.54,weak,02,Si,Si
+rutas_fluvial_pasajeros:114,geometry_end,2,43,Puerto Las flores,NECHÍ,Activa,150,True,02,Nechí,8.2.4,Embarcadero Puerto Las Flores,informal,informal,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:114,geometry_end,3,30,PUERTO LA CASONA,NECHÍ,Activa,238,True,02,Nechí,8.2.3,Embarcadero Puerto de la Casona,informal,informal|cargo,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:115,geometry_end,1,30,PUERTO LA CASONA,NECHÍ,Activa,77,True,02,Nechí,8.2.3,Embarcadero Puerto de la Casona,informal,informal|cargo,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:115,geometry_end,2,43,Puerto Las flores,NECHÍ,Activa,146,True,02,Nechí,8.2.4,Embarcadero Puerto Las Flores,informal,informal,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:115,geometry_end,3,26,Puerto de Cootraflucan,NECHÍ,Activa,149,True,02,Nechí,8.2.2,Embarcadero Puerto Cootraflucan,licensed,licensed_operator,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:116,geometry_start,1,680,Puerto Cerro de Burgos,Simití,Activa,149,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:116,geometry_end,1,297,Embarcadero Los Aceitunos,GAMARRA,Activa,60,True,11,Gamarra,3.3.2,Embarcadero Los Aceitunos:,unknown,cargo|mixed,ASOTRAFLUVIAL y AGROMOL S.A|SERFLUSUR S.A.S,1.0,strong,11,Si,Si
+rutas_fluvial_pasajeros:116,geometry_end,2,190,Muelle Gamarra,GAMARRA,Activa,394,False,11,Gamarra,3.3.1,Muelle de Gamarra:,informal,informal|cargo|mixed,,1.0,strong,11,Si,Si
+rutas_fluvial_pasajeros:116,geometry_end,3,444,Puerto Bolívar,MORALES,Activa,823,False,,,,,,,,,,05,Si,Si
+rutas_fluvial_pasajeros:117,geometry_start,1,227,Embarcadero Informal de Carga,MAGANGUÉ,Activa,25,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:117,geometry_start,2,225,Muelle Cootraimag,MAGANGUÉ,Activa,77,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:117,geometry_start,3,595,Terminal de Transporte Multimodal de Magangué,Magangué,Inactiva,206,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:117,geometry_end,1,547,,Pinillos,,3,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:119,geometry_start,1,556,Guaitadó,Guaitadó,,17,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:119,geometry_end,1,557,,LLORO,,83,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:121,geometry_start,1,563,Santa María,Santa María,,24,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:124,geometry_start,1,557,,LLORO,,80,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:124,geometry_end,1,560,La Vuelta,Lloró,,2,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:125,geometry_start,1,560,La Vuelta,Lloró,,5,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:125,geometry_end,1,17,Malecón Jairo Varela,QUIBDÓ,Activa,7,True,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:125,geometry_end,2,63,Muelle Mercado de Quibdó 2,QUIBDÓ,Activa,241,True,12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,mixed,informal|licensed_operator|cargo|mixed,,0.73,strong,12,Si,Si
+rutas_fluvial_pasajeros:125,geometry_end,3,62,Muelle Mercado de Quibdó 1,QUIBDÓ,Activa,311,False,12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,mixed,informal|licensed_operator|cargo|mixed,,0.73,strong,12,Si,Si
+rutas_fluvial_pasajeros:126,geometry_start,1,68,"Muelle Sector los Álamos, Quibdó",QUIBDÓ,Activa,4,True,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:126,geometry_start,2,62,Muelle Mercado de Quibdó 1,QUIBDÓ,Activa,170,True,12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,mixed,informal|licensed_operator|cargo|mixed,,0.73,strong,12,Si,Si
+rutas_fluvial_pasajeros:126,geometry_start,3,17,Malecón Jairo Varela,QUIBDÓ,Activa,474,False,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:127,geometry_start,1,568,San Isidro Río Quito,San Isidro,,115,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:127,geometry_end,1,17,Malecón Jairo Varela,QUIBDÓ,Activa,1,True,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:127,geometry_end,2,63,Muelle Mercado de Quibdó 2,QUIBDÓ,Activa,248,True,12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,mixed,informal|licensed_operator|cargo|mixed,,0.73,strong,12,Si,Si
+rutas_fluvial_pasajeros:127,geometry_end,3,62,Muelle Mercado de Quibdó 1,QUIBDÓ,Activa,304,False,12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,mixed,informal|licensed_operator|cargo|mixed,,0.73,strong,12,Si,Si
+rutas_fluvial_pasajeros:130,geometry_start,1,120,Muelle de Carga Unguía,UNGUÍA,Activa,161,True,12,Unguía,4.1.5,Muelle de Carga Unguía,informal,informal|not_operating_at_visit|no_public_passenger_service|cargo,,1.0,strong,12,No,Si
+rutas_fluvial_pasajeros:130,geometry_start,2,122,Puerto de Pasajero de Unguía,UNGUÍA,Activa,237,True,12,Unguía,4.1.4,Muelle de Pasajeros Unguía,unknown,,,0.59,weak,12,No,Si
+rutas_fluvial_pasajeros:131,geometry_start,1,569,Yuto,Yuto,,1,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:131,geometry_end,1,17,Malecón Jairo Varela,QUIBDÓ,Activa,12,True,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:131,geometry_end,2,63,Muelle Mercado de Quibdó 2,QUIBDÓ,Activa,257,False,12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,mixed,informal|licensed_operator|cargo|mixed,,0.73,strong,12,Si,Si
+rutas_fluvial_pasajeros:131,geometry_end,3,62,Muelle Mercado de Quibdó 1,QUIBDÓ,Activa,293,False,12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,mixed,informal|licensed_operator|cargo|mixed,,0.73,strong,12,Si,Si
+rutas_fluvial_pasajeros:134,geometry_end,1,4,Embarcadero Pachanga,NECHÍ,Activa,76,True,,,,,,,,,,02,Si,Si
+rutas_fluvial_pasajeros:134,geometry_end,2,664,Embarcadero San Bartolo,PUERTO BERRIO,Activa,80,True,,,,,,,,,,02,Si,Si
+rutas_fluvial_pasajeros:134,geometry_end,3,601,Muelles de Puerto Berrio,Puerto Berrío,Activa,186,True,02,Puerto Berrío,1.3.1,Verificación de la Infraestructura y el Transporte Fluvial en el Municipio:,informal,informal|cargo,,0.53,weak,02,Si,Si
+rutas_fluvial_pasajeros:135,geometry_start,1,577,Muelle Turístico  Mabel,Puerto Gaitán,Activa,111,True,,,,,,,,,,20,Si,Si
+rutas_fluvial_pasajeros:135,geometry_start,2,23,Embarcadero de Puerto Gaitán,PUERTO GAITÁN,Activa,117,True,20,Puerto Gaitán,1.3.1,Muelle de carga de Puerto Gaitán,informal,informal|cargo,,0.57,weak,20,Si,Si
+rutas_fluvial_pasajeros:135,geometry_start,3,844,Vaivén,Puerto Gaitán,Activa,122,True,,,,,,,,,,20,Si,Si
+rutas_fluvial_pasajeros:135,geometry_end,1,408,Punto de descargue de Material de Arrastre (privado),PUERTO CARREÑO,Inactiva,9,True,,,,,,,,,,30,No,Si
+rutas_fluvial_pasajeros:135,geometry_end,2,219,Muelle Internacional INVÍAS,PUERTO CARREÑO,Inactiva,79,True,,,,,,,,,,30,No,Si
+rutas_fluvial_pasajeros:135,geometry_end,3,210,Punto de Carga Puerto Carreño,PUERTO CARREÑO,Activa,140,True,,,,,,,,,,30,No,Si
+rutas_fluvial_pasajeros:136,geometry_start,1,451,Muelle Cañandongo,RÍO VIEJO,Activa,11,True,,,,,,,,,,05,Si,No
+rutas_fluvial_pasajeros:136,geometry_start,2,450,Puerto de Carga,RÍO VIEJO,Activa,172,True,,,,,,,,,,05,Si,No
+rutas_fluvial_pasajeros:136,geometry_start,3,739,Puerto de Rio Viejo,Rio Viejo,Activa,246,True,,,,,,,,,,05,Si,No
+rutas_fluvial_pasajeros:136,geometry_end,1,441,Muelle La Gloria,LA GLORIA,Activa,43,True,,,,,,,,,,11,Si,Si
+rutas_fluvial_pasajeros:137,geometry_start,1,257,Muelle de la primavera,LA PRIMAVERA,Activa,24,True,,,,,,,,,,30,No,Si
+rutas_fluvial_pasajeros:137,geometry_end,1,408,Punto de descargue de Material de Arrastre (privado),PUERTO CARREÑO,Inactiva,9,True,,,,,,,,,,30,No,Si
+rutas_fluvial_pasajeros:137,geometry_end,2,219,Muelle Internacional INVÍAS,PUERTO CARREÑO,Inactiva,64,True,,,,,,,,,,30,No,Si
+rutas_fluvial_pasajeros:137,geometry_end,3,210,Punto de Carga Puerto Carreño,PUERTO CARREÑO,Activa,122,True,,,,,,,,,,30,No,Si
+rutas_fluvial_pasajeros:138,geometry_end,1,68,"Muelle Sector los Álamos, Quibdó",QUIBDÓ,Activa,25,True,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:138,geometry_end,2,62,Muelle Mercado de Quibdó 1,QUIBDÓ,Activa,194,True,12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,mixed,informal|licensed_operator|cargo|mixed,,0.73,strong,12,Si,Si
+rutas_fluvial_pasajeros:138,geometry_end,3,17,Malecón Jairo Varela,QUIBDÓ,Activa,498,False,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:139,geometry_start,1,120,Muelle de Carga Unguía,UNGUÍA,Activa,79,True,12,Unguía,4.1.5,Muelle de Carga Unguía,informal,informal|not_operating_at_visit|no_public_passenger_service|cargo,,1.0,strong,12,No,Si
+rutas_fluvial_pasajeros:139,geometry_start,2,122,Puerto de Pasajero de Unguía,UNGUÍA,Activa,163,True,12,Unguía,4.1.4,Muelle de Pasajeros Unguía,unknown,,,0.59,weak,12,No,Si
+rutas_fluvial_pasajeros:141,geometry_end,1,23,Embarcadero de Puerto Gaitán,PUERTO GAITÁN,Activa,66,True,20,Puerto Gaitán,1.3.1,Muelle de carga de Puerto Gaitán,informal,informal|cargo,,0.57,weak,20,Si,Si
+rutas_fluvial_pasajeros:141,geometry_end,2,577,Muelle Turístico  Mabel,Puerto Gaitán,Activa,148,True,,,,,,,,,,20,Si,Si
+rutas_fluvial_pasajeros:141,geometry_end,3,844,Vaivén,Puerto Gaitán,Activa,165,True,,,,,,,,,,20,Si,Si
+rutas_fluvial_pasajeros:142,geometry_start,1,510,EMBARCADERO PUERTO ROSARIO,PUERTO GUZMAN,Activa,52,True,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:142,geometry_end,1,90,Estación de Combustible Misael de Solano,SOLANO,Activa,26,True,08,Solano,3.2.4,Estación de Combustible Misael,unknown,,,0.8,strong,08,Si,Si
+rutas_fluvial_pasajeros:142,geometry_end,2,86,Muelle Principal de Solano,SOLANO,Activa,47,True,08,Solano,3.2.2,Muelle Principal,unknown,,,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:142,geometry_end,3,89,Muelle de Carga de Solano,SOLANO,Activa,63,True,08,Solano,3.2.3,Embarcadero de Carga,unknown,cargo,,0.54,weak,08,Si,Si
+rutas_fluvial_pasajeros:143,geometry_start,1,297,Embarcadero Los Aceitunos,GAMARRA,Activa,5,True,11,Gamarra,3.3.2,Embarcadero Los Aceitunos:,unknown,cargo|mixed,ASOTRAFLUVIAL y AGROMOL S.A|SERFLUSUR S.A.S,1.0,strong,11,Si,Si
+rutas_fluvial_pasajeros:143,geometry_start,2,190,Muelle Gamarra,GAMARRA,Activa,459,False,11,Gamarra,3.3.1,Muelle de Gamarra:,informal,informal|cargo|mixed,,1.0,strong,11,Si,Si
+rutas_fluvial_pasajeros:143,geometry_start,3,444,Puerto Bolívar,MORALES,Activa,784,False,,,,,,,,,,05,Si,Si
+rutas_fluvial_pasajeros:143,geometry_end,1,155,MUELLE COOTRANSFLUCAP,EL BANCO,Activa,23,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:143,geometry_end,2,199,Muelle El Peñon - Asotrapacape,EL BANCO,Inactiva,27,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:143,geometry_end,3,200,Embarcadero de Carga de El Banco,EL BANCO,Activa,31,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:144,geometry_start,1,680,Puerto Cerro de Burgos,Simití,Activa,135,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:144,geometry_end,1,239,Terminal fluvial de Barrancabermeja Yuma,BARRANCABERMEJA,Activa,10,True,,,,,,,,,,25,No,Si
+rutas_fluvial_pasajeros:145,geometry_start,1,510,EMBARCADERO PUERTO ROSARIO,PUERTO GUZMAN,Activa,16,True,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:145,geometry_end,1,127,Muelle Las Lajas,SOLITA,Activa,17,True,08,Solita,2.2.1,Embarcadero las Lajas,unknown,,,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:145,geometry_end,2,34,Muelle Principal De Solita,SOLITA,Activa,27,True,08,Solita,2.2.2,Muelle Principal,licensed,licensed_operator,,0.59,weak,08,Si,Si
+rutas_fluvial_pasajeros:145,geometry_end,3,85,Muelle de la Estación de Servicio de la Esperanza,SOLITA,Activa,66,True,08,Solita,2.2.4,Muelle de la Estación de Servicio de la Esperanza,unknown,no_public_passenger_service,,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:146,geometry_start,1,510,EMBARCADERO PUERTO ROSARIO,PUERTO GUZMAN,Activa,6,True,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:146,geometry_end,1,24,Estacionamiento De La Bomba De Nueva Esperanza,CURILLO,Activa,49,True,08,Curillo,1.2.1,Estacionamiento de la Bomba de Nueva Esperanza,unknown,,,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:146,geometry_end,2,27,Puerto Platanero De Curillo,CURILLO,Activa,62,True,08,Curillo,1.2.6,Puerto Platanero,unknown,,,0.58,weak,08,Si,Si
+rutas_fluvial_pasajeros:146,geometry_end,3,42,Muelle Principal De Curillo,CURILLO,Activa,176,True,08,Curillo,1.2.2,Muelle Principal de Curillo,licensed,licensed_operator,,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:148,geometry_end,1,680,Puerto Cerro de Burgos,Simití,Activa,145,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:149,geometry_end,1,190,Muelle Gamarra,GAMARRA,Activa,13,True,11,Gamarra,3.3.1,Muelle de Gamarra:,informal,informal|cargo|mixed,,1.0,strong,11,Si,Si
+rutas_fluvial_pasajeros:149,geometry_end,2,297,Embarcadero Los Aceitunos,GAMARRA,Activa,454,False,11,Gamarra,3.3.2,Embarcadero Los Aceitunos:,unknown,cargo|mixed,ASOTRAFLUVIAL y AGROMOL S.A|SERFLUSUR S.A.S,1.0,strong,11,Si,Si
+rutas_fluvial_pasajeros:150,geometry_start,1,230,Puerto Callejón de las Esteras,MAGANGUÉ,Activa,50,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:150,geometry_start,2,226,Muelle Informal de Pasajeros,MAGANGUÉ,Activa,123,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:150,geometry_start,3,229,"Puerto Plaza La Candelaria, Magangué",MAGANGUÉ,Activa,165,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:150,geometry_end,1,811,Puerto La Gasolinera,Guarandá,Activa,347,False,,,,,,,,,,26,Si,Si
+rutas_fluvial_pasajeros:150,geometry_end,2,809,Puerto Coca Cola,Guaranda,Activa,617,False,,,,,,,,,,26,Si,Si
+rutas_fluvial_pasajeros:150,geometry_end,3,587,Puerto de la playa,Guaranda,Activa,769,False,,,,,,,,,,26,Si,Si
+rutas_fluvial_pasajeros:151,geometry_start,1,120,Muelle de Carga Unguía,UNGUÍA,Activa,26,True,12,Unguía,4.1.5,Muelle de Carga Unguía,informal,informal|not_operating_at_visit|no_public_passenger_service|cargo,,1.0,strong,12,No,Si
+rutas_fluvial_pasajeros:151,geometry_start,2,122,Puerto de Pasajero de Unguía,UNGUÍA,Activa,98,True,12,Unguía,4.1.4,Muelle de Pasajeros Unguía,unknown,,,0.59,weak,12,No,Si
+rutas_fluvial_pasajeros:151,geometry_end,1,562,Tanela,Tanela,,3,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:153,geometry_start,1,120,Muelle de Carga Unguía,UNGUÍA,Activa,7,True,12,Unguía,4.1.5,Muelle de Carga Unguía,informal,informal|not_operating_at_visit|no_public_passenger_service|cargo,,1.0,strong,12,No,Si
+rutas_fluvial_pasajeros:153,geometry_start,2,122,Puerto de Pasajero de Unguía,UNGUÍA,Activa,83,True,12,Unguía,4.1.4,Muelle de Pasajeros Unguía,unknown,,,0.59,weak,12,No,Si
+rutas_fluvial_pasajeros:154,geometry_start,1,226,Muelle Informal de Pasajeros,MAGANGUÉ,Activa,12,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:154,geometry_start,2,230,Puerto Callejón de las Esteras,MAGANGUÉ,Activa,172,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:154,geometry_start,3,229,"Puerto Plaza La Candelaria, Magangué",MAGANGUÉ,Activa,293,False,,,,,,,,,,,,
+rutas_fluvial_pasajeros:154,geometry_end,1,339,Muelle de Cormagdalena o Cootransflumag,EL BANCO,Inactiva,459,False,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:154,geometry_end,2,836,Muelle fluvial de Carga del el Banco Magdalena,El Banco,Inactiva,459,False,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:154,geometry_end,3,199,Muelle El Peñon - Asotrapacape,EL BANCO,Inactiva,469,False,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:155,geometry_start,1,510,EMBARCADERO PUERTO ROSARIO,PUERTO GUZMAN,Activa,4,True,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:155,geometry_end,1,79,Muelle de la Estación de Servicios de Sincelejo,SOLITA,Activa,8,True,08,Solita,2.2.3,Muelle de la Estación de servicio de Sincelejo,unknown,,,0.69,strong,08,Si,Si
+rutas_fluvial_pasajeros:155,geometry_end,2,85,Muelle de la Estación de Servicio de la Esperanza,SOLITA,Activa,10,True,08,Solita,2.2.4,Muelle de la Estación de Servicio de la Esperanza,unknown,no_public_passenger_service,,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:155,geometry_end,3,87,Muelle el Balcón de Las Aguas,SOLITA,Activa,43,True,08,Solita,2.2.5,Muelle el Balcón de las Aguas,unknown,,,1.0,strong,08,Si,Si
+rutas_fluvial_pasajeros:156,geometry_start,1,448,Muelle COOTRANSFLUTER,RÍO VIEJO,Activa,70,True,,,,,,,,,,05,Si,No
+rutas_fluvial_pasajeros:156,geometry_start,2,739,Puerto de Rio Viejo,Rio Viejo,Activa,72,True,,,,,,,,,,05,Si,No
+rutas_fluvial_pasajeros:156,geometry_start,3,451,Muelle Cañandongo,RÍO VIEJO,Activa,181,True,,,,,,,,,,05,Si,No
+rutas_fluvial_pasajeros:156,geometry_end,1,155,MUELLE COOTRANSFLUCAP,EL BANCO,Activa,21,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:156,geometry_end,2,200,Embarcadero de Carga de El Banco,EL BANCO,Activa,31,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:156,geometry_end,3,199,Muelle El Peñon - Asotrapacape,EL BANCO,Inactiva,56,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:157,geometry_end,1,227,Embarcadero Informal de Carga,MAGANGUÉ,Activa,72,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:157,geometry_end,2,225,Muelle Cootraimag,MAGANGUÉ,Activa,94,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:157,geometry_end,3,595,Terminal de Transporte Multimodal de Magangué,Magangué,Inactiva,206,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:158,geometry_start,1,582,Puerto de la Colechera,Calamar,Activa,56,True,,,,,,,,,,05,Si,No
+rutas_fluvial_pasajeros:158,geometry_start,2,646,Puerto De Calamar,Calamar,Inactiva,78,True,16,Calamar,3.2.1,Muelle de carga de Calamar,informal,informal|cargo,Transyurupari S.A.S,0.58,weak,05,Si,No
+rutas_fluvial_pasajeros:158,geometry_start,3,647,Puerto Calamar Lanchas Rio Arriba,Calamar,Activa,310,False,,,,,,,,,,05,Si,No
+rutas_fluvial_pasajeros:158,geometry_end,1,72,Muelle de Bazurto,CARTAGENA,Activa,15,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:159,geometry_start,1,313,Muelle el Chino,BAJO BAUDÓ,Activa,635,False,12,Bajo Baudó,7.2.4,Muelle El Chino,unknown,,,1.0,strong,12,Si,Si
+rutas_fluvial_pasajeros:159,geometry_start,2,317,Muelle de Santos,BAJO BAUDÓ,Activa,638,False,12,Bajo Baudó,7.2.5,Muelle de Santos,unknown,,,1.0,strong,12,Si,Si
+rutas_fluvial_pasajeros:159,geometry_start,3,309,Malecón Pizarro,BAJO BAUDÓ,Activa,806,False,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:159,geometry_end,1,549,Puerto Meluk,Puerto Meluk,,3,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:160,geometry_start,1,239,Terminal fluvial de Barrancabermeja Yuma,BARRANCABERMEJA,Activa,40,True,,,,,,,,,,25,No,Si
+rutas_fluvial_pasajeros:160,geometry_end,1,297,Embarcadero Los Aceitunos,GAMARRA,Activa,15,True,11,Gamarra,3.3.2,Embarcadero Los Aceitunos:,unknown,cargo|mixed,ASOTRAFLUVIAL y AGROMOL S.A|SERFLUSUR S.A.S,1.0,strong,11,Si,Si
+rutas_fluvial_pasajeros:160,geometry_end,2,190,Muelle Gamarra,GAMARRA,Activa,439,False,11,Gamarra,3.3.1,Muelle de Gamarra:,informal,informal|cargo|mixed,,1.0,strong,11,Si,Si
+rutas_fluvial_pasajeros:160,geometry_end,3,444,Puerto Bolívar,MORALES,Activa,794,False,,,,,,,,,,05,Si,Si
+rutas_fluvial_pasajeros:161,geometry_start,1,442,Puerto Buenavista,ARENAL,Activa,17,True,,,,,,,,,,05,Si,Si
+rutas_fluvial_pasajeros:161,geometry_start,2,443,Puerto Las Palmas,ARENAL,Activa,1000,False,,,,,,,,,,05,Si,Si
+rutas_fluvial_pasajeros:161,geometry_end,1,441,Muelle La Gloria,LA GLORIA,Activa,49,True,,,,,,,,,,11,Si,Si
+rutas_fluvial_pasajeros:162,geometry_end,1,231,Embarcadero Sector Naviera,MAGANGUÉ,Activa,78,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:162,geometry_end,2,652,La Marquetalia – Naviera Central S.A,MAGANGUE,Inactiva,78,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:162,geometry_end,3,650,MUELLE LA CANDELARIA,MAGANGUE,Activa,558,False,,,,,,,,,,,,
+rutas_fluvial_pasajeros:163,geometry_end,1,549,Puerto Meluk,Puerto Meluk,,0,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:164,geometry_end,1,230,Puerto Callejón de las Esteras,MAGANGUÉ,Activa,29,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:164,geometry_end,2,229,"Puerto Plaza La Candelaria, Magangué",MAGANGUÉ,Activa,125,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:164,geometry_end,3,651,SECTOR LA PEÑA,MAGANGUE,Activa,139,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:165,geometry_end,1,651,SECTOR LA PEÑA,MAGANGUE,Activa,24,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:165,geometry_end,2,229,"Puerto Plaza La Candelaria, Magangué",MAGANGUÉ,Activa,65,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:165,geometry_end,3,230,Puerto Callejón de las Esteras,MAGANGUÉ,Activa,166,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:166,geometry_end,1,651,SECTOR LA PEÑA,MAGANGUE,Activa,60,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:166,geometry_end,2,229,"Puerto Plaza La Candelaria, Magangué",MAGANGUÉ,Activa,98,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:166,geometry_end,3,230,Puerto Callejón de las Esteras,MAGANGUÉ,Activa,160,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:167,geometry_end,1,226,Muelle Informal de Pasajeros,MAGANGUÉ,Activa,53,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:167,geometry_end,2,230,Puerto Callejón de las Esteras,MAGANGUÉ,Activa,209,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:167,geometry_end,3,229,"Puerto Plaza La Candelaria, Magangué",MAGANGUÉ,Activa,329,False,,,,,,,,,,,,
+rutas_fluvial_pasajeros:168,geometry_start,1,680,Puerto Cerro de Burgos,Simití,Activa,139,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:168,geometry_end,1,239,Terminal fluvial de Barrancabermeja Yuma,BARRANCABERMEJA,Activa,45,True,,,,,,,,,,25,No,Si
+rutas_fluvial_pasajeros:169,geometry_start,1,239,Terminal fluvial de Barrancabermeja Yuma,BARRANCABERMEJA,Activa,38,True,,,,,,,,,,25,No,Si
+rutas_fluvial_pasajeros:169,geometry_end,1,230,Puerto Callejón de las Esteras,MAGANGUÉ,Activa,63,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:169,geometry_end,2,226,Muelle Informal de Pasajeros,MAGANGUÉ,Activa,101,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:169,geometry_end,3,229,"Puerto Plaza La Candelaria, Magangué",MAGANGUÉ,Activa,183,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:170,geometry_end,1,227,Embarcadero Informal de Carga,MAGANGUÉ,Activa,194,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:170,geometry_end,2,226,Muelle Informal de Pasajeros,MAGANGUÉ,Activa,229,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:170,geometry_end,3,225,Muelle Cootraimag,MAGANGUÉ,Activa,248,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:171,geometry_start,1,13,Puerto Principal De Sucre,SUCRE,Activa,87,True,,,,,,,,,,26,Si,Si
+rutas_fluvial_pasajeros:171,geometry_end,1,225,Muelle Cootraimag,MAGANGUÉ,Activa,36,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:171,geometry_end,2,595,Terminal de Transporte Multimodal de Magangué,Magangué,Inactiva,95,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:171,geometry_end,3,227,Embarcadero Informal de Carga,MAGANGUÉ,Activa,100,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:172,geometry_start,1,204,Puerto de Cootranechí,EL BAGRE,Activa,82,True,02,El Bagre,7.2.2,Embarcadero Puerto Cootranechí,mixed,informal|licensed_operator,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:172,geometry_start,2,203,Puerto de la Acción Comunal,EL BAGRE,Activa,205,True,02,El Bagre,7.2.1,Embarcadero Puerto de la Acción Comunal,licensed,licensed_operator,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:172,geometry_start,3,392,Puerto del Ferry,EL BAGRE,Activa,304,False,02,El Bagre,7.2.3,Embarcadero Puerto del Ferry,informal,informal,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:172,geometry_end,1,43,Puerto Las flores,NECHÍ,Activa,102,True,02,Nechí,8.2.4,Embarcadero Puerto Las Flores,informal,informal,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:172,geometry_end,2,50,Muelle de Nechí o Puerto Libano,NECHÍ,Activa,113,True,02,Nechí,8.2.5,Muelle de Nechí,informal,informal,,0.54,weak,02,Si,Si
+rutas_fluvial_pasajeros:172,geometry_end,3,30,PUERTO LA CASONA,NECHÍ,Activa,154,True,02,Nechí,8.2.3,Embarcadero Puerto de la Casona,informal,informal|cargo,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:173,geometry_start,1,157,Puerto del El Bagre - Sector Las Piñas,ZARAGOZA,Activa,3,True,,,,,,,,,,02,Si,Si
+rutas_fluvial_pasajeros:173,geometry_start,2,153,Puerto de Cootransunidos,ZARAGOZA,Activa,111,True,02,Zaragoza,6.2.1,Embarcadero Puerto de Cootransunidos,informal,informal,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:173,geometry_start,3,673,Embarcadero Coostransunidos - Sector Bomba Terpel,Zaragoza,Activa,178,True,,,,,,,,,,02,Si,Si
+rutas_fluvial_pasajeros:173,geometry_end,1,206,Puerto Tigui,EL BAGRE,Activa,87,True,02,El Bagre,7.2.4,Embarcadero Puerto Tigui,informal,informal,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:173,geometry_end,2,394,Embarcadero de Transtigui,EL BAGRE,Activa,181,True,02,El Bagre,7.2.5,Embarcadero de Transtigui,unknown,cargo,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:173,geometry_end,3,203,Puerto de la Acción Comunal,EL BAGRE,Activa,199,True,02,El Bagre,7.2.1,Embarcadero Puerto de la Acción Comunal,licensed,licensed_operator,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:174,geometry_end,1,392,Puerto del Ferry,EL BAGRE,Activa,24,True,02,El Bagre,7.2.3,Embarcadero Puerto del Ferry,informal,informal,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:174,geometry_end,2,204,Puerto de Cootranechí,EL BAGRE,Activa,331,False,02,El Bagre,7.2.2,Embarcadero Puerto Cootranechí,mixed,informal|licensed_operator,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:174,geometry_end,3,203,Puerto de la Acción Comunal,EL BAGRE,Activa,489,False,02,El Bagre,7.2.1,Embarcadero Puerto de la Acción Comunal,licensed,licensed_operator,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:175,geometry_end,1,203,Puerto de la Acción Comunal,EL BAGRE,Activa,45,True,02,El Bagre,7.2.1,Embarcadero Puerto de la Acción Comunal,licensed,licensed_operator,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:175,geometry_end,2,204,Puerto de Cootranechí,EL BAGRE,Activa,141,True,02,El Bagre,7.2.2,Embarcadero Puerto Cootranechí,mixed,informal|licensed_operator,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:175,geometry_end,3,206,Puerto Tigui,EL BAGRE,Activa,284,False,02,El Bagre,7.2.4,Embarcadero Puerto Tigui,informal,informal,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:177,geometry_start,1,364,Muelle Bocachico,RIOSUCIO,Activa,33,True,,,,,,,,,,12,No,Si
+rutas_fluvial_pasajeros:177,geometry_start,2,589,Muelle el Pescador,Riosucio,Activa,38,True,,,,,,,,,,12,No,Si
+rutas_fluvial_pasajeros:178,geometry_start,1,454,Muelle Regidor,REGIDOR,Activa,67,True,,,,,,,,,,05,Si,Si
+rutas_fluvial_pasajeros:178,geometry_start,2,456,Puerto Ferri La Gloria,LA GLORIA,Activa,458,False,,,,,,,,,,11,Si,Si
+rutas_fluvial_pasajeros:178,geometry_start,3,740,Puerto regidor,Regidor,Activa,622,False,,,,,,,,,,05,Si,Si
+rutas_fluvial_pasajeros:178,geometry_end,1,441,Muelle La Gloria,LA GLORIA,Activa,50,True,,,,,,,,,,11,Si,Si
+rutas_fluvial_pasajeros:179,geometry_start,1,570,Vigía del Fuerte,Vigía del Fuerte,,31,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:180,geometry_start,1,62,Muelle Mercado de Quibdó 1,QUIBDÓ,Activa,20,True,12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,mixed,informal|licensed_operator|cargo|mixed,,0.73,strong,12,Si,Si
+rutas_fluvial_pasajeros:180,geometry_start,2,68,"Muelle Sector los Álamos, Quibdó",QUIBDÓ,Activa,159,True,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:180,geometry_start,3,17,Malecón Jairo Varela,QUIBDÓ,Activa,319,False,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:181,geometry_start,1,120,Muelle de Carga Unguía,UNGUÍA,Activa,42,True,12,Unguía,4.1.5,Muelle de Carga Unguía,informal,informal|not_operating_at_visit|no_public_passenger_service|cargo,,1.0,strong,12,No,Si
+rutas_fluvial_pasajeros:181,geometry_start,2,122,Puerto de Pasajero de Unguía,UNGUÍA,Activa,61,True,12,Unguía,4.1.4,Muelle de Pasajeros Unguía,unknown,,,0.59,weak,12,No,Si
+rutas_fluvial_pasajeros:182,geometry_start,1,239,Terminal fluvial de Barrancabermeja Yuma,BARRANCABERMEJA,Activa,38,True,,,,,,,,,,25,No,Si
+rutas_fluvial_pasajeros:182,geometry_end,1,339,Muelle de Cormagdalena o Cootransflumag,EL BANCO,Inactiva,186,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:182,geometry_end,2,836,Muelle fluvial de Carga del el Banco Magdalena,El Banco,Inactiva,186,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:182,geometry_end,3,199,Muelle El Peñon - Asotrapacape,EL BANCO,Inactiva,197,True,,,,,,,,,,19,Si,Si
+rutas_fluvial_pasajeros:183,geometry_start,1,239,Terminal fluvial de Barrancabermeja Yuma,BARRANCABERMEJA,Activa,7,True,,,,,,,,,,25,No,Si
+rutas_fluvial_pasajeros:183,geometry_end,1,190,Muelle Gamarra,GAMARRA,Activa,21,True,11,Gamarra,3.3.1,Muelle de Gamarra:,informal,informal|cargo|mixed,,1.0,strong,11,Si,Si
+rutas_fluvial_pasajeros:183,geometry_end,2,297,Embarcadero Los Aceitunos,GAMARRA,Activa,434,False,11,Gamarra,3.3.2,Embarcadero Los Aceitunos:,unknown,cargo|mixed,ASOTRAFLUVIAL y AGROMOL S.A|SERFLUSUR S.A.S,1.0,strong,11,Si,Si
+rutas_fluvial_pasajeros:184,geometry_start,1,664,Embarcadero San Bartolo,PUERTO BERRIO,Activa,40,True,,,,,,,,,,02,Si,Si
+rutas_fluvial_pasajeros:184,geometry_start,2,4,Embarcadero Pachanga,NECHÍ,Activa,118,True,,,,,,,,,,02,Si,Si
+rutas_fluvial_pasajeros:184,geometry_start,3,601,Muelles de Puerto Berrio,Puerto Berrío,Activa,229,True,02,Puerto Berrío,1.3.1,Verificación de la Infraestructura y el Transporte Fluvial en el Municipio:,informal,informal|cargo,,0.53,weak,02,Si,Si
+rutas_fluvial_pasajeros:184,geometry_end,1,239,Terminal fluvial de Barrancabermeja Yuma,BARRANCABERMEJA,Activa,32,True,,,,,,,,,,25,No,Si
+rutas_fluvial_pasajeros:185,geometry_start,1,239,Terminal fluvial de Barrancabermeja Yuma,BARRANCABERMEJA,Activa,34,True,,,,,,,,,,25,No,Si
+rutas_fluvial_pasajeros:186,geometry_start,1,680,Puerto Cerro de Burgos,Simití,Activa,130,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:186,geometry_end,1,239,Terminal fluvial de Barrancabermeja Yuma,BARRANCABERMEJA,Activa,15,True,,,,,,,,,,25,No,Si
+rutas_fluvial_pasajeros:187,geometry_start,1,239,Terminal fluvial de Barrancabermeja Yuma,BARRANCABERMEJA,Activa,30,True,,,,,,,,,,25,No,Si
+rutas_fluvial_pasajeros:187,geometry_end,1,238,Embarcadero Detrás de la Bomba de Gasolina,CANTAGALLO,Inactiva,16,True,,,,,,,,,,05,Si,Si
+rutas_fluvial_pasajeros:187,geometry_end,2,800,Puerto Arena,Cantagallo,Activa,409,False,,,,,,,,,,05,Si,Si
+rutas_fluvial_pasajeros:187,geometry_end,3,796,Río Luna,Cantagallo,Inactiva,922,False,,,,,,,,,,05,Si,Si
+rutas_fluvial_pasajeros:188,geometry_end,1,239,Terminal fluvial de Barrancabermeja Yuma,BARRANCABERMEJA,Activa,25,True,,,,,,,,,,25,No,Si
+rutas_fluvial_pasajeros:189,geometry_start,1,807,Sector el arenero o puerto arena,Puerto Wilches,Activa,186,True,,,,,,,,,,25,Si,Si
+rutas_fluvial_pasajeros:190,geometry_start,1,605,Embarcadero de Cootranspuertoasis o Balsas Azules,Puerto Leguizamo,Activa,51,True,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:190,geometry_start,2,608,Muelle Principal,Puerto Leguizamo,Activa,66,True,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:190,geometry_start,3,526,MUELLE LINEA AMARILLA,PUERTO LEGUIZAMO,Activa,116,True,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:190,geometry_end,1,520,EMBARCADERO LA PLAYA HON KON,PUERTO ASIS,Activa,18,True,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:191,geometry_end,1,153,Puerto de Cootransunidos,ZARAGOZA,Activa,7,True,02,Zaragoza,6.2.1,Embarcadero Puerto de Cootransunidos,informal,informal,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:191,geometry_end,2,673,Embarcadero Coostransunidos - Sector Bomba Terpel,Zaragoza,Activa,84,True,,,,,,,,,,02,Si,Si
+rutas_fluvial_pasajeros:191,geometry_end,3,157,Puerto del El Bagre - Sector Las Piñas,ZARAGOZA,Activa,103,True,,,,,,,,,,02,Si,Si
+rutas_fluvial_pasajeros:192,geometry_end,1,153,Puerto de Cootransunidos,ZARAGOZA,Activa,4,True,02,Zaragoza,6.2.1,Embarcadero Puerto de Cootransunidos,informal,informal,,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:192,geometry_end,2,673,Embarcadero Coostransunidos - Sector Bomba Terpel,Zaragoza,Activa,81,True,,,,,,,,,,02,Si,Si
+rutas_fluvial_pasajeros:192,geometry_end,3,157,Puerto del El Bagre - Sector Las Piñas,ZARAGOZA,Activa,106,True,,,,,,,,,,02,Si,Si
+rutas_fluvial_pasajeros:193,geometry_start,1,257,Muelle de la primavera,LA PRIMAVERA,Activa,193,True,,,,,,,,,,30,No,Si
+rutas_fluvial_pasajeros:193,geometry_end,1,18,Muelle de Puerto Gaitán,PUERTO GAITÁN,Activa,56,True,20,Puerto Gaitán,1.3.1,Muelle de carga de Puerto Gaitán,informal,informal|cargo,,0.57,weak,20,Si,Si
+rutas_fluvial_pasajeros:193,geometry_end,2,577,Muelle Turístico  Mabel,Puerto Gaitán,Activa,153,True,,,,,,,,,,20,Si,Si
+rutas_fluvial_pasajeros:193,geometry_end,3,844,Vaivén,Puerto Gaitán,Activa,179,True,,,,,,,,,,20,Si,Si
+rutas_fluvial_pasajeros:194,geometry_start,1,520,EMBARCADERO LA PLAYA HON KON,PUERTO ASIS,Activa,4,True,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:194,geometry_end,1,520,EMBARCADERO LA PLAYA HON KON,PUERTO ASIS,Activa,968,False,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:196,geometry_start,1,18,Muelle de Puerto Gaitán,PUERTO GAITÁN,Activa,34,True,20,Puerto Gaitán,1.3.1,Muelle de carga de Puerto Gaitán,informal,informal|cargo,,0.57,weak,20,Si,Si
+rutas_fluvial_pasajeros:196,geometry_start,2,577,Muelle Turístico  Mabel,Puerto Gaitán,Activa,171,True,,,,,,,,,,20,Si,Si
+rutas_fluvial_pasajeros:196,geometry_start,3,844,Vaivén,Puerto Gaitán,Activa,196,True,,,,,,,,,,20,Si,Si
+rutas_fluvial_pasajeros:196,geometry_end,1,219,Muelle Internacional INVÍAS,PUERTO CARREÑO,Inactiva,57,True,,,,,,,,,,30,No,Si
+rutas_fluvial_pasajeros:196,geometry_end,2,408,Punto de descargue de Material de Arrastre (privado),PUERTO CARREÑO,Inactiva,57,True,,,,,,,,,,30,No,Si
+rutas_fluvial_pasajeros:196,geometry_end,3,210,Punto de Carga Puerto Carreño,PUERTO CARREÑO,Activa,76,True,,,,,,,,,,30,No,Si
+rutas_fluvial_pasajeros:197,geometry_start,1,257,Muelle de la primavera,LA PRIMAVERA,Activa,41,True,,,,,,,,,,30,No,Si
+rutas_fluvial_pasajeros:197,geometry_end,1,408,Punto de descargue de Material de Arrastre (privado),PUERTO CARREÑO,Inactiva,28,True,,,,,,,,,,30,No,Si
+rutas_fluvial_pasajeros:197,geometry_end,2,219,Muelle Internacional INVÍAS,PUERTO CARREÑO,Inactiva,95,True,,,,,,,,,,30,No,Si
+rutas_fluvial_pasajeros:197,geometry_end,3,210,Punto de Carga Puerto Carreño,PUERTO CARREÑO,Activa,158,True,,,,,,,,,,30,No,Si
+rutas_fluvial_pasajeros:198,geometry_end,1,226,Muelle Informal de Pasajeros,MAGANGUÉ,Activa,36,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:198,geometry_end,2,230,Puerto Callejón de las Esteras,MAGANGUÉ,Activa,197,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:198,geometry_end,3,229,"Puerto Plaza La Candelaria, Magangué",MAGANGUÉ,Activa,318,False,,,,,,,,,,,,
+rutas_fluvial_pasajeros:201,geometry_start,1,520,EMBARCADERO LA PLAYA HON KON,PUERTO ASIS,Activa,4,True,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:201,geometry_end,1,864,EMBARCADERO DEL BALASTRO o DE LOS BALASTREROS,Puerto Leguizamó,Activa,55,True,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:201,geometry_end,2,606,Estación de Combustible Andaluz,Puerto Leguizamo,Activa,86,True,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:201,geometry_end,3,605,Embarcadero de Cootranspuertoasis o Balsas Azules,Puerto Leguizamo,Activa,89,True,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:202,geometry_end,1,520,EMBARCADERO LA PLAYA HON KON,PUERTO ASIS,Activa,25,True,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:203,geometry_start,1,517,EMBARCADERO PIÑOÑA,PUERTO CAICEDO,Activa,7,True,,,,,,,,,,23,Si,No
+rutas_fluvial_pasajeros:203,geometry_end,1,520,EMBARCADERO LA PLAYA HON KON,PUERTO ASIS,Activa,5,True,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:204,geometry_start,1,566,Paimado,Paimado,,4,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:204,geometry_end,1,17,Malecón Jairo Varela,QUIBDÓ,Activa,13,True,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:204,geometry_end,2,63,Muelle Mercado de Quibdó 2,QUIBDÓ,Activa,236,True,12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,mixed,informal|licensed_operator|cargo|mixed,,0.73,strong,12,Si,Si
+rutas_fluvial_pasajeros:204,geometry_end,3,62,Muelle Mercado de Quibdó 1,QUIBDÓ,Activa,317,False,12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,mixed,informal|licensed_operator|cargo|mixed,,0.73,strong,12,Si,Si
+rutas_fluvial_pasajeros:205,geometry_start,1,557,,LLORO,,16,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:205,geometry_end,1,566,Paimado,Paimado,,7,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:206,geometry_start,1,276,Embarcadero del Medio Baudó,MEDIO BAUDÓ,Activa,72,True,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:206,geometry_start,2,748,Muelle Mixto de Pto.Meluk-Medio Baudo,Medio Baudó,Activa,94,True,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:206,geometry_end,1,313,Muelle el Chino,BAJO BAUDÓ,Activa,636,False,12,Bajo Baudó,7.2.4,Muelle El Chino,unknown,,,1.0,strong,12,Si,Si
+rutas_fluvial_pasajeros:206,geometry_end,2,317,Muelle de Santos,BAJO BAUDÓ,Activa,638,False,12,Bajo Baudó,7.2.5,Muelle de Santos,unknown,,,1.0,strong,12,Si,Si
+rutas_fluvial_pasajeros:206,geometry_end,3,309,Malecón Pizarro,BAJO BAUDÓ,Activa,807,False,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:207,geometry_end,1,226,Muelle Informal de Pasajeros,MAGANGUÉ,Activa,166,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:207,geometry_end,2,227,Embarcadero Informal de Carga,MAGANGUÉ,Activa,238,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:207,geometry_end,3,225,Muelle Cootraimag,MAGANGUÉ,Activa,300,False,,,,,,,,,,,,
+rutas_fluvial_pasajeros:208,geometry_end,1,13,Puerto Principal De Sucre,SUCRE,Activa,17,True,,,,,,,,,,26,Si,Si
+rutas_fluvial_pasajeros:210,geometry_end,1,313,Muelle el Chino,BAJO BAUDÓ,Activa,638,False,12,Bajo Baudó,7.2.4,Muelle El Chino,unknown,,,1.0,strong,12,Si,Si
+rutas_fluvial_pasajeros:210,geometry_end,2,317,Muelle de Santos,BAJO BAUDÓ,Activa,641,False,12,Bajo Baudó,7.2.5,Muelle de Santos,unknown,,,1.0,strong,12,Si,Si
+rutas_fluvial_pasajeros:210,geometry_end,3,309,Malecón Pizarro,BAJO BAUDÓ,Activa,810,False,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:211,geometry_start,1,684,El Puerto,Puerto Boyacá,Activa,2,True,,,,,,,,,,06,Si,Si
+rutas_fluvial_pasajeros:211,geometry_start,2,196,Muelle Puerto Serviez,PUERTO BOYACÁ,Activa,7,True,,,,,,,,,,06,Si,Si
+rutas_fluvial_pasajeros:211,geometry_start,3,194,Embarcadero pesquero Puerto Serviez,PUERTO BOYACÁ,Activa,183,True,,,,,,,,,,06,Si,Si
+rutas_fluvial_pasajeros:211,geometry_end,1,294,"Muelle Puerto Inmarco, Puerto Nare",PUERTO NARE,Activa,171,True,02,Puerto Nare,2.3.1,Verificación de la Infraestructura y el Transporte Fluvial en el Municipio,informal,unlicensed|informal|licensed_operator,Cementos Argos S.A,1.0,strong,02,Si,Si
+rutas_fluvial_pasajeros:211,geometry_end,2,684,El Puerto,Puerto Boyacá,Activa,371,False,,,,,,,,,,06,Si,Si
+rutas_fluvial_pasajeros:211,geometry_end,3,196,Muelle Puerto Serviez,PUERTO BOYACÁ,Activa,377,False,,,,,,,,,,06,Si,Si
+rutas_fluvial_pasajeros:212,geometry_start,1,520,EMBARCADERO LA PLAYA HON KON,PUERTO ASIS,Activa,9,True,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:212,geometry_end,1,520,EMBARCADERO LA PLAYA HON KON,PUERTO ASIS,Activa,963,False,,,,,,,,,,23,Si,Si
+rutas_fluvial_pasajeros:221,geometry_start,1,557,,LLORO,,57,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:221,geometry_end,1,63,Muelle Mercado de Quibdó 2,QUIBDÓ,Activa,3,True,12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,mixed,informal|licensed_operator|cargo|mixed,,0.73,strong,12,Si,Si
+rutas_fluvial_pasajeros:221,geometry_end,2,17,Malecón Jairo Varela,QUIBDÓ,Activa,247,True,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:221,geometry_end,3,62,Muelle Mercado de Quibdó 1,QUIBDÓ,Activa,546,False,12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,mixed,informal|licensed_operator|cargo|mixed,,0.73,strong,12,Si,Si
+rutas_fluvial_pasajeros:222,geometry_start,1,562,Tanela,Tanela,,13,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:223,geometry_start,1,120,Muelle de Carga Unguía,UNGUÍA,Activa,38,True,12,Unguía,4.1.5,Muelle de Carga Unguía,informal,informal|not_operating_at_visit|no_public_passenger_service|cargo,,1.0,strong,12,No,Si
+rutas_fluvial_pasajeros:223,geometry_start,2,122,Puerto de Pasajero de Unguía,UNGUÍA,Activa,70,True,12,Unguía,4.1.4,Muelle de Pasajeros Unguía,unknown,,,0.59,weak,12,No,Si
+rutas_fluvial_pasajeros:224,geometry_start,1,364,Muelle Bocachico,RIOSUCIO,Activa,99,True,,,,,,,,,,12,No,Si
+rutas_fluvial_pasajeros:224,geometry_start,2,589,Muelle el Pescador,Riosucio,Activa,103,True,,,,,,,,,,12,No,Si
+rutas_fluvial_pasajeros:225,geometry_start,1,563,Santa María,Santa María,,27,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:226,geometry_start,1,566,Paimado,Paimado,,1,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:226,geometry_end,1,63,Muelle Mercado de Quibdó 2,QUIBDÓ,Activa,5,True,12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,mixed,informal|licensed_operator|cargo|mixed,,0.73,strong,12,Si,Si
+rutas_fluvial_pasajeros:226,geometry_end,2,17,Malecón Jairo Varela,QUIBDÓ,Activa,245,True,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:226,geometry_end,3,62,Muelle Mercado de Quibdó 1,QUIBDÓ,Activa,543,False,12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,mixed,informal|licensed_operator|cargo|mixed,,0.73,strong,12,Si,Si
+rutas_fluvial_pasajeros:227,geometry_start,1,570,Vigía del Fuerte,Vigía del Fuerte,,24,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:228,geometry_start,1,68,"Muelle Sector los Álamos, Quibdó",QUIBDÓ,Activa,60,True,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:228,geometry_start,2,62,Muelle Mercado de Quibdó 1,QUIBDÓ,Activa,223,True,12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,mixed,informal|licensed_operator|cargo|mixed,,0.73,strong,12,Si,Si
+rutas_fluvial_pasajeros:228,geometry_start,3,17,Malecón Jairo Varela,QUIBDÓ,Activa,525,False,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:230,geometry_start,1,362,Embarcadero Barrio Escolar - Riosucio Chocó,RIOSUCIO,Activa,113,True,12,Riosucio,12.1.2,Muelle Barrio Escolar Riosucio,mixed,informal|licensed_operator|not_operating_at_visit|no_public_passenger_service|cargo|mixed,,0.74,strong,12,No,Si
+rutas_fluvial_pasajeros:230,geometry_end,1,68,"Muelle Sector los Álamos, Quibdó",QUIBDÓ,Activa,28,True,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:230,geometry_end,2,62,Muelle Mercado de Quibdó 1,QUIBDÓ,Activa,170,True,12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,mixed,informal|licensed_operator|cargo|mixed,,0.73,strong,12,Si,Si
+rutas_fluvial_pasajeros:230,geometry_end,3,17,Malecón Jairo Varela,QUIBDÓ,Activa,473,False,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:231,geometry_start,1,68,"Muelle Sector los Álamos, Quibdó",QUIBDÓ,Activa,11,True,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:231,geometry_start,2,62,Muelle Mercado de Quibdó 1,QUIBDÓ,Activa,178,True,12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,mixed,informal|licensed_operator|cargo|mixed,,0.73,strong,12,Si,Si
+rutas_fluvial_pasajeros:231,geometry_start,3,17,Malecón Jairo Varela,QUIBDÓ,Activa,482,False,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:232,geometry_start,1,570,Vigía del Fuerte,Vigía del Fuerte,,190,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:233,geometry_start,1,589,Muelle el Pescador,Riosucio,Activa,23,True,,,,,,,,,,12,No,Si
+rutas_fluvial_pasajeros:233,geometry_start,2,364,Muelle Bocachico,RIOSUCIO,Activa,29,True,,,,,,,,,,12,No,Si
+rutas_fluvial_pasajeros:234,geometry_start,1,570,Vigía del Fuerte,Vigía del Fuerte,,165,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:234,geometry_end,1,68,"Muelle Sector los Álamos, Quibdó",QUIBDÓ,Activa,14,True,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:234,geometry_end,2,62,Muelle Mercado de Quibdó 1,QUIBDÓ,Activa,163,True,12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,mixed,informal|licensed_operator|cargo|mixed,,0.73,strong,12,Si,Si
+rutas_fluvial_pasajeros:234,geometry_end,3,17,Malecón Jairo Varela,QUIBDÓ,Activa,467,False,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:235,geometry_start,1,359,Puerto de Carmen del Darién,CARMEN DEL DARIÉN,Activa,592,False,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:235,geometry_end,1,68,"Muelle Sector los Álamos, Quibdó",QUIBDÓ,Activa,20,True,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:235,geometry_end,2,62,Muelle Mercado de Quibdó 1,QUIBDÓ,Activa,192,True,12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,mixed,informal|licensed_operator|cargo|mixed,,0.73,strong,12,Si,Si
+rutas_fluvial_pasajeros:235,geometry_end,3,17,Malecón Jairo Varela,QUIBDÓ,Activa,496,False,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:236,geometry_start,1,122,Puerto de Pasajero de Unguía,UNGUÍA,Activa,59,True,12,Unguía,4.1.4,Muelle de Pasajeros Unguía,unknown,,,0.59,weak,12,No,Si
+rutas_fluvial_pasajeros:236,geometry_start,2,120,Muelle de Carga Unguía,UNGUÍA,Activa,142,True,12,Unguía,4.1.5,Muelle de Carga Unguía,informal,informal|not_operating_at_visit|no_public_passenger_service|cargo,,1.0,strong,12,No,Si
+rutas_fluvial_pasajeros:236,geometry_end,1,68,"Muelle Sector los Álamos, Quibdó",QUIBDÓ,Activa,13,True,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:236,geometry_end,2,62,Muelle Mercado de Quibdó 1,QUIBDÓ,Activa,161,True,12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,mixed,informal|licensed_operator|cargo|mixed,,0.73,strong,12,Si,Si
+rutas_fluvial_pasajeros:236,geometry_end,3,17,Malecón Jairo Varela,QUIBDÓ,Activa,465,False,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:237,geometry_start,1,359,Puerto de Carmen del Darién,CARMEN DEL DARIÉN,Activa,621,False,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:240,geometry_start,1,442,Puerto Buenavista,ARENAL,Activa,89,True,,,,,,,,,,05,Si,Si
+rutas_fluvial_pasajeros:240,geometry_start,2,443,Puerto Las Palmas,ARENAL,Activa,970,False,,,,,,,,,,05,Si,Si
+rutas_fluvial_pasajeros:240,geometry_end,1,441,Muelle La Gloria,LA GLORIA,Activa,55,True,,,,,,,,,,11,Si,Si
+rutas_fluvial_pasajeros:241,geometry_end,1,68,"Muelle Sector los Álamos, Quibdó",QUIBDÓ,Activa,70,True,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:241,geometry_end,2,62,Muelle Mercado de Quibdó 1,QUIBDÓ,Activa,127,True,12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,mixed,informal|licensed_operator|cargo|mixed,,0.73,strong,12,Si,Si
+rutas_fluvial_pasajeros:241,geometry_end,3,17,Malecón Jairo Varela,QUIBDÓ,Activa,427,False,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:243,geometry_start,1,807,Sector el arenero o puerto arena,Puerto Wilches,Activa,214,True,,,,,,,,,,25,Si,Si
+rutas_fluvial_pasajeros:243,geometry_end,1,239,Terminal fluvial de Barrancabermeja Yuma,BARRANCABERMEJA,Activa,4,True,,,,,,,,,,25,No,Si
+rutas_fluvial_pasajeros:244,geometry_start,1,238,Embarcadero Detrás de la Bomba de Gasolina,CANTAGALLO,Inactiva,52,True,,,,,,,,,,05,Si,Si
+rutas_fluvial_pasajeros:244,geometry_start,2,800,Puerto Arena,Cantagallo,Activa,364,False,,,,,,,,,,05,Si,Si
+rutas_fluvial_pasajeros:244,geometry_start,3,796,Río Luna,Cantagallo,Inactiva,962,False,,,,,,,,,,05,Si,Si
+rutas_fluvial_pasajeros:244,geometry_end,1,239,Terminal fluvial de Barrancabermeja Yuma,BARRANCABERMEJA,Activa,42,True,,,,,,,,,,25,No,Si
+rutas_fluvial_pasajeros:245,geometry_start,1,190,Muelle Gamarra,GAMARRA,Activa,34,True,11,Gamarra,3.3.1,Muelle de Gamarra:,informal,informal|cargo|mixed,,1.0,strong,11,Si,Si
+rutas_fluvial_pasajeros:245,geometry_start,2,297,Embarcadero Los Aceitunos,GAMARRA,Activa,430,False,11,Gamarra,3.3.2,Embarcadero Los Aceitunos:,unknown,cargo|mixed,ASOTRAFLUVIAL y AGROMOL S.A|SERFLUSUR S.A.S,1.0,strong,11,Si,Si
+rutas_fluvial_pasajeros:245,geometry_end,1,442,Puerto Buenavista,ARENAL,Activa,11,True,,,,,,,,,,05,Si,Si
+rutas_fluvial_pasajeros:246,geometry_start,1,229,"Puerto Plaza La Candelaria, Magangué",MAGANGUÉ,Activa,42,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:246,geometry_start,2,651,SECTOR LA PEÑA,MAGANGUE,Activa,71,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:246,geometry_start,3,230,Puerto Callejón de las Esteras,MAGANGUÉ,Activa,151,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:246,geometry_end,1,239,Terminal fluvial de Barrancabermeja Yuma,BARRANCABERMEJA,Activa,83,True,,,,,,,,,,25,No,Si
+rutas_fluvial_pasajeros:247,geometry_start,1,576,Transporte Fluvial de Oriente,Puerto Gaitan,Activa,226,True,,,,,,,,,,20,Si,Si
+rutas_fluvial_pasajeros:247,geometry_start,2,23,Embarcadero de Puerto Gaitán,PUERTO GAITÁN,Activa,241,True,20,Puerto Gaitán,1.3.1,Muelle de carga de Puerto Gaitán,informal,informal|cargo,,0.57,weak,20,Si,Si
+rutas_fluvial_pasajeros:247,geometry_start,3,575,El Boral,Puerto Gaitán,Activa,245,True,,,,,,,,,,20,Si,Si
+rutas_fluvial_pasajeros:247,geometry_end,1,257,Muelle de la primavera,LA PRIMAVERA,Activa,215,True,,,,,,,,,,30,No,Si
+rutas_fluvial_pasajeros:248,geometry_start,1,257,Muelle de la primavera,LA PRIMAVERA,Activa,636,False,,,,,,,,,,30,No,Si
+rutas_fluvial_pasajeros:248,geometry_end,1,408,Punto de descargue de Material de Arrastre (privado),PUERTO CARREÑO,Inactiva,258,False,,,,,,,,,,30,No,Si
+rutas_fluvial_pasajeros:248,geometry_end,2,219,Muelle Internacional INVÍAS,PUERTO CARREÑO,Inactiva,320,False,,,,,,,,,,30,No,Si
+rutas_fluvial_pasajeros:248,geometry_end,3,210,Punto de Carga Puerto Carreño,PUERTO CARREÑO,Activa,324,False,,,,,,,,,,30,No,Si
+rutas_fluvial_pasajeros:249,geometry_start,1,578,Muelle de Pescadores,Puerto Gaitán,Activa,94,True,,,,,,,,,,20,Si,Si
+rutas_fluvial_pasajeros:249,geometry_start,2,579,Muelle Panabú  S.A.S,Puerto Gaitán,Activa,101,True,,,,,,,,,,20,Si,Si
+rutas_fluvial_pasajeros:249,geometry_start,3,576,Transporte Fluvial de Oriente,Puerto Gaitan,Activa,181,True,,,,,,,,,,20,Si,Si
+rutas_fluvial_pasajeros:249,geometry_end,1,220,Embarcadero Rampa Vieja,PUERTO CARREÑO,Activa,221,True,,,,,,,,,,30,No,Si
+rutas_fluvial_pasajeros:255,geometry_end,1,113,Paso Los Navegantes,ARAUQUITA,Activa,62,True,,,,,,,,,,03,Si,No
+rutas_fluvial_pasajeros:255,geometry_end,2,114,Punto Principal,ARAUQUITA,Activa,108,True,,,,,,,,,,03,Si,No
+rutas_fluvial_pasajeros:255,geometry_end,3,115,Punto de carga,ARAUQUITA,Activa,202,True,,,,,,,,,,03,Si,No
+rutas_fluvial_pasajeros:256,geometry_start,1,583,Muelle principal de Majagual,Majagual,Inactiva,16,True,,,,,,,,,,26,Si,Si
+rutas_fluvial_pasajeros:256,geometry_start,2,812,Puero Majagual,Majagual,Inactiva,98,True,,,,,,,,,,26,Si,Si
+rutas_fluvial_pasajeros:256,geometry_start,3,586,Puerto de las chalupas,Majagual,Inactiva,124,True,,,,,,,,,,26,Si,Si
+rutas_fluvial_pasajeros:256,geometry_end,1,595,Terminal de Transporte Multimodal de Magangué,Magangué,Inactiva,169,True,,,,,,,,,,,,
+rutas_fluvial_pasajeros:256,geometry_end,2,225,Muelle Cootraimag,MAGANGUÉ,Activa,299,False,,,,,,,,,,,,
+rutas_fluvial_pasajeros:256,geometry_end,3,227,Embarcadero Informal de Carga,MAGANGUÉ,Activa,364,False,,,,,,,,,,,,
+rutas_fluvial_pasajeros:258,geometry_end,1,314,El charquito,ISTMINA,Activa,12,True,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:258,geometry_end,2,316,no cuenta de infraestructura,ISTMINA,Activa,195,True,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:260,geometry_end,1,483,PUERTO EL PAUJIL,INÍRIDA,Activa,153,True,15,Inirida,1.3.2,Puerto El Paujil,unknown,planchon|cargo,,1.0,strong,15,Si,Si
+rutas_fluvial_pasajeros:260,geometry_end,2,839,MUELLE 3 ( MUELLE MINERO),Inirida,Activa,842,False,,,,,,,,,,15,Si,Si
+rutas_fluvial_pasajeros:260,geometry_end,3,482,MUELLE DE PASAJEROS,INÍRIDA,Activa,947,False,15,Inirida,1.3.5,Muelle de pasajeros,unknown,tourism,,1.0,strong,15,Si,Si
+rutas_fluvial_pasajeros:263,geometry_end,1,63,Muelle Mercado de Quibdó 2,QUIBDÓ,Activa,41,True,12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,mixed,informal|licensed_operator|cargo|mixed,,0.73,strong,12,Si,Si
+rutas_fluvial_pasajeros:263,geometry_end,2,17,Malecón Jairo Varela,QUIBDÓ,Activa,210,True,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:263,geometry_end,3,62,Muelle Mercado de Quibdó 1,QUIBDÓ,Activa,511,False,12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,mixed,informal|licensed_operator|cargo|mixed,,0.73,strong,12,Si,Si
+rutas_fluvial_pasajeros:270,geometry_end,1,314,El charquito,ISTMINA,Activa,10,True,,,,,,,,,,12,Si,Si
+rutas_fluvial_pasajeros:270,geometry_end,2,316,no cuenta de infraestructura,ISTMINA,Activa,185,True,,,,,,,,,,12,Si,Si
