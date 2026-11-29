@@ -24,3 +24,4 @@ W22,high,in_progress,Cootransfluviales verify 2026 renewal and resolve landing s
 W23,high,open,Verify reopening of Cootragam Gamarra Cerro Burgos after reported September 2026 suspension
 W24,high,open,Resolve current Cootragam and Transportadora San Pablo permits and departure allocation with Cootransfluviales
 W25,high,open,Resolve shared Magdalena landing candidates in Gamarra El Banco Cantagallo San Pablo Simiti and Vijagual
+W26,high,in_progress,"Extract Supertransporte department field reports (landings incl. informal, authorized routes, VIGIA operators) and match landings to infrastructure points"

@@ -11,6 +11,7 @@ Nationwide research, organized by river basin and operational network. Cartagena
 - `data/raw/`: immutable source snapshots, subject to redistribution and privacy review.
 - `data/processed/`: normalized and deduplicated datasets.
 - `research/`: source, route, operator, landing site, timetable, fare and evidence registers.
+- `research/field/`: registers extracted from the Supertransporte department field reports (landings incl. informal ones, authorized routes, operators); see its README.
 - `docs/`: methodology and quality documentation.
 - `scripts/`, `tests/`: reproducible processing and validation.
 - `gtfs/lanchas/`: static GTFS for three maritime lancha services and the Montería planchones (updated ColombiaInfo feeds, provisional; see its README).
