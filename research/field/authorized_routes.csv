@@ -1,476 +1,476 @@
-report_id,department,municipality,node_1,node_2,vessel,operating_zone,page
-01,Amazonas,Puerto Nariño,Puerto Nariño,Tarapoto,Chalupa-Lancha-Bote,Río Amazonas y sus afluentes en territorio colombiano,6
-01,Amazonas,Puerto Nariño,Puerto Nariño,Isla de los Micos,Chalupa-Lancha-Bote,Río Amazonas y sus afluentes en territorio colombiano,7
-01,Amazonas,Puerto Nariño,Puerto Nariño,Comunidad de Yaguas,Chalupa-Lancha-Bote,Río Amazonas y sus afluentes en territorio colombiano,7
-01,Amazonas,Leticia,Leticia,Isla de los Micos,Chalupas,Rio Amazonas y afluentes entre puertos colombianos,13
-01,Amazonas,Leticia,Leticia,Lago de Tarapoto,Chalupas,Rio Amazonas y afluentes entre puertos colombianos,13
-01,Amazonas,Leticia,Leticia,Lagos de Boiauazu,Chalupas,Rio Amazonas y afluentes entre puertos colombianos,13
-01,Amazonas,Leticia,Leticia,Puerto Nariño,Chalupa,Río Amazonas,13
-01,Amazonas,Leticia,Leticia,Lago Tarapoto-Puerto Nariño,Chalupa,Río Amazonas,13
-01,Amazonas,Leticia,Leticia,Lagos de Yahuarcaca,Chalupa,Río Amazonas,13
-01,Amazonas,Leticia,Leticia,Victoria Regia,Chalupa,Río Amazonas en Puertos Colombianos,13
-01,Amazonas,Leticia,Leticia,Isla Santa Rosa,Chalupa,Río Amazonas en Puertos Colombianos,13
-01,Amazonas,Leticia,Leticia,Lago Yagahuarca- San Antonio de los Lagos,Chalupa,Río Amazonas en Puertos Colombianos,13
-01,Amazonas,Leticia,Leticia,Lagos de Boiauazu-CI San Juan de Atacuarí,Chalupa,Río Amazonas en Puertos Colombianos,13
-01,Amazonas,Leticia,Leticia,Lago de Boiauazu - San Juan de Atacuarí,Chalupa,Río Amazonas y sus afluentes en territorio Colombiano,13
-01,Amazonas,Leticia,Leticia,Sacambu,Chalupa,Río Amazonas en Puertos Colombianos,13
-01,Amazonas,Leticia,Leticia,Puerto Nariño,Chalupa,Río Amazonas y sus afluentes en territorio Colombiano,13
-01,Amazonas,Leticia,Leticia,Isla de los Micos,Chalupa,Río Amazonas y sus afluentes en territorio Colombiano,13
-01,Amazonas,Leticia,Leticia,Lago de Tarapoto,Chalupa,Río Amazonas y sus afluentes en territorio Colombiano,14
-01,Amazonas,Leticia,Leticia,San Antonio de los Lagos,Chalupa,Río Amazonas y sus afluentes en territorio Colombiano,14
-01,Amazonas,Leticia,Leticia,Lagos de Boiauazu,Chalupa,Río Amazonas y sus afluentes en territorio Colombiano,14
-02,Antioquia,Puerto Berrío,Puerto Berrio,Farallones,Motocanoa,Río Magdalena Sector Puerto Berrio - Bocas del río San Bartolo,10
-02,Antioquia,Puerto Berrío,Puerto Berrio,Farallones,Motocanoa,Río Magdalena Sector Puerto Berrio - Bocas del río San Bartolo,10
-02,Antioquia,Puerto Berrío,Bocas de Barbacoas,Puerto Berrio,Sin Información,Rio Magdalena entre el km 686 bocas de barbacoa y km 730 Puerto Berrio Antioquia,10
-02,Antioquia,Puerto Berrío,Puerto Berrio,La Sierra,Chalupa,Río Magdalena,10
-02,Antioquia,Puerto Berrío,Puerto Berrio,Las Vegas,Sin Información,"Río Magdalena, zona media Antioqueña Santandereana",10
-02,Antioquia,Puerto Berrío,Puerto Carare,Puerto Boyacá,Chalupa,Río Magdalena y sus afluentes,10
-02,Antioquia,Puerto Berrío,Km 660,Km 780,Chalupa,Magdalena Medio Antioqueño y Santandereano,10
-02,Antioquia,Puerto Nare,Sin Información,Sin Información,Chalupas,"Rio Magdalena en el Magdalena Medio Antioqueño, Santandereano y Boyacense entre los kilómetros 730 y 806 y su afluente en el rio Nare",17
-02,Antioquia,Puerto Nare,Puerto Nare,Puerto Serviez,Chalupa,Río Magdalena,17
-02,Antioquia,Puerto Nare,La Sierra,Puerto Serviez,Chalupa,Río Magdalena,17
-02,Antioquia,Necoclí,Circular embalse,Circular embalse,Chalupas Bote Bote Pontón Casco múltiple Artefacto Fluvial Motocanoa Botemotor,Embalse de El Peñol Guatapé,30
-02,Antioquia,Necoclí,Vereda La Piedra,El Peñol Guatapé,Artefacto Fluvial,Embalse de El Peñol Guatapé,30
-02,Antioquia,Necoclí,Puente Bonilla Km 23 vía El Peñol,Embalse de El Peñol,Chalupas,Embalse de El Peñol Guatapé,30
-02,Antioquia,Necoclí,Muelle Sabana,Finca La Manuela,Chalupa - Casco Múltiple,Embalse El peñol de Guatapé,30
-02,Antioquia,Necoclí,Muelle Sabana,Isla de la Fantasía,Chalupa - Casco Múltiple,Embalse El peñol de Guatapé,30
-02,Antioquia,Necoclí,Muelle Sabana,Muelle Casa Museo,Chalupa - Casco Múltiple,Embalse El peñol de Guatapé,30
-02,Antioquia,Necoclí,Muelle Sabana,Zona Camping,Chalupa - Casco Múltiple,Embalse El peñol de Guatapé,30
-02,Antioquia,Necoclí,Malecón Guatapé,Embalse El Peñol,Bote,Embalse El peñol de Guatapé,30
-02,Antioquia,Zaragoza,Zaragoza,Pato,Motocanoa,Rio Nechí y Porce,40
-02,Antioquia,Zaragoza,Zaragoza,Tona,Motocanoa,Rio Nechí y Porce,40
-02,Antioquia,Zaragoza,Zaragoza,Charcón,Motocanoa,Rio Nechí y Porce,40
-02,Antioquia,Zaragoza,Zaragoza,Mata,Motocanoa,Rio Nechí y Porce,40
-02,Antioquia,Zaragoza,Zaragoza,Chispero,Motocanoa,Rio Nechí y Porce,40
-02,Antioquia,El Bagre,El Bagre,Nechi,Chalupas,Rio Cauca y sus afluentes,45
-02,Antioquia,El Bagre,El Bagre,Zaragoza,Chalupas,Rio Cauca y sus afluentes,45
-02,Antioquia,El Bagre,El Bagre,Cuturu,Chalupas,Rio Cauca y sus afluentes,45
-02,Antioquia,El Bagre,El Bagre,Puerto Claver,Chalupas,Rio Cauca y sus afluentes,45
-02,Antioquia,El Bagre,Puerto López,El Bagre,Motocanoa,"Río Tigui, Bagre y Nechí sector Puerto López - El Bagre",45
-02,Antioquia,Nechí,Nechí,Colorado,Motocanoa,Rio Cauca,51
-02,Antioquia,Nechí,Nechí,Pueblo Nuevo Regencia,Motocanoa,Rio Cauca,51
-02,Antioquia,Nechí,Nechí,Montecristo,Motocanoa,Rio Cauca,51
-02,Antioquia,Nechí,Nechí,Tenché,Chalupa,Río Cauca y Río Nechí,51
-02,Antioquia,Nechí,Nechí,Quebrada San Pedro,Chalupa,Río Cauca y Río Nechí,51
-02,Antioquia,Nechí,Nechí,Río Viejo,Chalupa,Río Cauca y Río Nechí,51
-02,Antioquia,Nechí,Nechí,Villa Uribe,Chalupa,Río Cauca y Río Nechí,52
-02,Antioquia,Caucasia,Caucasia,Nechí,Motocanoa,Rio Cauca,58
-02,Antioquia,Puerto Triunfo,Puerto Triunfo,La Miel,Chalupa,Río Magdalena desde San Miguel (Río La Miel) hasta Puerto Nare,62
-02,Antioquia,Puerto Triunfo,Puerto Triunfo,Puerto Boyacá,Chalupa,Río Magdalena desde San Miguel (Río La Miel) hasta Puerto Nare,62
-02,Antioquia,Puerto Triunfo,Puerto Triunfo,Cocorná,Chalupa,Río Magdalena desde San Miguel (Río La Miel) hasta Puerto Nare,62
-02,Antioquia,Puerto Triunfo,Puerto Triunfo,Puerto Nare,Chalupa,Río Magdalena desde San Miguel (Río La Miel) hasta Puerto Nare,62
-02,Antioquia,Valdivia,Puerto Valdivia,La Guamera,Motocanoa,Río Cauca y sus afluentes,65
-02,Antioquia,Valdivia,Puerto Valdivia,El Quince,Motocanoa,Río Cauca y sus afluentes,65
-02,Antioquia,Valdivia,La Guamera,Quebrada el Aro,Motocanoa,Río Cauca y sus afluentes,66
-02,Antioquia,Valdivia,Quebrada el Aro,Capitanes,Motocanoa,Río Cauca y sus afluentes,66
-02,Antioquia,Valdivia,Capitanes,Barbacoas,Motocanoa,Río Cauca y sus afluentes,66
-02,Antioquia,Valdivia,Barbacoas,Santa Fe de Antioquia,Motocanoa,Río Cauca y sus afluentes,66
-02,Antioquia,Turbo,Turbo,Quibdó,Chalupas,"Puerto de Turbo y su zona de influencia, Rio Atrato, Rio León y sus afluentes haciendo tránsito por Bahía Colombia",71
-02,Antioquia,Turbo,Turbo,Buenavista,Chalupas,"Puerto de Turbo y su zona de influencia, Rio Atrato, Rio León y sus afluentes haciendo tránsito por Bahía Colombia",71
-02,Antioquia,Turbo,Turbo,Vigía del Fuerte,Chalupas,"Puerto de Turbo y su zona de influencia, Rio Atrato, Rio León y sus afluentes haciendo tránsito por Bahía Colombia",71
-02,Antioquia,Turbo,Turbo,Riosucio,Chalupas,"Puerto de Turbo y su zona de influencia, Rio Atrato, Rio León y sus afluentes haciendo tránsito por Bahía Colombia",71
-02,Antioquia,Turbo,Turbo,Unguía,Chalupas,"Puerto de Turbo y su zona de influencia, Rio Atrato, Rio León y sus afluentes haciendo tránsito por Bahía Colombia",71
-02,Antioquia,Turbo,Turbo,Santa María,Chalupas,"Puerto de Turbo y su zona de influencia, Rio Atrato, Rio León y sus afluentes haciendo tránsito por Bahía Colombia",71
-02,Antioquia,Turbo,Sin Información,Sin Información,Chalupas,Rio Atrato y afluentes,71
-02,Antioquia,Turbo,Sin Información,Sin Información,Chalupas,"Rio Atrato y sus afluentes en la jurisdicción del Caño de Nueva Colonia, Zungo y Rio León",71
-02,Antioquia,Turbo,Turbo,Riosucio,Chalupa- Botemotor,Río Atrato y sus afluentes,71
-03,Arauca,Arauca,Arauca,Todos Los Santos,Motocanoa,Rio Arauca,6
-03,Arauca,Arauca,Nombre con el que se conoce,¿Concesión o autorización vigente?,Estado de operación actual,¿Cuenta con Infraestructura?,7
-03,Arauca,Arauca,Muelle Platanero,No,Activa,No,7
-03,Arauca,Arauca,Muelle La media Agua,No,Activa,No,7
-03,Arauca,Arauca,Muelle El Mirador,No,Activa,No,8
-03,Arauca,Arauca,Embarcadero El Tanque,No,Activa,No,8
-03,Arauca,Arauca,Embarcadero La Pesquera,No,Activa,No,8
-03,Arauca,Arauca,Embarcadero Monserrate,No,Activa,No,8
-03,Arauca,Arauquita,Sin Información,Sin Información,Canoa,Rio Arauca y sus afluentes,11
-03,Arauca,Arauquita,Arauquita,Troncal,Motocanoa,Rio Arauca,11
-03,Arauca,Arauquita,La Reinera,Puertos Lleras,Chalupa,Rio Arauca,11
-03,Arauca,Arauquita,Río Casanare,Río Meta,Motocanoa,Río Casanare,11
-03,Arauca,Arauquita,Río Cravo,Río Meta,Motocanoa,Río Cravo,12
-03,Arauca,Arauquita,Nombre con el que se conoce,¿Concesión o autorización vigente?,Estado de operación actual,¿Cuenta con Infraestructura?,12
-03,Arauca,Arauquita,Paso Los Navegantes,No,Activa,SI,12
-03,Arauca,Arauquita,Punto Principal,No,Activa,Si,12
-03,Arauca,Arauquita,Punto de Carga,No,Activa,Si,12
-03,Arauca,Arauquita,Puerto La Rampa,No,Activa,Si,12
-04,Atlántico,Sabanagrande,Sabanagrande,Bocas de Ceniza,Chalupa,Río Magdalena,10
-04,Atlántico,Sabanagrande,Remolino,Sabanagrande,Chalupas,"Rio Magdalena entre el puerto de Sabanagrande, Atlántico hasta Remolino, Magdalena",10
-04,Atlántico,Sabanagrande,Sitionuevo,Sabanagrande,Motocanoa,"Rio Magdalena sector Sitionuevo, Magdalena y Sabanagrande, Atlántico",10
-04,Atlántico,Sabanagrande,Barrio Las Flores,Sabanagrande,Chalupa,Río Magdalena,10
-05,Bolívar,Puerto Magangué,Magangué,El Retiro,Chalupas,Rio Magdalena,9
-05,Bolívar,Puerto Magangué,Yati,La Bodega,Chalupas,Rio Magdalena y sus afluentes,9
-05,Bolívar,Puerto Magangué,Magangué,La Bodega,Chalupas,Rio Magdalena y sus afluentes,9
-05,Bolívar,Puerto Magangué,Magangué,Pinto,Chalupas,Rio Magdalena y sus afluentes,9
-05,Bolívar,Puerto Magangué,Santa Fe,La Bodega,Chalupas,Rio Magdalena y sus afluentes,9
-05,Bolívar,Puerto Magangué,Magangué,El Banco,Chalupas,Rio Magdalena desde Magangué hasta Coyongal por el brazo de Loba hasta Santa Mónica por el Rio Cauca,9
-05,Bolívar,Puerto Magangué,Magangué,Guaranda,Chalupas,Rio Magdalena desde Magangué hasta Coyongal por el brazo de Loba hasta Santa Mónica por el Rio Cauca,9
-05,Bolívar,Puerto Magangué,Magangué,Puerto López,Chalupas,Rio Magdalena desde Magangué hasta Coyongal por el brazo de Loba hasta Santa Mónica por el Rio Cauca,9
-05,Bolívar,Puerto Magangué,Magangué,Pinillos,Chalupas,Rio Magdalena desde Magangué hasta Coyongal por el brazo de Loba hasta Santa Mónica por el Rio Cauca,9
-05,Bolívar,Puerto Magangué,Magangué,Palomino,Chalupas,Rio Magdalena desde Magangué hasta Coyongal por el brazo de Loba hasta Santa Mónica por el Rio Cauca,9
-05,Bolívar,Puerto Magangué,Magangué,Tiquisio,Chalupas,Rio Magdalena desde Magangué hasta Coyongal por el brazo de Loba hasta Santa Mónica por el Rio Cauca,9
-05,Bolívar,Puerto Magangué,Magangué,Barrancabermeja,Chalupas,Rio Magdalena desde Magangué hasta Coyongal por el brazo de Loba hasta Santa Mónica por el Rio Cauca,9
-05,Bolívar,Puerto Magangué,Magangué,Sudan,Chalupas,Rio Magdalena desde Magangué hasta Coyongal por el brazo de Loba hasta Santa Mónica por el Rio Cauca,9
-05,Bolívar,Puerto Magangué,Magangué,Majagual,Chalupas,Rio Magdalena desde Magangué hasta Coyongal por el brazo de Loba hasta Santa Mónica por el Rio Cauca,9
-05,Bolívar,Puerto Magangué,Magangué,Tres Cruces,Chalupas,Rio Magdalena desde Magangué hasta Coyongal por el brazo de Loba hasta Santa Mónica por el Rio Cauca,9
-05,Bolívar,Puerto Magangué,Magangué,Armenia,Chalupas,Rio Magdalena desde Magangué hasta Coyongal por el brazo de Loba hasta Santa Mónica por el Rio Cauca,10
-05,Bolívar,Puerto Magangué,Magangué,Sucre,Chalupas,Rio Magdalena desde Magangué hasta Coyongal por el brazo de Loba hasta Santa Mónica por el Rio Cauca,10
-05,Bolívar,Puerto Magangué,Travesía,Magangué,Motocanoa,Rio Magdalena y afluentes,10
-05,Bolívar,Puerto Magangué,Pampanilla,Magangué,Motocanoa,Rio Magdalena y afluentes,10
-05,Bolívar,Puerto Magangué,Campo Alegre,Magangué,Motocanoa,Rio Magdalena y afluentes,10
-05,Bolívar,Puerto Magangué,San José,Magangué,Motocanoa,Rio Magdalena y afluentes,10
-05,Bolívar,Puerto Magangué,Sucre,Puerto Franco,Motocanoa,Rio Magdalena y afluentes,10
-05,Bolívar,Puerto Magangué,Corregimiento Conchita,Magangué,Chalupa,"Rio Magdalena, Brazo de Lobo, entre la Conchita y Magangué",10
-05,Bolívar,Puerto Magangué,Magangué,Guaranda,Chalupa- Motocanoa,Río Magdalena y afluentes. Río Cauca,10
-05,Bolívar,Puerto Magangué,El Banco,Santa Barbara de Pinto,Motocanoa,Río Magdalena,10
-05,Bolívar,Puerto Magangué,Pinillos,Cicuco,Motocanoa,Río Chicagua,10
-05,Bolívar,Puerto Magangué,Magangué,Palenquito,Chalupa,Río Magdalena,10
-05,Bolívar,Puerto Magangué,Magangué,San Sebastián,Motocanoa,Río Magdalena sector Magangué,10
-05,Bolívar,Puerto Magangué,Magangué,Travesía,Motocanoa - Chalupa,Río Magdalena sector Magangué - Conyogal y Río Cauca hasta Punta Cartagena,10
-05,Bolívar,Puerto Magangué,Magangué,Río Nuevo,Motocanoa - Chalupa,Río Magdalena sector Magangué - Conyogal y Río Cauca hasta Punta Cartagena,10
-05,Bolívar,Puerto Magangué,Magangué,Sucre,Motocanoa - Chalupa,Río Magdalena sector Magangué - Conyogal y Río Cauca hasta Punta Cartagena,10
-05,Bolívar,Puerto Magangué,Magangué,Nueva Esperanza,Motocanoa - Chalupa,Río Magdalena sector Magangué - Conyogal y Río Cauca hasta Punta Cartagena,10
-05,Bolívar,Puerto Magangué,Magangué,Palenquito,Motocanoa - Chalupa,Río Magdalena sector Magangué - Conyogal y Río Cauca hasta Punta Cartagena,10
-05,Bolívar,Cicuco,Caño el Violo,Las Boquillas,Chalupas,"Rio Magdalena entre el sector Caño el Violo, Bolívar y Las Boquillas, Bolívar",24
-05,Bolívar,Calamar,Calamar,Bocas de Ceniza,Bote,Río Magdalena sector Calamar,27
-05,Bolívar,Mompós O Mompox,Mompox,Cartagena,Chalupas,Rio Magdalena desde Mompox hasta Barranquilla y Canal del Dique hasta Cartagena (Bahia Cartagena),34
-05,Bolívar,Mompós O Mompox,Mompox,Barranquilla,Chalupas,Rio Magdalena desde Mompox hasta Barranquilla y Canal del Dique hasta Cartagena (Bahia Cartagena),34
-05,Bolívar,Cantagallo,Cantagallo,Puerto Wilches,Motocanoa,"Rio Magdalena, sector Puerto Wilches Santander, Cantagallo Bolívar, Vijagual Santander",39
-05,Bolívar,Cantagallo,Cantagallo,Puerto Wilches,Motocanoa,"Rio Magdalena entre Cantagallo, Bolívar y Puerto Wilches, Santander",39
-05,Bolívar,Cantagallo,Cantagallo,Barrancabermeja,Chalupa,"Río Magdalena, sector Barrancabermeja - Magangué",39
-05,Bolívar,Río Viejo,Rio Viejo,La Gloria,Sin información,Rio Magdalena y sus afluentes,58
-05,Bolívar,Río Viejo,Rio Viejo,El Banco,Sin información,Rio Magdalena y sus afluentes,58
-05,Bolívar,Río Viejo,Cartagena,Calamar,Bote,Rio Magdalena desde Barranquilla hasta Puerto Salgar y Canal del Dique hasta Cartagena,62
-05,Bolívar,Río Viejo,Cartagena,Calamar,Chalupa,Río Magdalena - Canal del Dique,62
-06,Boyacá,Puerto Boyacá,Puerto Boyacá,Puerto Perales,Canoa,Rio Magdalena y embalse Amaní,8
-06,Boyacá,Aquitania,Circular laguna,Circular laguna,Chalupas,Laguna de Tota,12
-06,Boyacá,Aquitania,Circular lago,Circular lago,Chalupas,Laguna de Tota y Lago Sochagota,12
-06,Boyacá,Aquitania,Muelle La Peña,Isla San Pedro,Chalupa,Tota - Lago Sochagota,12
-06,Boyacá,Aquitania,Muelle La Peña,Isla Santa Elena,Chalupa,Tota - Lago Sochagota,12
-06,Boyacá,Aquitania,Muelle La Peña,Isla Santo Domingo,Chalupa,Tota - Lago Sochagota,12
-06,Boyacá,Aquitania,Muelle La Peña,Cerro Chicó,Chalupa,Tota - Lago Sochagota,12
-06,Boyacá,Aquitania,Muelle La Peña,La Península,Chalupa,Tota - Lago Sochagota,12
-06,Boyacá,Aquitania,Muelle La Peña,Playa Blanca,Chalupa,Tota - Lago Sochagota,12
-06,Boyacá,Aquitania,Hotel Rocas Lindas,Isla San Pedro,Chalupa,Tota - Lago Sochagota,12
-06,Boyacá,Aquitania,Hotel Rocas Lindas,Playa Blanca,Chalupa,Tota - Lago Sochagota,12
-06,Boyacá,Aquitania,Hotel Camino Real,Playa Blanca,Chalupa,Tota - Lago Sochagota,12
-06,Boyacá,Aquitania,Hotel Santa Inés,Playa Blanca,Chalupa,Tota - Lago Sochagota,12
-06,Boyacá,Aquitania,Playa Blanca,Los Arcos,Chalupa - Lancha,Tota - Lago Sochagota,12
-06,Boyacá,Aquitania,Playa Blanca,Isla San Pedro,Chalupa - Lancha,Tota - Lago Sochagota,12
-06,Boyacá,Aquitania,Playa Blanca,Isla Santa Helena,Chalupa - Lancha,Tota - Lago Sochagota,12
-06,Boyacá,Aquitania,Playa Blanca,Isla Cerro Chico,Chalupa - Lancha,Tota - Lago Sochagota,12
-07,Caldas,La Dorada,La Palmera,Jorge Patiño,Canoa,Río La Miel,6
-07,Caldas,La Dorada,Jaime Patiño,Playa Quinceno,Canoa,Río La Miel,6
-07,Caldas,La Dorada,Playa Quinceno,Playa San Antonio,Canoa,Río La Miel,6
-07,Caldas,La Dorada,Puerto Las Lanchas,Honda,Canoa-Chalupa,Río Magdalena Sector Puerto Triunfo - Honda,6
-07,Caldas,La Dorada,Puerto Las Lanchas,San Miguel,Canoa-Chalupa,Río Magdalena Sector Puerto Triunfo - Honda,6
-07,Caldas,La Dorada,Puerto Las Lanchas,Peña Boba,Canoa-Chalupa,Río Magdalena Sector Puerto Triunfo - Honda,6
-07,Caldas,La Dorada,La Dorada,Guarinoncito,Bote,Río Magdalena sector Guarinoncito,6
-07,Caldas,La Dorada,La Dorada,Buenavista,Bote,Río Magdalena sector Guarinoncito,6
-07,Caldas,Norcasia,Puerto Moscovita,Quebrada Santa Barnara,Canoa,Embalse Amaní,10
-07,Caldas,Norcasia,Puerto Moscovita,Rio Moro,Canoa,Embalse Amaní,10
-07,Caldas,Norcasia,Puerto Moscovita,Rio La Miel,Canoa,Embalse Amaní,10
-07,Caldas,Norcasia,Norcasia/ Moscovita,Campo Alegre,Chalupa,Embalse de Amaní,10
-07,Caldas,Norcasia,Norcasia/ Moscovita,Manso,Chalupa,Embalse de Amaní,10
-07,Caldas,Norcasia,Norcasia/ Moscovita,Presa Pantágoras,Chalupa,Embalse de Amaní,10
-07,Caldas,Norcasia,Norcasia/ Moscovita,Cascada Water Loo,Chalupa,Embalse de Amaní,10
-07,Caldas,Norcasia,Norcasia/ Moscovita,Samaná,Chalupa,Embalse de Amaní,10
-08,Caquetá,Curillo,Curillo,Mayoyoke,Motocanoa - Chalupa,"Río Caquetá, muelle fluvial Solano",8
-08,Caquetá,Solita,Solita,Yurilla,Motocanoa - Chalupa,"Río Caquetá, muelle fluvial Solano",15
-08,Caquetá,Solano,Solano,Mecaya,Motocanoa - Chalupa,"Río Caquetá, muelle fluvial Solano",21
-08,Caquetá,Solano,Solano,Araracuara,Chalupa,Río Caquetá,21
-08,Caquetá,Florencia,Puerto Arango,San Antonio,Chalupas,"Rio Orteguaza: Puerto Arango, Milán, La Rastra, San Antonio",33
-08,Caquetá,Florencia,Puerto Arango,Solano,Chalupas,Ríos Orteguaza y Mecaya,33
-08,Caquetá,Florencia,Puerto Arango,Yurilla,Chalupas,Ríos Orteguaza y Mecaya,33
-08,Caquetá,Florencia,Puerto Arango,La Tangua,Botemotor,"Ríos Orteguaza, Caquetá y Afluentes",33
-08,Caquetá,Florencia,Puerto Arango,Solano,Chalupa,Río Caquetá,33
-08,Caquetá,Florencia,Puerto Arango,Laguna de Beikochiara,Chalupa,Río Caquetá y Río Orteguaza,33
-08,Caquetá,Florencia,Puerto Arango,Granario,Chalupa,Río Caquetá y Río Orteguaza,33
-08,Caquetá,Florencia,Puerto Arango,Cabildo Indígena Consalla,Chalupa,Río Caquetá y Río Orteguaza,33
-08,Caquetá,Florencia,Puerto Arango,Cabildo Indígena Huitora,Chalupa,Río Caquetá y Río Orteguaza,33
-08,Caquetá,Florencia,Puerto Arango,Aguas Negras,Chalupa,Río Caquetá y Río Orteguaza,33
-08,Caquetá,Florencia,Puerto Arango,Laguna de Pedegrino,Chalupa,Río Caquetá y Río Orteguaza,33
-08,Caquetá,Florencia,Puerto Arango,Aracuara,Chalupa,Río Caquetá y Río Orteguaza,33
-08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,Pore,Motocanoa,"Rio Caguán aguas arriba desde Cartagena de Chaira hasta Betania, La Chipa y Caimán, puertos intermedios. Rio Caguán aguas abajo de Cartagena del Chaira hasta la Tagua en el Rio Caquetá",39
-08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,Betania,Motocanoa,"Rio Caguán aguas arriba desde Cartagena de Chaira hasta Betania, La Chipa y Caimán, puertos intermedios. Rio Caguán aguas abajo de Cartagena del Chaira hasta la Tagua en el Rio Caquetá.",39
-08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,Cristales,Motocanoa,"Rio Caguán aguas arriba desde Cartagena de Chaira hasta Betania, La Chipa y Caimán, puertos intermedios. Rio Caguán aguas abajo de Cartagena del Chaira hasta la Tagua en el Rio Caquetá",39
-08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,Santo Domingo,Motocanoa,"Rio Caguán aguas arriba desde Cartagena de Chaira hasta Betania, La Chipa y Caimán, puertos intermedios. Rio Caguán aguas abajo de Cartagena del Chaira hasta la Tagua en el Rio Caquetá",39
-08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,La Tagua,Motocanoa,"Rio Caguán aguas arriba desde Cartagena de Chaira hasta Betania, La Chipa y Caimán, puertos intermedios. Rio Caguán aguas abajo de Cartagena del Chaira hasta la Tagua en el Rio Caquetá",39
-08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,Puerto Rico,Chalupas,Rio Caguán,39
-08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,San Vicente del Caguán,Chalupas,Rio Caguán,39
-08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,Caserío de Cristales,Chalupas,Rio Caguán,39
-08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,Inspección de Remolinos,Chalupas,Rio Caguán,39
-08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,Caserío Santo Domingo,Chalupas,Rio Caguán,40
-08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,Rio Negro,Chalupas,"Rio Guayas, rio Caguán y sus afluentes",40
-08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,La Reforma,Chalupas,"Rio Guayas, rio Caguán y sus afluentes",40
-08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,Remolinos,Chalupas,"Rio Guayas, rio Caguán y sus afluentes",40
-08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,Pores,Chalupas,"Rio Guayas, rio Caguán y sus afluentes",40
-08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,Pilones,Chalupas,"Rio Guayas, rio Caguán y sus afluentes",40
-08,Caquetá,Cartagena del Chairá,Cartagena del Chairá,Santa Fe del Caguán,Chalupa,Río Caguán,40
-10,Cauca,Suarez y Morales,Circular embalse,Circular embalse,Chalupa,Casa de Teja – Sitios de Interés Turístico en el Embalse Salvajina – Suarez,7
-11,Cesar,La Gloria,La Gloria,Buenavista,,Rio Magdalena y sus afluentes,10
-11,Cesar,La Gloria,La Gloria,Regidor,Chalupa,Río Magdalena entre La Gloria y Regidor,10
-11,Cesar,Gamarra,Puerto Gamarra,Puerto Bolívar,Motocanoa,"Rio Magdalena, Sector Puerto Gamarra a Puerto Bolívar",15
-11,Cesar,Gamarra,Gamarra,Cerro Burgos,Chalupas,Rio Magdalena y sus afluentes,15
-11,Cesar,Gamarra,Gamarra,Barrancabermeja,Chalupas,Rio Magdalena y sus afluentes,15
-11,Cesar,Gamarra,Gamarra,El Banco,Chalupas,Rio Magdalena y sus afluentes,15
-11,Cesar,Gamarra,Simiti,Barrancabermeja,Chalupas,Rio Magdalena y sus afluentes,15
-11,Cesar,Gamarra,Vijagual,Cerro Burgos,Chalupas,Rio Magdalena y sus afluentes,15
-11,Cesar,Gamarra,Gamarra,Vijagual,Chalupas,Rio Magdalena y sus afluentes,15
-12,Chocó,Medio Baudó,Puerto Meluk,Sin Información,Chalupa,Río Baudó y afluentes,9
-12,Chocó,Bajo Baudó,Pizarro,Puerto Meluk,Chalupas,Rio Baudó y afluentes,37
-12,Chocó,Bajo Baudó,Pie de Pato,Puerto Meluk,Chalupas,Rio Baudó y afluentes,37
-12,Chocó,Quibdó,Paimadó,Quibdó,Bote motor,"Rio Atrato sector Quibdó, Lloró, Rio Quito sector Quibdó, Paimadó y sus afluentes",44
-12,Chocó,Quibdó,Quibdó,Pato,Bote motor,"Rio Atrato sector Quibdó, Lloró, Rio Quito sector Quibdó, Paimadó y sus afluentes",44
-12,Chocó,Quibdó,Paimadó,Lloro,Bote motor,"Rio Atrato sector Quibdó, Lloró, Rio Quito sector Quibdó, Paimadó y sus afluentes",44
-12,Chocó,Quibdó,Turbo,Quibdó,Chalupa,Río Atrato y afluentes,44
-12,Chocó,Quibdó,Turbo,Unguía,Chalupa,Río Atrato y afluentes,44
-12,Chocó,Quibdó,Turbo,Tanela,Chalupa,Río Atrato y afluentes,44
-12,Chocó,Quibdó,Turbo,Santa María,Chalupa,Río Atrato y afluentes,44
-12,Chocó,Quibdó,Quibdó,Unguía,Chalupa,Río Atrato y afluentes,44
-12,Chocó,Quibdó,Quibdó,Vigía del Fuerte,Chalupa,Río Atrato y afluentes,44
-12,Chocó,Quibdó,Quibdó,Paimadó,Chalupa,Río Atrato y afluentes,44
-12,Chocó,Quibdó,Quibdó,San Isidro,Chalupa,Río Atrato y afluentes,44
-12,Chocó,Quibdó,Quibdó,Lloró,Chalupa,Río Atrato y afluentes,44
-12,Chocó,Quibdó,Quibdó,Yuto,Chalupa,Río Atrato y afluentes,44
-12,Chocó,Quibdó,Quibdó,Turbo,Motocanoa - Chalupa,Río Atrato y Bahía Colombia,44
-12,Chocó,Quibdó,Turbo,Unguía,Motocanoa - Chalupa,Río Atrato y Bahía Colombia,44
-12,Chocó,Quibdó,Quibdó,Turbo,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,44
-12,Chocó,Quibdó,Quibdó,Riosucio,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,44
-12,Chocó,Quibdó,Quibdó,Vigía del Fuerte,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,44
-12,Chocó,Quibdó,Quibdó,Beté,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,44
-12,Chocó,Quibdó,Quibdó,Lloró,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,44
-12,Chocó,Quibdó,Quibdó,Paimadó,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,44
-12,Chocó,Quibdó,Quibdó,Unguía,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,44
-12,Chocó,Quibdó,Turbo,Riosucio,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,44
-12,Chocó,Quibdó,Turbo,Vigía del Fuerte,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,44
-12,Chocó,Quibdó,Turbo,Beté,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,44
-12,Chocó,Quibdó,Quibdó,Bagadó,Chalupa,Río Atrato y sus afluentes,45
-12,Chocó,Quibdó,Quibdó,Carmen del Darién,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,45
-12,Chocó,Quibdó,Quibdó,Bellavista,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,45
-12,Chocó,Quibdó,Quibdó,Bagadó,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,45
-12,Chocó,Quibdó,Turbo,Carmen del Darién,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,45
-12,Chocó,Quibdó,Vigía del Fuerte,Brisas,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,45
-12,Chocó,Quibdó,Murindó,Brisas,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,45
-12,Chocó,Quibdó,Turbo,Bellavista,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,45
-12,Chocó,Quibdó,Quibdó,Beté,Chalupa,"Ríos Quito, Atrato y sus afluentes hasta Turbo",45
-12,Chocó,Quibdó,Quibdó,Paimadó,Chalupa,"Ríos Quito, Atrato y sus afluentes hasta Turbo",45
-12,Chocó,Istmina,Istmina,Bajo Calima,Chalupas,"Ríos San Juan, Baudó y afluentes",52
-12,Chocó,Istmina,Istmina,Sipi,Chalupas,"Ríos San Juan, Baudó y afluentes",52
-12,Chocó,Istmina,Chiquichochi,,Chalupa,Río San Juan y afluentes,52
-12,Chocó,Istmina,Sardina,,Chalupa,Río San Juan y afluentes,52
-12,Chocó,Istmina,Boca de Suruco,,Chalupa,Río San Juan y afluentes,52
-12,Chocó,Istmina,Puerto Murillo,,Chalupa,Río San Juan y afluentes,52
-12,Chocó,Istmina,Andagoya,,Chalupa,Río San Juan y afluentes,52
-12,Chocó,Istmina,Noanamá,,Chalupa,Río San Juan y afluentes,52
-12,Chocó,Istmina,Condoto,Novita,Lancha,Río San Juan y Afluentes,52
-12,Chocó,Istmina,Puerto Meluk,,Chalupa,Río Baudó y afluentes,52
-12,Chocó,Istmina,Cugucho,,Chalupa,Río Baudó y afluentes,52
-12,Chocó,Istmina,Chachajo,,Chalupa,Río Baudó y afluentes,52
-12,Chocó,Istmina,Puerto Echeverri,,Chalupa,Río Baudó y afluentes,52
-12,Chocó,Istmina,Pizarro,Puerto Meluk,Lancha,Río Baudó entre Pizarro- Puerto Meluk- Pie de Pato,52
-12,Chocó,Istmina,Pie de Pato,Puerto Meluk,Lancha,Río Baudó entre Pizarro- Puerto Meluk- Pie de Pato,52
-12,Chocó,Istmina,Istmina,Docordó,Chalupa,Río San Juan y Afluentes,52
-12,Chocó,Istmina,Sipi,Istmina,Chalupa,Río San Juan y Afluentes,52
-13,Córdoba,Montería,Montería,San Bernardo del viento,Bote,"Rio Sinú, Ciénagas de Ayapel, Betanci, Lorica y la Represa de Urra",10
-13,Córdoba,Montería,Muelle Turístico Calle 35,Las Palomas,Bote,Río Sinú Sector San Pelayo,10
-13,Córdoba,Montería,Muelle Turístico Calle 35,Hotel San Pelayo,Bote,Río Sinú Sector San Pelayo,10
-13,Córdoba,Tierralta,Frasquillo,Crucito,Motocanoa,"Rio Sinú, embalse de Urra, Ciénaga de Ayapel, Ciénaga de Lorica, Ciénaga de Betanci y demás cuerpos de agua de la región.",41
-13,Córdoba,Tierralta,Frasquillo,KM 40,Motocanoa,"Rio Sinú, embalse de Urra, Ciénaga de Ayapel, Ciénaga de Lorica, Ciénaga de Betanci y demás cuerpos de agua de la región.",41
-14,Cundinamarca,Puerto Salgar,Puerto Perales,Puerto Boyacá,Canoa,Río Magdalena entre La Sierra - Antioquia hasta Puerto Boyacá,8
-14,Cundinamarca,Puerto Salgar,Campo Jazmín,Campo Nare SUR,Canoa,Río Magdalena entre La Sierra - Antioquia hasta Puerto Boyacá,8
-14,Cundinamarca,Girardot,Sin Información,Sin Información,Canoa,"Rio Magdalena: Girardot, Ricaurte, Suarez, Flandes, Nariño, Guataqui, Ambalema y Honda",15
-14,Cundinamarca,Girardot,Pericongo,Honda,Chalupa,"Pericongo, Honda, Embalse de Betania, Represa del Quimbo",15
-14,Cundinamarca,Girardot,Girardot,La Isla del Sol,Canoa- Chalupa,Río Magdalena Sector Girardot- Flandes- Ricaurte,15
-14,Cundinamarca,Girardot,Girardot,Puente de la Variante,Canoa- Chalupa,Río Magdalena Sector Girardot- Flandes- Ricaurte,15
-14,Cundinamarca,Girardot,Girardot,La Isla Rondinella,Canoa- Chalupa,Río Magdalena Sector Girardot- Flandes- Ricaurte,15
-14,Cundinamarca,Girardot,Puerto Dinde,Isla del Sol,Chalupa- Canoa,Río Magdalena,15
-14,Cundinamarca,Girardot,Puerto Dinde,Ricaurte,Chalupa- Canoa,Río Magdalena,15
-14,Cundinamarca,Girardot,Puerto Dinde,Maloka,Chalupa- Canoa,Río Magdalena,15
-14,Cundinamarca,Girardot,Puerto Dinde,Isla Rondinela,Chalupa- Canoa,Río Magdalena,15
-14,Cundinamarca,Girardot,Puerto Dinde,Suárez,Chalupa- Canoa,Río Magdalena,15
-14,Cundinamarca,Girardot,Puerto Dinde,El Buche,Chalupa- Canoa,Río Magdalena,15
-14,Cundinamarca,Girardot,Puerto Dinde,Nariño,Chalupa- Canoa,Río Magdalena,15
-14,Cundinamarca,Girardot,Puerto Dinde,Guataquí,Chalupa- Canoa,Río Magdalena,15
-14,Cundinamarca,Girardot,Puerto Dinde,Cambao,Chalupa- Canoa,Río Magdalena,15
-14,Cundinamarca,Girardot,Puerto Dinde,Méndez,Chalupa- Canoa,Río Magdalena,15
-14,Cundinamarca,Girardot,Puerto Dinde,Honda,Chalupa- Canoa,Río Magdalena,16
-14,Cundinamarca,Girardot,Gramalotal,Ambalema,Canoa,Río Magdalena entre Ambalema y Honda,16
-14,Cundinamarca,Girardot,Gramalotal,Beltrán,Canoa,Río Magdalena entre Ambalema y Honda,16
-14,Cundinamarca,Girardot,Gramalotal,Paquitó,Canoa,Río Magdalena entre Ambalema y Honda,16
-14,Cundinamarca,Girardot,Gramalotal,La Popa,Canoa,Río Magdalena entre Ambalema y Honda,16
-14,Cundinamarca,Gachalá,Palmas,Rumichaca,Botemotor -Chalupa,Embalse del Guavio,21
-15,Guainía,Inirida,Sin información,Sin información,Chalupa,"Ríos Inírida, Guaviare, Orinoco, Atabapo, Guainía, Negro, Vichada,",7
-16,Guaviare,San José del Guaviare,San José del Guaviare,Cachicamo,Chalupas,Rio Guaviare y sus afluentes,7
-16,Guaviare,San José del Guaviare,San José del Guaviare,Raudal Mapiripan,Chalupas,Rio Guaviare y sus afluentes,7
-16,Guaviare,San José del Guaviare,San José del Guaviare,Macarena,Chalupas,Rio Guaviare y sus afluentes,7
-16,Guaviare,San José del Guaviare,San José del Guaviare,Puerto Alvira,Chalupas,Rio Guaviare y sus afluentes,7
-16,Guaviare,San José del Guaviare,San José del Guaviare,Barrancominas,Chalupas,Rio Guaviare y sus afluentes,7
-17,Huila,Neiva,Puerto La Gaitana,Embarcadero Parque isla,Chalupas,Rio Magdalena sector Neiva Villavieja,8
-17,Huila,Neiva,Puerto La Gaitana,Puente Santander,Chalupas,Rio Magdalena sector Neiva Villavieja,8
-17,Huila,Neiva,Puerto La Gaitana,Bavaria,Chalupas,Rio Magdalena sector Neiva Villavieja,8
-17,Huila,Neiva,Puerto La Gaitana,Los Dujos,Chalupas,Rio Magdalena sector Neiva Villavieja,8
-17,Huila,Neiva,Puerto La Gaitana,Puerto el Pata,Chalupas,Rio Magdalena sector Neiva Villavieja,8
-17,Huila,Neiva,Circular embalse,Circular embalse,Chalupas,Embalse de Betania,8
-17,Huila,Neiva,Río Loro,Quebrada la Loma,Chalupa,Río Magdalena entre Neiva y Honda,8
-17,Huila,Neiva,Gaitana,Río Loro,Chalupa,Río Magdalena entre Neiva y Honda,8
-17,Huila,Neiva,Gaitana,Parque Isla,Chalupa,Río Magdalena entre Neiva y Honda,8
-17,Huila,Neiva,Gaitana,Fortalecillas,Chalupa,Río Magdalena entre Neiva y Honda,8
-17,Huila,Aipe,Villavieja,Aipe,Transbordador,Río Magdalena Puerto las Tórtolas a Puerto Isla de San Nicolás,11
-17,Huila,Villavieja,Puerto Malecón,Las Iguanas,,Chalupa,16
-17,Huila,Villavieja,Puerto Malecón,Las Tortugas,,Chalupa,16
-17,Huila,Villavieja,Puerto Malecón,Castillo,,Chalupa,16
-17,Huila,Villavieja,Puerto Malecón,Desembocadura Río Villavieja,,Chalupa,16
-17,Huila,Gigante,La Jagua,Embalse de Betania,Chalupas,Rio Magdalena desde el sector de la Jagua hasta el Embalse de Betania incluyendo el embalse del Quimbo,24
-17,Huila,Gigante,Sin Información,Sin Información,canoa,"Rio Magdalena y afluentes, sector aguas arriba del embalse de Betania",24
-17,Huila,Yaguará,Yaguará,Puerto Mirador,Chalupas,Embalse de Betania,28
-17,Huila,Yaguará,Yaguará,Cerritos,Chalupas,Embalse de Betania,28
-17,Huila,Yaguará,Yaguará,Primera Maya,Chalupas,Embalse de Betania,28
-17,Huila,Yaguará,Yaguará,Chaparro,Chalupas,Embalse de Betania,28
-17,Huila,Yaguará,Yaguará,Segunda Maya,Chalupas,Embalse de Betania,28
-17,Huila,Yaguará,Yaguará,Santa Helena,Chalupas,Embalse de Betania,28
-17,Huila,Yaguará,Yaguará,Cueva del Amor,Chalupas,Embalse de Betania,28
-17,Huila,Yaguará,Yaguará,Encenada Del Amor,Chalupas,Embalse de Betania,28
-17,Huila,Yaguará,Yaguará,Palmira,Chalupas,Embalse de Betania,28
-17,Huila,Yaguará,La Punta,Hobo,Chalupa,Embalse de Betania,28
-17,Huila,Yaguará,Vereda El Letrán,Natagaima,Chalupa,Río Magdalena,28
-19,Magdalena,El Banco,El Banco,Barranco de Loba,Chalupas,Rio Magdalena entre el municipio de El Banco y las poblaciones ribereñas del departamento de Bolívar,14
-19,Magdalena,El Banco,Los Cerritos,El Banco,Chalupas,Rio Magdalena entre el municipio de El Banco y las poblaciones ribereñas del departamento de Bolívar,14
-19,Magdalena,El Banco,Las Cochitas,El Banco,Chalupas,Rio Magdalena entre el municipio de El Banco y las poblaciones ribereñas del departamento de Bolívar,14
-19,Magdalena,El Banco,Altos del rosario,El Banco,Chalupas,Rio Magdalena entre el municipio de El Banco y las poblaciones ribereñas del departamento de Bolívar,14
-19,Magdalena,El Banco,La Pacha,El Banco,Chalupas,Rio Magdalena entre el municipio de El Banco y las poblaciones ribereñas del departamento de Bolívar,14
-19,Magdalena,El Banco,Las Minas Santa Cruz,El Banco,Chalupas,Rio Magdalena entre el municipio de El Banco y las poblaciones ribereñas del departamento de Bolívar,14
-19,Magdalena,El Banco,El Sudan,El Banco,Chalupas,Rio Magdalena entre el municipio de El Banco y las poblaciones ribereñas del departamento de Bolívar,14
-19,Magdalena,El Banco,Puerto Rico,El Banco,Chalupas,Rio Magdalena entre el municipio de El Banco y las poblaciones ribereñas del departamento de Bolívar,14
-19,Magdalena,El Banco,El Pozon,El Banco,Chalupas,Rio Magdalena entre el municipio de El Banco y las poblaciones ribereñas del departamento de Bolívar,14
-19,Magdalena,El Banco,Palenquito,El Banco,Chalupas,Rio Magdalena entre el municipio de El Banco y las poblaciones ribereñas del departamento de Bolívar,14
-19,Magdalena,El Banco,La Victoria,El Banco,Chalupas,Rio Magdalena entre el municipio de El Banco y las poblaciones ribereñas del departamento de Bolívar,15
-19,Magdalena,El Banco,El Banco,Magangué,Chalupas,Rio Magdalena,15
-19,Magdalena,El Banco,El Banco,Tamalameque,Chalupas,Rio Magdalena,15
-19,Magdalena,El Banco,El Banco,Mompox,Chalupas,Rio Magdalena,15
-19,Magdalena,El Banco,Nombre con el que se conoce,¿Concesión o autorización vigente?,Estado de operación actual,¿Cuenta con Infraestructura?,15
-19,Magdalena,El Banco,Muelle COOTRANSFLUCAP,No,Activa,Si,15
-19,Magdalena,El Banco,Muelle El Peñón - ASOTRAPACAPE,No,Activa,Si,15
-19,Magdalena,El Banco,Muelle de CORMAGDALENA o COOTRANSFLUMAG,Si,Inactiva,Si,15
-19,Magdalena,El Banco,Embarcadero de Carga de El Banco,No,Activa,No,15
-19,Magdalena,El Banco,Puerto de La Playa,No,Activa,No,15
-19,Magdalena,Sitionuevo,Sitionuevo,Sabanagrande,Motocanoa,"Rio Magdalena sector Sitionuevo, Magdalena y Sabanagrande, Atlántico",20
-19,Magdalena,Remolino,Remolino,Sabanagrande,Chalupas,"Rio Magdalena entre el puerto de Sabanagrande, Atlántico hasta Remolino, Magdalena",24
-20,Meta,Puerto Gaitán,Puerto Gaitán,La Primavera,Chalupa,"Río Meta, Manacacías, Puerto Gaitán, Puerto Carreño y Afluentes",9
-20,Meta,Puerto Gaitán,Puerto Gaitán,Puerto Carreño,Chalupa,"Río Meta, Manacacías, Puerto Gaitán, Puerto Carreño y Afluentes",9
-20,Meta,Puerto Gaitán,La Primavera,Puerto Carreño,Chalupa,"Río Meta, Manacacías, Puerto Gaitán, Puerto Carreño y Afluentes",9
-20,Meta,Puerto Gaitán,Puerto Gaitán,La Primavera,Chalupa,"Río Meta, Manacacías, Puerto Gaitán, Puerto Carreño y Afluentes",9
-20,Meta,Puerto Gaitán,Puerto Gaitán,Puerto Carreño,Chalupa,"Río Meta, Manacacías, Puerto Gaitán, Puerto Carreño y Afluentes",9
-20,Meta,Puerto Gaitán,La Primavera,Puerto Carreño,Chalupa,"Río Meta, Manacacías, Puerto Gaitán, Puerto Carreño y Afluentes",9
-20,Meta,Puerto López,Puerto López,Puerto Carreño,Motocanoa,Río Meta,20
-20,Meta,Puerto Lleras,Margen derecho rio Ariari,Margen izquierdo rio Ariari,Bote motor,Rio Ariari entre el margen derecho e izquierdo,26
-23,Putumayo,Mocoa,Puerto limón,Puerto Zapote,Motocanoa,Rio Caquetá y sus afluentes entre Puerto limón y Puerto Zapote,8
-23,Putumayo,Mocoa,Puerto limón,Puerto Zapote,Motocanoa,"Rio Caquetá sector Puerto limón, Puerto Zapote",8
-23,Putumayo,Puerto Guzmán,Puerto Rosario,Solano,Motocanoa - Chalupa,"Río Caquetá, muelle fluvial Solano",12
-23,Putumayo,Puerto Guzmán,Puerto Rosario,Solita,Motocanoa - Chalupa,"Río Caquetá, muelle fluvial Solano",12
-23,Putumayo,Puerto Guzmán,Puerto Rosario,Curillo,Motocanoa - Chalupa,"Río Caquetá, muelle fluvial Solano",12
-23,Putumayo,Puerto Guzmán,Puerto Rosario,Solita,Motocanoa - Chalupa,"Río Caquetá, muelle fluvial Solano",12
-23,Putumayo,Puerto Guzmán,Solano,Mecaya,Motocanoa - Chalupa,"Río Caquetá, muelle fluvial Solano",12
-23,Putumayo,Puerto Guzmán,Monoguete,Curillo,Motocanoa - Chalupa,"Río Caquetá, muelle fluvial Solano",12
-23,Putumayo,Puerto Guzmán,Curillo,Mayoyoke,Motocanoa - Chalupa,"Río Caquetá, muelle fluvial Solano",12
-23,Putumayo,Puerto Guzmán,Solita,Yurilla,Motocanoa - Chalupa,"Río Caquetá, muelle fluvial Solano",12
-23,Putumayo,Puerto Guzmán,El Muelle,La Floresta,Chalupa- Motocanoa,"Río Caquetá, y afluentes",12
-23,Putumayo,Puerto Guzmán,El Muelle,Puerto Rosario,Chalupa- Motocanoa,"Río Caquetá, y afluentes",12
-23,Putumayo,Puerto Guzmán,El Muelle,La Honda,Chalupa- Motocanoa,"Río Caquetá, y afluentes",12
-23,Putumayo,Puerto Asís,Puerto Asís,Leguizamo,Chalupas,Rio Putumayo y sus afluentes,30
-23,Putumayo,Puerto Asís,Puerto Asís,Marandua,Chalupas,Rio Putumayo y sus afluentes,30
-23,Putumayo,Puerto Asís,Puerto Asís,La Piña,Chalupas,Rio Putumayo y sus afluentes,30
-23,Putumayo,Puerto Asís,Puerto Asís,La Rosa,Chalupas,Rio Putumayo y sus afluentes,30
-23,Putumayo,Puerto Asís,Puerto Asís,Puerto Ospina,Chalupas,Rio Putumayo y sus afluentes,30
-23,Putumayo,Puerto Asís,Puerto Asís,Puerto Leguízamo,Chalupas,"Rio Putumayo, afluentes y Tarapacá en puertos colombianos",30
-23,Putumayo,Puerto Asís,Puerto Asís,Puerto Ospina,Chalupas,"Rio Putumayo, afluentes y Tarapacá en puertos colombianos",30
-23,Putumayo,Puerto Asís,Puerto Asís,Puerto Bello,Chalupas,"Rio Putumayo, afluentes y Tarapacá en puertos colombianos",30
-23,Putumayo,Puerto Asís,Puerto Asís,La Piña,Chalupas,"Rio Putumayo, afluentes y Tarapacá en puertos colombianos",30
-23,Putumayo,Puerto Asís,Puerto Leguizamo,Yarminal,Chalupas,"Rio Putumayo, afluentes y Tarapacá en puertos colombianos",30
-23,Putumayo,Puerto Asís,Puerto Asís,La Reforma,Chalupas,"Rio Putumayo, afluentes y Tarapacá en puertos colombianos",30
-23,Putumayo,Puerto Asís,Puerto Asís,Marandua,Chalupas,"Rio Putumayo, afluentes y Tarapacá en puertos colombianos",30
-23,Putumayo,Puerto Asís,Puerto Asís,La Rosa,Chalupas,"Rio Putumayo, afluentes y Tarapacá en puertos colombianos",30
-23,Putumayo,Puerto Asís,Puerto Asís,Piñoña Blanco,Chalupas,"Rio Putumayo, afluentes y Tarapacá en puertos colombianos",31
-23,Putumayo,Puerto Asís,Hong Kong,Puerto Vega,Motocanoa,"Rio Putumayo sector Hong Kong, Puerto Vega",31
-23,Putumayo,Puerto Asís,Puerto Asís (Hong Kong),Puerto Vega,Motocanoa,"Rio Putumayo sector Puerto Asís, Puerto Vega",31
-25,Santander,Puerto Wilches,Cantagallo,Puerto Wilches,Motocanoa,"Rio Magdalena, sector Puerto Wilches Santander, Cantagallo Bolivar, Vijagual Santander",7
-25,Santander,Puerto Wilches,Vijagual,Puerto Wilches,Motocanoa,"Rio Magdalena, sector Puerto Wilches Santander, Cantagallo Bolivar, Vijagual Santander",7
-25,Santander,Barrancabermeja,Barrancabermeja,Casabe,Bote,Rio Magdalena y rios afluentes,12
-25,Santander,Barrancabermeja,Muelle oficial de Barrancabermeja,Ciénaga del chucuri,Chalupas,Rio Magdalena entre el sector de San Pablo y Puerto Berrio y sus afluentes,12
-25,Santander,Barrancabermeja,Muelle oficial de Barrancabermeja,Corregimiento El Llanito,Chalupas,Rio Magdalena entre el sector de San Pablo y Puerto Berrio y sus afluentes,12
-25,Santander,Barrancabermeja,Barrancabermeja,El Banco,Chalupas,"Rio Magdalena y sus afluentes sector Puerto Berrio, El Banco",12
-25,Santander,Barrancabermeja,Barrancabermeja,Gamarra,Chalupas,"Rio Magdalena y sus afluentes sector Puerto Berrio, El Banco",12
-25,Santander,Barrancabermeja,Barrancabermeja,Puerto Berrio,Chalupas,"Rio Magdalena y sus afluentes sector Puerto Berrio, El Banco",12
-25,Santander,Barrancabermeja,Barrancabermeja,San Pablo,Chalupas,"Rio Magdalena y sus afluentes sector Puerto Berrio, El Banco",12
-25,Santander,Barrancabermeja,Barrancabermeja,Simití,Chalupas,"Rio Magdalena y sus afluentes sector Puerto Berrio, El Banco",12
-25,Santander,Barrancabermeja,Barrancabermeja,Cantagallo,Chalupas,"Rio Magdalena y sus afluentes sector Puerto Berrio, El Banco",12
-25,Santander,Barrancabermeja,Barrancabermeja,Cerro Burgos,Chalupas,"Rio Magdalena y sus afluentes sector Puerto Berrio, El Banco",12
-25,Santander,Barrancabermeja,Barrancabermeja,San Rafael de Chucuri,Chalupas,"Rio Magdalena y sus afluentes sector Puerto Berrio, El Banco",12
-25,Santander,Barrancabermeja,Puerto Wilches,San Pablo,Chalupas,"Rio Magdalena y sus afluentes sector Puerto Berrio, El Banco",12
-25,Santander,Barrancabermeja,Puerto Wilches,Barrancabermeja,Chalupa,"Río Magdalena, sector Barrancabermeja - Magangué",12
-25,Santander,Barrancabermeja,Cantagallo,Barrancabermeja,Chalupa,"Río Magdalena, sector Barrancabermeja - Magangué",12
-25,Santander,Barrancabermeja,Barrancabermeja,Magangué,Chalupa,"Río Magdalena, sector Barrancabermeja - Magangué",12
-25,Santander,Barrancabermeja,Barrancabermeja,Rio Opón,Chalupa,"Río Magdalena, sector Barrancabermeja",12
-25,Santander,Barrancabermeja,Barrancabermeja,San Rafael de Chucurí,Chalupa,"Río Magdalena, sector Barrancabermeja",12
-25,Santander,Barrancabermeja,Barrancabermeja,Puerto Wilches,Chalupa,"Río Magdalena, sector Barrancabermeja",12
-25,Santander,Barrancabermeja,Barrancabermeja,Yondó,Chalupa,"Río Magdalena, sector Barrancabermeja",12
-25,Santander,Barrancabermeja,Barrancabermeja,Cantagallo,Chalupa,"Río Magdalena, sector Barrancabermeja",12
-25,Santander,Barrancabermeja,Barrancabermeja,San Pablo,Chalupa,"Río Magdalena, sector Barrancabermeja",13
-25,Santander,Barrancabermeja,Barrancabermeja,Casabe,Chalupa,"Río Magdalena, sector Barrancabermeja",13
-25,Santander,Barrancabermeja,Barrancabermeja,Cicuco,Chalupa,"Río Magdalena, sector Barrancabermeja",13
-25,Santander,Barrancabermeja,Barrancabermeja,Mompox,Chalupa,"Río Magdalena, sector Barrancabermeja",13
-25,Santander,Barrancabermeja,Barrancabermeja,Magangué,Chalupa,"Río Magdalena, sector Barrancabermeja",13
-25,Santander,Barrancabermeja,Barrancabermeja,El Banco,Chalupa,"Río Magdalena, sector Barrancabermeja",13
-25,Santander,Barrancabermeja,Barrancabermeja,San Pablo,Chalupa,"Río Magdalena, sector Barrancabermeja - Magangué",13
-25,Santander,Barrancabermeja,Barrancabermeja,Río Carare,Chalupa,"Río Magdalena, sector Barrancabermeja",13
-25,Santander,Barrancabermeja,Barrancabermeja,Retiro,Chalupa,"Río Magdalena, sector Barrancabermeja",13
-25,Santander,Barrancabermeja,Barrancabermeja,Plata e Islas,Chalupa,"Río Magdalena, sector Barrancabermeja",13
-25,Santander,Barrancabermeja,Barrancabermeja,Quebrada Yanacué,Chalupa,Río Magdalena,13
-25,Santander,Barrancabermeja,Barrancabermeja,Ciénaga El Llanito,Chalupa,Río Magdalena,13
-25,Santander,Barrancabermeja,Barrancabermeja,Las Carmelitas,Chalupa,Río Magdalena,13
-25,Santander,Barrancabermeja,Barrancabermeja,Ciénaga de Opón,Chalupa,Río Magdalena,13
-25,Santander,Barrancabermeja,Barrancabermeja,Ciénaga de Chucurí,Chalupa,Río Magdalena,13
-25,Santander,Barrancabermeja,Barrancabermeja,Ciénaga de Barbacoas,Chalupa,Río Magdalena,13
-25,Santander,San Vicente de Chucurí,San Vicente de Chucuri,Embalse de Topocoro,Chalupas,Sector navegable rio Sogamoso y el embalse Topocoro Santander,17
-26,Sucre,Guaranda,Guaranda,Magangué,Chalupas,Rio Magdalena y sus afluentes,16
-26,Sucre,Guaranda,Achi,Magangué,Chalupas,Rio Magdalena y sus afluentes,16
-26,Sucre,Guaranda,Tres Cruces,Magangué,Chalupas,Rio Magdalena y sus afluentes,16
-26,Sucre,Guaranda,Montecristo,Magangué,Chalupas,Rio Magdalena y sus afluentes,16
-26,Sucre,Guaranda,Montecristo,Nechí,Chalupas,Rio Magdalena y sus afluentes,16
-26,Sucre,Guaranda,Guaranda,Nechí,Chalupas,Rio Magdalena y sus afluentes,16
-26,Sucre,Guaranda,Nechí,Tenche,Chalupas,Rio Magdalena y sus afluentes,17
-26,Sucre,Guaranda,Guaranda,Montecristo,Chalupas,Rio Magdalena y sus afluentes,17
-26,Sucre,Guaranda,Guaranda,Pueblo Lindo,Chalupas,Rio Magdalena y sus afluentes,17
-26,Sucre,Guaranda,Guaranda,Betania,Chalupas,Rio Magdalena y sus afluentes,17
-26,Sucre,Guaranda,Guaranda,Puerto España,Chalupas,Rio Magdalena y sus afluentes,17
-26,Sucre,Guaranda,Guaranda,San Jacinto del Cauca,Chalupas,Rio Magdalena y sus afluentes,17
-26,Sucre,Majagual,Majagual,Magangué,Motocanoa,Majagual Magangué,30
-27,Tolima,Honda,No Aplica,No Aplica,Canoa,"Municipio de Ambalema y sus veredas, municipio de Beltrán, vereda Gramalotal, municipio de Cambao, municipio de Guataquí y sus veredas y ciudades al norte de Tolima y el noroccidente de Cundinamarca",12
-27,Tolima,Honda,Honda,Dorada,Canoa,Río Magdalena entre Puerto Boyacá y Girardot,12
-27,Tolima,Honda,Honda,Cambao,Canoa,Río Magdalena entre Puerto Boyacá y Girardot,12
-27,Tolima,Honda,Honda,Ambalema,Canoa,Río Magdalena entre Puerto Boyacá y Girardot,12
-27,Tolima,Honda,Honda,Puerto Triunfo,Canoa,Río Magdalena entre Puerto Boyacá y Girardot,12
-27,Tolima,Prado,Puerto,Cascada del amor,Chalupa,Represa Hidroprado,36
-27,Tolima,Prado,Puerto,Islas,Chalupa,Represa Hidroprado,36
-27,Tolima,Prado,Puerto,Cascada del amor,Chalupa,Represa Hidroprado,36
-27,Tolima,Prado,Puerto,Cascada del amor,Chalupa,Represa Hidroprado,36
-27,Tolima,Prado,Puerto,Río Cunday,Chalupa,Represa Hidroprado,36
-27,Tolima,Prado,Natagaima,Honda,Chalupa,Represa Hidroprado,36
-27,Tolima,Prado,Puerto,Cueva de los Guacharos,Chalupa,Represa Hidroprado,36
-27,Tolima,Prado,Puerto,Clemont,Chalupa,Represa Hidroprado,36
-28,Valle del Cauca,Buenaventura,No Aplica,No Aplica,Chalupa,"Zona hidrográfica del Pacífico Colombiano: Río Atrato, San Juan, Baudó, Bojayá, Truando, Quiparadó, Cucurripi, Andahia, Bellavista, Quito, Pavasa, Anchicaya, Roposo, Mayurquín, Cajambre, YURU, Mangui, Naya, Calima, San Juan, Micay, Saida, Timbiquí",7
-28,Valle del Cauca,Calima el Darién,Circular embalse,Circular embalse,Chalupa,Embalse Calima,10
-28,Valle del Cauca,Calima el Darién,Camping Mystic Paradise,La Playita,Chalupa,Lago Calima,10
-28,Valle del Cauca,Calima el Darién,Camping Mystic Paradise,Puerto Naranjo,Chalupa,Lago Calima,10
-29,Vaupés,Mitú,No Aplica,No Aplica,Chalupa,Rio Vaupés y afluentes,6
-30,Vichada,Puerto Carreño,No Aplica,No Aplica,Motocanoa,"Ríos Orinoco, Meta Vita, Juriepe, Dagua, Tuparro y demás afluentes del rio Orinoco en Puertos colombianos",11
-30,Vichada,Puerto Carreño,Casuarito,El Tuparro,Motocanoa,Rio Orinoco entre Puerto Carreño y Bocas Rio Guaviare entre puertos colombianos,11
-30,Vichada,Puerto Carreño,Casuarito,Parque Nacional El Tuparro,Motocanoa,Rio Orinoco entre Puerto Carreño y Bocas Rio Guaviare entre puertos colombianos,11
-30,Vichada,Puerto Carreño,Casuarito,Los Raudales Garcitas,Motocanoa,Rio Orinoco entre Puerto Carreño y Bocas Rio Guaviare entre puertos colombianos,11
-30,Vichada,Puerto Carreño,Casuarito,Dagua,Motocanoa,Rio Orinoco entre Puerto Carreño y Bocas Rio Guaviare entre puertos colombianos,11
-30,Vichada,Puerto Carreño,Casuarito,Hormiga,Motocanoa,Rio Orinoco entre Puerto Carreño y Bocas Rio Guaviare entre puertos colombianos,11
-30,Vichada,Puerto Carreño,Casuarito,Puerto Carreño,Motocanoa,Rio Orinoco entre Puerto Carreño y Bocas Rio Guaviare entre puertos colombianos,11
-30,Vichada,Puerto Carreño,Casuarito,Isla Santa Helena,Motocanoa,Rio Orinoco entre Puerto Carreño y Bocas Rio Guaviare entre puertos colombianos,11
-30,Vichada,Puerto Carreño,Casuarito,Rio Vita,Motocanoa,Rio Orinoco entre Puerto Carreño y Bocas Rio Guaviare entre puertos colombianos,11
-30,Vichada,Puerto Carreño,Puerto Carreño,Casuarito,Chalupas,"Rio Orinoco, Meta, Torno, Tuparro y afluentes cuyos puertos de zarpe y destino sean colombianos",11
-30,Vichada,Puerto Carreño,Puerto Carreño,Raudales de Atures,Motocanoa,Río Orinoco,12
-30,Vichada,Puerto Carreño,Puerto Carreño,La Venturosa,Motocanoa,Río Meta,12
-30,Vichada,Puerto Carreño,Puerto Carreño,Anancay,Motocanoa,Río Bita,12
+report_id,department,municipality,node_1,node_2,vessel,operating_zone,single_node_in_source,probable_other_node,page
+01,Amazonas,Puerto Nariño,Puerto Nariño,Tarapoto,Chalupa-Lancha-Bote,Río Amazonas y sus afluentes en territorio colombiano,,,6
+01,Amazonas,Puerto Nariño,Puerto Nariño,Isla de los Micos,Chalupa-Lancha-Bote,Río Amazonas y sus afluentes en territorio colombiano,,,7
+01,Amazonas,Puerto Nariño,Puerto Nariño,Comunidad de Yaguas,Chalupa-Lancha-Bote,Río Amazonas y sus afluentes en territorio colombiano,,,7
+01,Amazonas,Leticia,Leticia,Isla de los Micos,Chalupas,Rio Amazonas y afluentes entre puertos colombianos,,,13
+01,Amazonas,Leticia,Leticia,Lago de Tarapoto,Chalupas,Rio Amazonas y afluentes entre puertos colombianos,,,13
+01,Amazonas,Leticia,Leticia,Lagos de Boiauazu,Chalupas,Rio Amazonas y afluentes entre puertos colombianos,,,13
+01,Amazonas,Leticia,Leticia,Puerto Nariño,Chalupa,Río Amazonas,,,13
+01,Amazonas,Leticia,Leticia,Lago Tarapoto-Puerto Nariño,Chalupa,Río Amazonas,,,13
+01,Amazonas,Leticia,Leticia,Lagos de Yahuarcaca,Chalupa,Río Amazonas,,,13
+01,Amazonas,Leticia,Leticia,Victoria Regia,Chalupa,Río Amazonas en Puertos Colombianos,,,13
+01,Amazonas,Leticia,Leticia,Isla Santa Rosa,Chalupa,Río Amazonas en Puertos Colombianos,,,13
+01,Amazonas,Leticia,Leticia,Lago Yagahuarca- San Antonio de los Lagos,Chalupa,Río Amazonas en Puertos Colombianos,,,13
+01,Amazonas,Leticia,Leticia,Lagos de Boiauazu-CI San Juan de Atacuarí,Chalupa,Río Amazonas en Puertos Colombianos,,,13
+01,Amazonas,Leticia,Leticia,Lago de Boiauazu - San Juan de Atacuarí,Chalupa,Río Amazonas y sus afluentes en territorio Colombiano,,,13
+01,Amazonas,Leticia,Leticia,Sacambu,Chalupa,Río Amazonas en Puertos Colombianos,,,13
+01,Amazonas,Leticia,Leticia,Puerto Nariño,Chalupa,Río Amazonas y sus afluentes en territorio Colombiano,,,13
+01,Amazonas,Leticia,Leticia,Isla de los Micos,Chalupa,Río Amazonas y sus afluentes en territorio Colombiano,,,13
+01,Amazonas,Leticia,Leticia,Lago de Tarapoto,Chalupa,Río Amazonas y sus afluentes en territorio Colombiano,,,14
+01,Amazonas,Leticia,Leticia,San Antonio de los Lagos,Chalupa,Río Amazonas y sus afluentes en territorio Colombiano,,,14
+01,Amazonas,Leticia,Leticia,Lagos de Boiauazu,Chalupa,Río Amazonas y sus afluentes en territorio Colombiano,,,14
+02,Antioquia,Puerto Berrío,Puerto Berrio,Farallones,Motocanoa,Río Magdalena Sector Puerto Berrio - Bocas del río San Bartolo,,,10
+02,Antioquia,Puerto Berrío,Puerto Berrio,Farallones,Motocanoa,Río Magdalena Sector Puerto Berrio - Bocas del río San Bartolo,,,10
+02,Antioquia,Puerto Berrío,Bocas de Barbacoas,Puerto Berrio,Sin Información,Rio Magdalena entre el km 686 bocas de barbacoa y km 730 Puerto Berrio Antioquia,,,10
+02,Antioquia,Puerto Berrío,Puerto Berrio,La Sierra,Chalupa,Río Magdalena,,,10
+02,Antioquia,Puerto Berrío,Puerto Berrio,Las Vegas,Sin Información,"Río Magdalena, zona media Antioqueña Santandereana",,,10
+02,Antioquia,Puerto Berrío,Puerto Carare,Puerto Boyacá,Chalupa,Río Magdalena y sus afluentes,,,10
+02,Antioquia,Puerto Berrío,Km 660,Km 780,Chalupa,Magdalena Medio Antioqueño y Santandereano,,,10
+02,Antioquia,Puerto Nare,Sin Información,Sin Información,Chalupas,"Rio Magdalena en el Magdalena Medio Antioqueño, Santandereano y Boyacense entre los kilómetros 730 y 806 y su afluente en el rio Nare",,,17
+02,Antioquia,Puerto Nare,Puerto Nare,Puerto Serviez,Chalupa,Río Magdalena,,,17
+02,Antioquia,Puerto Nare,La Sierra,Puerto Serviez,Chalupa,Río Magdalena,,,17
+02,Antioquia,Necoclí,Circular embalse,Circular embalse,Chalupas Bote Bote Pontón Casco múltiple Artefacto Fluvial Motocanoa Botemotor,Embalse de El Peñol Guatapé,,,30
+02,Antioquia,Necoclí,Vereda La Piedra,El Peñol Guatapé,Artefacto Fluvial,Embalse de El Peñol Guatapé,,,30
+02,Antioquia,Necoclí,Puente Bonilla Km 23 vía El Peñol,Embalse de El Peñol,Chalupas,Embalse de El Peñol Guatapé,,,30
+02,Antioquia,Necoclí,Muelle Sabana,Finca La Manuela,Chalupa - Casco Múltiple,Embalse El peñol de Guatapé,,,30
+02,Antioquia,Necoclí,Muelle Sabana,Isla de la Fantasía,Chalupa - Casco Múltiple,Embalse El peñol de Guatapé,,,30
+02,Antioquia,Necoclí,Muelle Sabana,Muelle Casa Museo,Chalupa - Casco Múltiple,Embalse El peñol de Guatapé,,,30
+02,Antioquia,Necoclí,Muelle Sabana,Zona Camping,Chalupa - Casco Múltiple,Embalse El peñol de Guatapé,,,30
+02,Antioquia,Necoclí,Malecón Guatapé,Embalse El Peñol,Bote,Embalse El peñol de Guatapé,,,30
+02,Antioquia,Zaragoza,Zaragoza,Pato,Motocanoa,Rio Nechí y Porce,,,40
+02,Antioquia,Zaragoza,Zaragoza,Tona,Motocanoa,Rio Nechí y Porce,,,40
+02,Antioquia,Zaragoza,Zaragoza,Charcón,Motocanoa,Rio Nechí y Porce,,,40
+02,Antioquia,Zaragoza,Zaragoza,Mata,Motocanoa,Rio Nechí y Porce,,,40
+02,Antioquia,Zaragoza,Zaragoza,Chispero,Motocanoa,Rio Nechí y Porce,,,40
+02,Antioquia,El Bagre,El Bagre,Nechi,Chalupas,Rio Cauca y sus afluentes,,,45
+02,Antioquia,El Bagre,El Bagre,Zaragoza,Chalupas,Rio Cauca y sus afluentes,,,45
+02,Antioquia,El Bagre,El Bagre,Cuturu,Chalupas,Rio Cauca y sus afluentes,,,45
+02,Antioquia,El Bagre,El Bagre,Puerto Claver,Chalupas,Rio Cauca y sus afluentes,,,45
+02,Antioquia,El Bagre,Puerto López,El Bagre,Motocanoa,"Río Tigui, Bagre y Nechí sector Puerto López - El Bagre",,,45
+02,Antioquia,Nechí,Nechí,Colorado,Motocanoa,Rio Cauca,,,51
+02,Antioquia,Nechí,Nechí,Pueblo Nuevo Regencia,Motocanoa,Rio Cauca,,,51
+02,Antioquia,Nechí,Nechí,Montecristo,Motocanoa,Rio Cauca,,,51
+02,Antioquia,Nechí,Nechí,Tenché,Chalupa,Río Cauca y Río Nechí,,,51
+02,Antioquia,Nechí,Nechí,Quebrada San Pedro,Chalupa,Río Cauca y Río Nechí,,,51
+02,Antioquia,Nechí,Nechí,Río Viejo,Chalupa,Río Cauca y Río Nechí,,,51
+02,Antioquia,Nechí,Nechí,Villa Uribe,Chalupa,Río Cauca y Río Nechí,,,52
+02,Antioquia,Caucasia,Caucasia,Nechí,Motocanoa,Rio Cauca,,,58
+02,Antioquia,Puerto Triunfo,Puerto Triunfo,La Miel,Chalupa,Río Magdalena desde San Miguel (Río La Miel) hasta Puerto Nare,,,62
+02,Antioquia,Puerto Triunfo,Puerto Triunfo,Puerto Boyacá,Chalupa,Río Magdalena desde San Miguel (Río La Miel) hasta Puerto Nare,,,62
+02,Antioquia,Puerto Triunfo,Puerto Triunfo,Cocorná,Chalupa,Río Magdalena desde San Miguel (Río La Miel) hasta Puerto Nare,,,62
+02,Antioquia,Puerto Triunfo,Puerto Triunfo,Puerto Nare,Chalupa,Río Magdalena desde San Miguel (Río La Miel) hasta Puerto Nare,,,62
+02,Antioquia,Valdivia,Puerto Valdivia,La Guamera,Motocanoa,Río Cauca y sus afluentes,,,65
+02,Antioquia,Valdivia,Puerto Valdivia,El Quince,Motocanoa,Río Cauca y sus afluentes,,,65
+02,Antioquia,Valdivia,La Guamera,Quebrada el Aro,Motocanoa,Río Cauca y sus afluentes,,,66
+02,Antioquia,Valdivia,Quebrada el Aro,Capitanes,Motocanoa,Río Cauca y sus afluentes,,,66
+02,Antioquia,Valdivia,Capitanes,Barbacoas,Motocanoa,Río Cauca y sus afluentes,,,66
+02,Antioquia,Valdivia,Barbacoas,Santa Fe de Antioquia,Motocanoa,Río Cauca y sus afluentes,,,66
+02,Antioquia,Turbo,Turbo,Quibdó,Chalupas,"Puerto de Turbo y su zona de influencia, Rio Atrato, Rio León y sus afluentes haciendo tránsito por Bahía Colombia",,,71
+02,Antioquia,Turbo,Turbo,Buenavista,Chalupas,"Puerto de Turbo y su zona de influencia, Rio Atrato, Rio León y sus afluentes haciendo tránsito por Bahía Colombia",,,71
+02,Antioquia,Turbo,Turbo,Vigía del Fuerte,Chalupas,"Puerto de Turbo y su zona de influencia, Rio Atrato, Rio León y sus afluentes haciendo tránsito por Bahía Colombia",,,71
+02,Antioquia,Turbo,Turbo,Riosucio,Chalupas,"Puerto de Turbo y su zona de influencia, Rio Atrato, Rio León y sus afluentes haciendo tránsito por Bahía Colombia",,,71
+02,Antioquia,Turbo,Turbo,Unguía,Chalupas,"Puerto de Turbo y su zona de influencia, Rio Atrato, Rio León y sus afluentes haciendo tránsito por Bahía Colombia",,,71
+02,Antioquia,Turbo,Turbo,Santa María,Chalupas,"Puerto de Turbo y su zona de influencia, Rio Atrato, Rio León y sus afluentes haciendo tránsito por Bahía Colombia",,,71
+02,Antioquia,Turbo,Sin Información,Sin Información,Chalupas,Rio Atrato y afluentes,,,71
+02,Antioquia,Turbo,Sin Información,Sin Información,Chalupas,"Rio Atrato y sus afluentes en la jurisdicción del Caño de Nueva Colonia, Zungo y Rio León",,,71
+02,Antioquia,Turbo,Turbo,Riosucio,Chalupa- Botemotor,Río Atrato y sus afluentes,,,71
+03,Arauca,Arauca,Arauca,Todos Los Santos,Motocanoa,Rio Arauca,,,6
+03,Arauca,Arauca,Nombre con el que se conoce,¿Concesión o autorización vigente?,Estado de operación actual,¿Cuenta con Infraestructura?,,,7
+03,Arauca,Arauca,Muelle Platanero,No,Activa,No,,,7
+03,Arauca,Arauca,Muelle La media Agua,No,Activa,No,,,7
+03,Arauca,Arauca,Muelle El Mirador,No,Activa,No,,,8
+03,Arauca,Arauca,Embarcadero El Tanque,No,Activa,No,,,8
+03,Arauca,Arauca,Embarcadero La Pesquera,No,Activa,No,,,8
+03,Arauca,Arauca,Embarcadero Monserrate,No,Activa,No,,,8
+03,Arauca,Arauquita,Sin Información,Sin Información,Canoa,Rio Arauca y sus afluentes,,,11
+03,Arauca,Arauquita,Arauquita,Troncal,Motocanoa,Rio Arauca,,,11
+03,Arauca,Arauquita,La Reinera,Puertos Lleras,Chalupa,Rio Arauca,,,11
+03,Arauca,Arauquita,Río Casanare,Río Meta,Motocanoa,Río Casanare,,,11
+03,Arauca,Arauquita,Río Cravo,Río Meta,Motocanoa,Río Cravo,,,12
+03,Arauca,Arauquita,Nombre con el que se conoce,¿Concesión o autorización vigente?,Estado de operación actual,¿Cuenta con Infraestructura?,,,12
+03,Arauca,Arauquita,Paso Los Navegantes,No,Activa,SI,,,12
+03,Arauca,Arauquita,Punto Principal,No,Activa,Si,,,12
+03,Arauca,Arauquita,Punto de Carga,No,Activa,Si,,,12
+03,Arauca,Arauquita,Puerto La Rampa,No,Activa,Si,,,12
+04,Atlántico,Sabanagrande,Sabanagrande,Bocas de Ceniza,Chalupa,Río Magdalena,,,10
+04,Atlántico,Sabanagrande,Remolino,Sabanagrande,Chalupas,"Rio Magdalena entre el puerto de Sabanagrande, Atlántico hasta Remolino, Magdalena",,,10
+04,Atlántico,Sabanagrande,Sitionuevo,Sabanagrande,Motocanoa,"Rio Magdalena sector Sitionuevo, Magdalena y Sabanagrande, Atlántico",,,10
+04,Atlántico,Sabanagrande,Barrio Las Flores,Sabanagrande,Chalupa,Río Magdalena,,,10
+05,Bolívar,Puerto Magangué,Magangué,El Retiro,Chalupas,Rio Magdalena,,,9
+05,Bolívar,Puerto Magangué,Yati,La Bodega,Chalupas,Rio Magdalena y sus afluentes,,,9
+05,Bolívar,Puerto Magangué,Magangué,La Bodega,Chalupas,Rio Magdalena y sus afluentes,,,9
+05,Bolívar,Puerto Magangué,Magangué,Pinto,Chalupas,Rio Magdalena y sus afluentes,,,9
+05,Bolívar,Puerto Magangué,Santa Fe,La Bodega,Chalupas,Rio Magdalena y sus afluentes,,,9
+05,Bolívar,Puerto Magangué,Magangué,El Banco,Chalupas,Rio Magdalena desde Magangué hasta Coyongal por el brazo de Loba hasta Santa Mónica por el Rio Cauca,,,9
+05,Bolívar,Puerto Magangué,Magangué,Guaranda,Chalupas,Rio Magdalena desde Magangué hasta Coyongal por el brazo de Loba hasta Santa Mónica por el Rio Cauca,,,9
+05,Bolívar,Puerto Magangué,Magangué,Puerto López,Chalupas,Rio Magdalena desde Magangué hasta Coyongal por el brazo de Loba hasta Santa Mónica por el Rio Cauca,,,9
+05,Bolívar,Puerto Magangué,Magangué,Pinillos,Chalupas,Rio Magdalena desde Magangué hasta Coyongal por el brazo de Loba hasta Santa Mónica por el Rio Cauca,,,9
+05,Bolívar,Puerto Magangué,Magangué,Palomino,Chalupas,Rio Magdalena desde Magangué hasta Coyongal por el brazo de Loba hasta Santa Mónica por el Rio Cauca,,,9
+05,Bolívar,Puerto Magangué,Magangué,Tiquisio,Chalupas,Rio Magdalena desde Magangué hasta Coyongal por el brazo de Loba hasta Santa Mónica por el Rio Cauca,,,9
+05,Bolívar,Puerto Magangué,Magangué,Barrancabermeja,Chalupas,Rio Magdalena desde Magangué hasta Coyongal por el brazo de Loba hasta Santa Mónica por el Rio Cauca,,,9
+05,Bolívar,Puerto Magangué,Magangué,Sudan,Chalupas,Rio Magdalena desde Magangué hasta Coyongal por el brazo de Loba hasta Santa Mónica por el Rio Cauca,,,9
+05,Bolívar,Puerto Magangué,Magangué,Majagual,Chalupas,Rio Magdalena desde Magangué hasta Coyongal por el brazo de Loba hasta Santa Mónica por el Rio Cauca,,,9
+05,Bolívar,Puerto Magangué,Magangué,Tres Cruces,Chalupas,Rio Magdalena desde Magangué hasta Coyongal por el brazo de Loba hasta Santa Mónica por el Rio Cauca,,,9
+05,Bolívar,Puerto Magangué,Magangué,Armenia,Chalupas,Rio Magdalena desde Magangué hasta Coyongal por el brazo de Loba hasta Santa Mónica por el Rio Cauca,,,10
+05,Bolívar,Puerto Magangué,Magangué,Sucre,Chalupas,Rio Magdalena desde Magangué hasta Coyongal por el brazo de Loba hasta Santa Mónica por el Rio Cauca,,,10
+05,Bolívar,Puerto Magangué,Travesía,Magangué,Motocanoa,Rio Magdalena y afluentes,,,10
+05,Bolívar,Puerto Magangué,Pampanilla,Magangué,Motocanoa,Rio Magdalena y afluentes,,,10
+05,Bolívar,Puerto Magangué,Campo Alegre,Magangué,Motocanoa,Rio Magdalena y afluentes,,,10
+05,Bolívar,Puerto Magangué,San José,Magangué,Motocanoa,Rio Magdalena y afluentes,,,10
+05,Bolívar,Puerto Magangué,Sucre,Puerto Franco,Motocanoa,Rio Magdalena y afluentes,,,10
+05,Bolívar,Puerto Magangué,Corregimiento Conchita,Magangué,Chalupa,"Rio Magdalena, Brazo de Lobo, entre la Conchita y Magangué",,,10
+05,Bolívar,Puerto Magangué,Magangué,Guaranda,Chalupa- Motocanoa,Río Magdalena y afluentes. Río Cauca,,,10
+05,Bolívar,Puerto Magangué,El Banco,Santa Barbara de Pinto,Motocanoa,Río Magdalena,,,10
+05,Bolívar,Puerto Magangué,Pinillos,Cicuco,Motocanoa,Río Chicagua,,,10
+05,Bolívar,Puerto Magangué,Magangué,Palenquito,Chalupa,Río Magdalena,,,10
+05,Bolívar,Puerto Magangué,Magangué,San Sebastián,Motocanoa,Río Magdalena sector Magangué,,,10
+05,Bolívar,Puerto Magangué,Magangué,Travesía,Motocanoa - Chalupa,Río Magdalena sector Magangué - Conyogal y Río Cauca hasta Punta Cartagena,,,10
+05,Bolívar,Puerto Magangué,Magangué,Río Nuevo,Motocanoa - Chalupa,Río Magdalena sector Magangué - Conyogal y Río Cauca hasta Punta Cartagena,,,10
+05,Bolívar,Puerto Magangué,Magangué,Sucre,Motocanoa - Chalupa,Río Magdalena sector Magangué - Conyogal y Río Cauca hasta Punta Cartagena,,,10
+05,Bolívar,Puerto Magangué,Magangué,Nueva Esperanza,Motocanoa - Chalupa,Río Magdalena sector Magangué - Conyogal y Río Cauca hasta Punta Cartagena,,,10
+05,Bolívar,Puerto Magangué,Magangué,Palenquito,Motocanoa - Chalupa,Río Magdalena sector Magangué - Conyogal y Río Cauca hasta Punta Cartagena,,,10
+05,Bolívar,Cicuco,Caño el Violo,Las Boquillas,Chalupas,"Rio Magdalena entre el sector Caño el Violo, Bolívar y Las Boquillas, Bolívar",,,24
+05,Bolívar,Calamar,Calamar,Bocas de Ceniza,Bote,Río Magdalena sector Calamar,,,27
+05,Bolívar,Mompós O Mompox,Mompox,Cartagena,Chalupas,Rio Magdalena desde Mompox hasta Barranquilla y Canal del Dique hasta Cartagena (Bahia Cartagena),,,34
+05,Bolívar,Mompós O Mompox,Mompox,Barranquilla,Chalupas,Rio Magdalena desde Mompox hasta Barranquilla y Canal del Dique hasta Cartagena (Bahia Cartagena),,,34
+05,Bolívar,Cantagallo,Cantagallo,Puerto Wilches,Motocanoa,"Rio Magdalena, sector Puerto Wilches Santander, Cantagallo Bolívar, Vijagual Santander",,,39
+05,Bolívar,Cantagallo,Cantagallo,Puerto Wilches,Motocanoa,"Rio Magdalena entre Cantagallo, Bolívar y Puerto Wilches, Santander",,,39
+05,Bolívar,Cantagallo,Cantagallo,Barrancabermeja,Chalupa,"Río Magdalena, sector Barrancabermeja - Magangué",,,39
+05,Bolívar,Río Viejo,Rio Viejo,La Gloria,Sin información,Rio Magdalena y sus afluentes,,,58
+05,Bolívar,Río Viejo,Rio Viejo,El Banco,Sin información,Rio Magdalena y sus afluentes,,,58
+05,Bolívar,Río Viejo,Cartagena,Calamar,Bote,Rio Magdalena desde Barranquilla hasta Puerto Salgar y Canal del Dique hasta Cartagena,,,62
+05,Bolívar,Río Viejo,Cartagena,Calamar,Chalupa,Río Magdalena - Canal del Dique,,,62
+06,Boyacá,Puerto Boyacá,Puerto Boyacá,Puerto Perales,Canoa,Rio Magdalena y embalse Amaní,,,8
+06,Boyacá,Aquitania,Circular laguna,Circular laguna,Chalupas,Laguna de Tota,,,12
+06,Boyacá,Aquitania,Circular lago,Circular lago,Chalupas,Laguna de Tota y Lago Sochagota,,,12
+06,Boyacá,Aquitania,Muelle La Peña,Isla San Pedro,Chalupa,Tota - Lago Sochagota,,,12
+06,Boyacá,Aquitania,Muelle La Peña,Isla Santa Elena,Chalupa,Tota - Lago Sochagota,,,12
+06,Boyacá,Aquitania,Muelle La Peña,Isla Santo Domingo,Chalupa,Tota - Lago Sochagota,,,12
+06,Boyacá,Aquitania,Muelle La Peña,Cerro Chicó,Chalupa,Tota - Lago Sochagota,,,12
+06,Boyacá,Aquitania,Muelle La Peña,La Península,Chalupa,Tota - Lago Sochagota,,,12
+06,Boyacá,Aquitania,Muelle La Peña,Playa Blanca,Chalupa,Tota - Lago Sochagota,,,12
+06,Boyacá,Aquitania,Hotel Rocas Lindas,Isla San Pedro,Chalupa,Tota - Lago Sochagota,,,12
+06,Boyacá,Aquitania,Hotel Rocas Lindas,Playa Blanca,Chalupa,Tota - Lago Sochagota,,,12
+06,Boyacá,Aquitania,Hotel Camino Real,Playa Blanca,Chalupa,Tota - Lago Sochagota,,,12
+06,Boyacá,Aquitania,Hotel Santa Inés,Playa Blanca,Chalupa,Tota - Lago Sochagota,,,12
+06,Boyacá,Aquitania,Playa Blanca,Los Arcos,Chalupa - Lancha,Tota - Lago Sochagota,,,12
+06,Boyacá,Aquitania,Playa Blanca,Isla San Pedro,Chalupa - Lancha,Tota - Lago Sochagota,,,12
+06,Boyacá,Aquitania,Playa Blanca,Isla Santa Helena,Chalupa - Lancha,Tota - Lago Sochagota,,,12
+06,Boyacá,Aquitania,Playa Blanca,Isla Cerro Chico,Chalupa - Lancha,Tota - Lago Sochagota,,,12
+07,Caldas,La Dorada,La Palmera,Jorge Patiño,Canoa,Río La Miel,,,6
+07,Caldas,La Dorada,Jaime Patiño,Playa Quinceno,Canoa,Río La Miel,,,6
+07,Caldas,La Dorada,Playa Quinceno,Playa San Antonio,Canoa,Río La Miel,,,6
+07,Caldas,La Dorada,Puerto Las Lanchas,Honda,Canoa-Chalupa,Río Magdalena Sector Puerto Triunfo - Honda,,,6
+07,Caldas,La Dorada,Puerto Las Lanchas,San Miguel,Canoa-Chalupa,Río Magdalena Sector Puerto Triunfo - Honda,,,6
+07,Caldas,La Dorada,Puerto Las Lanchas,Peña Boba,Canoa-Chalupa,Río Magdalena Sector Puerto Triunfo - Honda,,,6
+07,Caldas,La Dorada,La Dorada,Guarinoncito,Bote,Río Magdalena sector Guarinoncito,,,6
+07,Caldas,La Dorada,La Dorada,Buenavista,Bote,Río Magdalena sector Guarinoncito,,,6
+07,Caldas,Norcasia,Puerto Moscovita,Quebrada Santa Barnara,Canoa,Embalse Amaní,,,10
+07,Caldas,Norcasia,Puerto Moscovita,Rio Moro,Canoa,Embalse Amaní,,,10
+07,Caldas,Norcasia,Puerto Moscovita,Rio La Miel,Canoa,Embalse Amaní,,,10
+07,Caldas,Norcasia,Norcasia/ Moscovita,Campo Alegre,Chalupa,Embalse de Amaní,,,10
+07,Caldas,Norcasia,Norcasia/ Moscovita,Manso,Chalupa,Embalse de Amaní,,,10
+07,Caldas,Norcasia,Norcasia/ Moscovita,Presa Pantágoras,Chalupa,Embalse de Amaní,,,10
+07,Caldas,Norcasia,Norcasia/ Moscovita,Cascada Water Loo,Chalupa,Embalse de Amaní,,,10
+07,Caldas,Norcasia,Norcasia/ Moscovita,Samaná,Chalupa,Embalse de Amaní,,,10
+08,Caquetá,Curillo,Curillo,Mayoyoke,Motocanoa - Chalupa,"Río Caquetá, muelle fluvial Solano",,,8
+08,Caquetá,Solita,Solita,Yurilla,Motocanoa - Chalupa,"Río Caquetá, muelle fluvial Solano",,,15
+08,Caquetá,Solano,Solano,Mecaya,Motocanoa - Chalupa,"Río Caquetá, muelle fluvial Solano",,,21
+08,Caquetá,Solano,Solano,Araracuara,Chalupa,Río Caquetá,,,21
+08,Caquetá,Florencia,Puerto Arango,San Antonio,Chalupas,"Rio Orteguaza: Puerto Arango, Milán, La Rastra, San Antonio",,,33
+08,Caquetá,Florencia,Puerto Arango,Solano,Chalupas,Ríos Orteguaza y Mecaya,,,33
+08,Caquetá,Florencia,Puerto Arango,Yurilla,Chalupas,Ríos Orteguaza y Mecaya,,,33
+08,Caquetá,Florencia,Puerto Arango,La Tangua,Botemotor,"Ríos Orteguaza, Caquetá y Afluentes",,,33
+08,Caquetá,Florencia,Puerto Arango,Solano,Chalupa,Río Caquetá,,,33
+08,Caquetá,Florencia,Puerto Arango,Laguna de Beikochiara,Chalupa,Río Caquetá y Río Orteguaza,,,33
+08,Caquetá,Florencia,Puerto Arango,Granario,Chalupa,Río Caquetá y Río Orteguaza,,,33
+08,Caquetá,Florencia,Puerto Arango,Cabildo Indígena Consalla,Chalupa,Río Caquetá y Río Orteguaza,,,33
+08,Caquetá,Florencia,Puerto Arango,Cabildo Indígena Huitora,Chalupa,Río Caquetá y Río Orteguaza,,,33
+08,Caquetá,Florencia,Puerto Arango,Aguas Negras,Chalupa,Río Caquetá y Río Orteguaza,,,33
+08,Caquetá,Florencia,Puerto Arango,Laguna de Pedegrino,Chalupa,Río Caquetá y Río Orteguaza,,,33
+08,Caquetá,Florencia,Puerto Arango,Aracuara,Chalupa,Río Caquetá y Río Orteguaza,,,33
+08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,Pore,Motocanoa,"Rio Caguán aguas arriba desde Cartagena de Chaira hasta Betania, La Chipa y Caimán, puertos intermedios. Rio Caguán aguas abajo de Cartagena del Chaira hasta la Tagua en el Rio Caquetá",,,39
+08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,Betania,Motocanoa,"Rio Caguán aguas arriba desde Cartagena de Chaira hasta Betania, La Chipa y Caimán, puertos intermedios. Rio Caguán aguas abajo de Cartagena del Chaira hasta la Tagua en el Rio Caquetá.",,,39
+08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,Cristales,Motocanoa,"Rio Caguán aguas arriba desde Cartagena de Chaira hasta Betania, La Chipa y Caimán, puertos intermedios. Rio Caguán aguas abajo de Cartagena del Chaira hasta la Tagua en el Rio Caquetá",,,39
+08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,Santo Domingo,Motocanoa,"Rio Caguán aguas arriba desde Cartagena de Chaira hasta Betania, La Chipa y Caimán, puertos intermedios. Rio Caguán aguas abajo de Cartagena del Chaira hasta la Tagua en el Rio Caquetá",,,39
+08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,La Tagua,Motocanoa,"Rio Caguán aguas arriba desde Cartagena de Chaira hasta Betania, La Chipa y Caimán, puertos intermedios. Rio Caguán aguas abajo de Cartagena del Chaira hasta la Tagua en el Rio Caquetá",,,39
+08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,Puerto Rico,Chalupas,Rio Caguán,,,39
+08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,San Vicente del Caguán,Chalupas,Rio Caguán,,,39
+08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,Caserío de Cristales,Chalupas,Rio Caguán,,,39
+08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,Inspección de Remolinos,Chalupas,Rio Caguán,,,39
+08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,Caserío Santo Domingo,Chalupas,Rio Caguán,,,40
+08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,Rio Negro,Chalupas,"Rio Guayas, rio Caguán y sus afluentes",,,40
+08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,La Reforma,Chalupas,"Rio Guayas, rio Caguán y sus afluentes",,,40
+08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,Remolinos,Chalupas,"Rio Guayas, rio Caguán y sus afluentes",,,40
+08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,Pores,Chalupas,"Rio Guayas, rio Caguán y sus afluentes",,,40
+08,Caquetá,Cartagena del Chairá,Cartagena del Chaira,Pilones,Chalupas,"Rio Guayas, rio Caguán y sus afluentes",,,40
+08,Caquetá,Cartagena del Chairá,Cartagena del Chairá,Santa Fe del Caguán,Chalupa,Río Caguán,,,40
+10,Cauca,Suarez y Morales,Circular embalse,Circular embalse,Chalupa,Casa de Teja – Sitios de Interés Turístico en el Embalse Salvajina – Suarez,,,7
+11,Cesar,La Gloria,La Gloria,Buenavista,,Rio Magdalena y sus afluentes,,,10
+11,Cesar,La Gloria,La Gloria,Regidor,Chalupa,Río Magdalena entre La Gloria y Regidor,,,10
+11,Cesar,Gamarra,Puerto Gamarra,Puerto Bolívar,Motocanoa,"Rio Magdalena, Sector Puerto Gamarra a Puerto Bolívar",,,15
+11,Cesar,Gamarra,Gamarra,Cerro Burgos,Chalupas,Rio Magdalena y sus afluentes,,,15
+11,Cesar,Gamarra,Gamarra,Barrancabermeja,Chalupas,Rio Magdalena y sus afluentes,,,15
+11,Cesar,Gamarra,Gamarra,El Banco,Chalupas,Rio Magdalena y sus afluentes,,,15
+11,Cesar,Gamarra,Simiti,Barrancabermeja,Chalupas,Rio Magdalena y sus afluentes,,,15
+11,Cesar,Gamarra,Vijagual,Cerro Burgos,Chalupas,Rio Magdalena y sus afluentes,,,15
+11,Cesar,Gamarra,Gamarra,Vijagual,Chalupas,Rio Magdalena y sus afluentes,,,15
+12,Chocó,Medio Baudó,Puerto Meluk,Sin Información,Chalupa,Río Baudó y afluentes,,,9
+12,Chocó,Bajo Baudó,Pizarro,Puerto Meluk,Chalupas,Rio Baudó y afluentes,,,37
+12,Chocó,Bajo Baudó,Pie de Pato,Puerto Meluk,Chalupas,Rio Baudó y afluentes,,,37
+12,Chocó,Quibdó,Paimadó,Quibdó,Bote motor,"Rio Atrato sector Quibdó, Lloró, Rio Quito sector Quibdó, Paimadó y sus afluentes",,,44
+12,Chocó,Quibdó,Quibdó,Pato,Bote motor,"Rio Atrato sector Quibdó, Lloró, Rio Quito sector Quibdó, Paimadó y sus afluentes",,,44
+12,Chocó,Quibdó,Paimadó,Lloro,Bote motor,"Rio Atrato sector Quibdó, Lloró, Rio Quito sector Quibdó, Paimadó y sus afluentes",,,44
+12,Chocó,Quibdó,Turbo,Quibdó,Chalupa,Río Atrato y afluentes,,,44
+12,Chocó,Quibdó,Turbo,Unguía,Chalupa,Río Atrato y afluentes,,,44
+12,Chocó,Quibdó,Turbo,Tanela,Chalupa,Río Atrato y afluentes,,,44
+12,Chocó,Quibdó,Turbo,Santa María,Chalupa,Río Atrato y afluentes,,,44
+12,Chocó,Quibdó,Quibdó,Unguía,Chalupa,Río Atrato y afluentes,,,44
+12,Chocó,Quibdó,Quibdó,Vigía del Fuerte,Chalupa,Río Atrato y afluentes,,,44
+12,Chocó,Quibdó,Quibdó,Paimadó,Chalupa,Río Atrato y afluentes,,,44
+12,Chocó,Quibdó,Quibdó,San Isidro,Chalupa,Río Atrato y afluentes,,,44
+12,Chocó,Quibdó,Quibdó,Lloró,Chalupa,Río Atrato y afluentes,,,44
+12,Chocó,Quibdó,Quibdó,Yuto,Chalupa,Río Atrato y afluentes,,,44
+12,Chocó,Quibdó,Quibdó,Turbo,Motocanoa - Chalupa,Río Atrato y Bahía Colombia,,,44
+12,Chocó,Quibdó,Turbo,Unguía,Motocanoa - Chalupa,Río Atrato y Bahía Colombia,,,44
+12,Chocó,Quibdó,Quibdó,Turbo,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,,,44
+12,Chocó,Quibdó,Quibdó,Riosucio,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,,,44
+12,Chocó,Quibdó,Quibdó,Vigía del Fuerte,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,,,44
+12,Chocó,Quibdó,Quibdó,Beté,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,,,44
+12,Chocó,Quibdó,Quibdó,Lloró,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,,,44
+12,Chocó,Quibdó,Quibdó,Paimadó,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,,,44
+12,Chocó,Quibdó,Quibdó,Unguía,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,,,44
+12,Chocó,Quibdó,Turbo,Riosucio,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,,,44
+12,Chocó,Quibdó,Turbo,Vigía del Fuerte,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,,,44
+12,Chocó,Quibdó,Turbo,Beté,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,,,44
+12,Chocó,Quibdó,Quibdó,Bagadó,Chalupa,Río Atrato y sus afluentes,,,45
+12,Chocó,Quibdó,Quibdó,Carmen del Darién,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,,,45
+12,Chocó,Quibdó,Quibdó,Bellavista,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,,,45
+12,Chocó,Quibdó,Quibdó,Bagadó,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,,,45
+12,Chocó,Quibdó,Turbo,Carmen del Darién,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,,,45
+12,Chocó,Quibdó,Vigía del Fuerte,Brisas,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,,,45
+12,Chocó,Quibdó,Murindó,Brisas,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,,,45
+12,Chocó,Quibdó,Turbo,Bellavista,"Chalupa, bote motor, Motocanoa",Río Atrato y sus Afluentes,,,45
+12,Chocó,Quibdó,Quibdó,Beté,Chalupa,"Ríos Quito, Atrato y sus afluentes hasta Turbo",,,45
+12,Chocó,Quibdó,Quibdó,Paimadó,Chalupa,"Ríos Quito, Atrato y sus afluentes hasta Turbo",,,45
+12,Chocó,Istmina,Istmina,Bajo Calima,Chalupas,"Ríos San Juan, Baudó y afluentes",,,52
+12,Chocó,Istmina,Istmina,Sipi,Chalupas,"Ríos San Juan, Baudó y afluentes",,,52
+12,Chocó,Istmina,Chiquichochi,,Chalupa,Río San Juan y afluentes,1,Istmina,52
+12,Chocó,Istmina,Sardina,,Chalupa,Río San Juan y afluentes,1,Istmina,52
+12,Chocó,Istmina,Boca de Suruco,,Chalupa,Río San Juan y afluentes,1,Istmina,52
+12,Chocó,Istmina,Puerto Murillo,,Chalupa,Río San Juan y afluentes,1,Istmina,52
+12,Chocó,Istmina,Andagoya,,Chalupa,Río San Juan y afluentes,1,Istmina,52
+12,Chocó,Istmina,Noanamá,,Chalupa,Río San Juan y afluentes,1,Istmina,52
+12,Chocó,Istmina,Condoto,Novita,Lancha,Río San Juan y Afluentes,,,52
+12,Chocó,Istmina,Puerto Meluk,,Chalupa,Río Baudó y afluentes,1,Istmina,52
+12,Chocó,Istmina,Cugucho,,Chalupa,Río Baudó y afluentes,1,Istmina,52
+12,Chocó,Istmina,Chachajo,,Chalupa,Río Baudó y afluentes,1,Istmina,52
+12,Chocó,Istmina,Puerto Echeverri,,Chalupa,Río Baudó y afluentes,1,Istmina,52
+12,Chocó,Istmina,Pizarro,Puerto Meluk,Lancha,Río Baudó entre Pizarro- Puerto Meluk- Pie de Pato,,,52
+12,Chocó,Istmina,Pie de Pato,Puerto Meluk,Lancha,Río Baudó entre Pizarro- Puerto Meluk- Pie de Pato,,,52
+12,Chocó,Istmina,Istmina,Docordó,Chalupa,Río San Juan y Afluentes,,,52
+12,Chocó,Istmina,Sipi,Istmina,Chalupa,Río San Juan y Afluentes,,,52
+13,Córdoba,Montería,Montería,San Bernardo del viento,Bote,"Rio Sinú, Ciénagas de Ayapel, Betanci, Lorica y la Represa de Urra",,,10
+13,Córdoba,Montería,Muelle Turístico Calle 35,Las Palomas,Bote,Río Sinú Sector San Pelayo,,,10
+13,Córdoba,Montería,Muelle Turístico Calle 35,Hotel San Pelayo,Bote,Río Sinú Sector San Pelayo,,,10
+13,Córdoba,Tierralta,Frasquillo,Crucito,Motocanoa,"Rio Sinú, embalse de Urra, Ciénaga de Ayapel, Ciénaga de Lorica, Ciénaga de Betanci y demás cuerpos de agua de la región.",,,41
+13,Córdoba,Tierralta,Frasquillo,KM 40,Motocanoa,"Rio Sinú, embalse de Urra, Ciénaga de Ayapel, Ciénaga de Lorica, Ciénaga de Betanci y demás cuerpos de agua de la región.",,,41
+14,Cundinamarca,Puerto Salgar,Puerto Perales,Puerto Boyacá,Canoa,Río Magdalena entre La Sierra - Antioquia hasta Puerto Boyacá,,,8
+14,Cundinamarca,Puerto Salgar,Campo Jazmín,Campo Nare SUR,Canoa,Río Magdalena entre La Sierra - Antioquia hasta Puerto Boyacá,,,8
+14,Cundinamarca,Girardot,Sin Información,Sin Información,Canoa,"Rio Magdalena: Girardot, Ricaurte, Suarez, Flandes, Nariño, Guataqui, Ambalema y Honda",,,15
+14,Cundinamarca,Girardot,Pericongo,Honda,Chalupa,"Pericongo, Honda, Embalse de Betania, Represa del Quimbo",,,15
+14,Cundinamarca,Girardot,Girardot,La Isla del Sol,Canoa- Chalupa,Río Magdalena Sector Girardot- Flandes- Ricaurte,,,15
+14,Cundinamarca,Girardot,Girardot,Puente de la Variante,Canoa- Chalupa,Río Magdalena Sector Girardot- Flandes- Ricaurte,,,15
+14,Cundinamarca,Girardot,Girardot,La Isla Rondinella,Canoa- Chalupa,Río Magdalena Sector Girardot- Flandes- Ricaurte,,,15
+14,Cundinamarca,Girardot,Puerto Dinde,Isla del Sol,Chalupa- Canoa,Río Magdalena,,,15
+14,Cundinamarca,Girardot,Puerto Dinde,Ricaurte,Chalupa- Canoa,Río Magdalena,,,15
+14,Cundinamarca,Girardot,Puerto Dinde,Maloka,Chalupa- Canoa,Río Magdalena,,,15
+14,Cundinamarca,Girardot,Puerto Dinde,Isla Rondinela,Chalupa- Canoa,Río Magdalena,,,15
+14,Cundinamarca,Girardot,Puerto Dinde,Suárez,Chalupa- Canoa,Río Magdalena,,,15
+14,Cundinamarca,Girardot,Puerto Dinde,El Buche,Chalupa- Canoa,Río Magdalena,,,15
+14,Cundinamarca,Girardot,Puerto Dinde,Nariño,Chalupa- Canoa,Río Magdalena,,,15
+14,Cundinamarca,Girardot,Puerto Dinde,Guataquí,Chalupa- Canoa,Río Magdalena,,,15
+14,Cundinamarca,Girardot,Puerto Dinde,Cambao,Chalupa- Canoa,Río Magdalena,,,15
+14,Cundinamarca,Girardot,Puerto Dinde,Méndez,Chalupa- Canoa,Río Magdalena,,,15
+14,Cundinamarca,Girardot,Puerto Dinde,Honda,Chalupa- Canoa,Río Magdalena,,,16
+14,Cundinamarca,Girardot,Gramalotal,Ambalema,Canoa,Río Magdalena entre Ambalema y Honda,,,16
+14,Cundinamarca,Girardot,Gramalotal,Beltrán,Canoa,Río Magdalena entre Ambalema y Honda,,,16
+14,Cundinamarca,Girardot,Gramalotal,Paquitó,Canoa,Río Magdalena entre Ambalema y Honda,,,16
+14,Cundinamarca,Girardot,Gramalotal,La Popa,Canoa,Río Magdalena entre Ambalema y Honda,,,16
+14,Cundinamarca,Gachalá,Palmas,Rumichaca,Botemotor -Chalupa,Embalse del Guavio,,,21
+15,Guainía,Inirida,Sin información,Sin información,Chalupa,"Ríos Inírida, Guaviare, Orinoco, Atabapo, Guainía, Negro, Vichada,",,,7
+16,Guaviare,San José del Guaviare,San José del Guaviare,Cachicamo,Chalupas,Rio Guaviare y sus afluentes,,,7
+16,Guaviare,San José del Guaviare,San José del Guaviare,Raudal Mapiripan,Chalupas,Rio Guaviare y sus afluentes,,,7
+16,Guaviare,San José del Guaviare,San José del Guaviare,Macarena,Chalupas,Rio Guaviare y sus afluentes,,,7
+16,Guaviare,San José del Guaviare,San José del Guaviare,Puerto Alvira,Chalupas,Rio Guaviare y sus afluentes,,,7
+16,Guaviare,San José del Guaviare,San José del Guaviare,Barrancominas,Chalupas,Rio Guaviare y sus afluentes,,,7
+17,Huila,Neiva,Puerto La Gaitana,Embarcadero Parque isla,Chalupas,Rio Magdalena sector Neiva Villavieja,,,8
+17,Huila,Neiva,Puerto La Gaitana,Puente Santander,Chalupas,Rio Magdalena sector Neiva Villavieja,,,8
+17,Huila,Neiva,Puerto La Gaitana,Bavaria,Chalupas,Rio Magdalena sector Neiva Villavieja,,,8
+17,Huila,Neiva,Puerto La Gaitana,Los Dujos,Chalupas,Rio Magdalena sector Neiva Villavieja,,,8
+17,Huila,Neiva,Puerto La Gaitana,Puerto el Pata,Chalupas,Rio Magdalena sector Neiva Villavieja,,,8
+17,Huila,Neiva,Circular embalse,Circular embalse,Chalupas,Embalse de Betania,,,8
+17,Huila,Neiva,Río Loro,Quebrada la Loma,Chalupa,Río Magdalena entre Neiva y Honda,,,8
+17,Huila,Neiva,Gaitana,Río Loro,Chalupa,Río Magdalena entre Neiva y Honda,,,8
+17,Huila,Neiva,Gaitana,Parque Isla,Chalupa,Río Magdalena entre Neiva y Honda,,,8
+17,Huila,Neiva,Gaitana,Fortalecillas,Chalupa,Río Magdalena entre Neiva y Honda,,,8
+17,Huila,Aipe,Villavieja,Aipe,Transbordador,Río Magdalena Puerto las Tórtolas a Puerto Isla de San Nicolás,,,11
+17,Huila,Villavieja,Puerto Malecón,Las Iguanas,,Chalupa,,,16
+17,Huila,Villavieja,Puerto Malecón,Las Tortugas,,Chalupa,,,16
+17,Huila,Villavieja,Puerto Malecón,Castillo,,Chalupa,,,16
+17,Huila,Villavieja,Puerto Malecón,Desembocadura Río Villavieja,,Chalupa,,,16
+17,Huila,Gigante,La Jagua,Embalse de Betania,Chalupas,Rio Magdalena desde el sector de la Jagua hasta el Embalse de Betania incluyendo el embalse del Quimbo,,,24
+17,Huila,Gigante,Sin Información,Sin Información,canoa,"Rio Magdalena y afluentes, sector aguas arriba del embalse de Betania",,,24
+17,Huila,Yaguará,Yaguará,Puerto Mirador,Chalupas,Embalse de Betania,,,28
+17,Huila,Yaguará,Yaguará,Cerritos,Chalupas,Embalse de Betania,,,28
+17,Huila,Yaguará,Yaguará,Primera Maya,Chalupas,Embalse de Betania,,,28
+17,Huila,Yaguará,Yaguará,Chaparro,Chalupas,Embalse de Betania,,,28
+17,Huila,Yaguará,Yaguará,Segunda Maya,Chalupas,Embalse de Betania,,,28
+17,Huila,Yaguará,Yaguará,Santa Helena,Chalupas,Embalse de Betania,,,28
+17,Huila,Yaguará,Yaguará,Cueva del Amor,Chalupas,Embalse de Betania,,,28
+17,Huila,Yaguará,Yaguará,Encenada Del Amor,Chalupas,Embalse de Betania,,,28
+17,Huila,Yaguará,Yaguará,Palmira,Chalupas,Embalse de Betania,,,28
+17,Huila,Yaguará,La Punta,Hobo,Chalupa,Embalse de Betania,,,28
+17,Huila,Yaguará,Vereda El Letrán,Natagaima,Chalupa,Río Magdalena,,,28
+19,Magdalena,El Banco,El Banco,Barranco de Loba,Chalupas,Rio Magdalena entre el municipio de El Banco y las poblaciones ribereñas del departamento de Bolívar,,,14
+19,Magdalena,El Banco,Los Cerritos,El Banco,Chalupas,Rio Magdalena entre el municipio de El Banco y las poblaciones ribereñas del departamento de Bolívar,,,14
+19,Magdalena,El Banco,Las Cochitas,El Banco,Chalupas,Rio Magdalena entre el municipio de El Banco y las poblaciones ribereñas del departamento de Bolívar,,,14
+19,Magdalena,El Banco,Altos del rosario,El Banco,Chalupas,Rio Magdalena entre el municipio de El Banco y las poblaciones ribereñas del departamento de Bolívar,,,14
+19,Magdalena,El Banco,La Pacha,El Banco,Chalupas,Rio Magdalena entre el municipio de El Banco y las poblaciones ribereñas del departamento de Bolívar,,,14
+19,Magdalena,El Banco,Las Minas Santa Cruz,El Banco,Chalupas,Rio Magdalena entre el municipio de El Banco y las poblaciones ribereñas del departamento de Bolívar,,,14
+19,Magdalena,El Banco,El Sudan,El Banco,Chalupas,Rio Magdalena entre el municipio de El Banco y las poblaciones ribereñas del departamento de Bolívar,,,14
+19,Magdalena,El Banco,Puerto Rico,El Banco,Chalupas,Rio Magdalena entre el municipio de El Banco y las poblaciones ribereñas del departamento de Bolívar,,,14
+19,Magdalena,El Banco,El Pozon,El Banco,Chalupas,Rio Magdalena entre el municipio de El Banco y las poblaciones ribereñas del departamento de Bolívar,,,14
+19,Magdalena,El Banco,Palenquito,El Banco,Chalupas,Rio Magdalena entre el municipio de El Banco y las poblaciones ribereñas del departamento de Bolívar,,,14
+19,Magdalena,El Banco,La Victoria,El Banco,Chalupas,Rio Magdalena entre el municipio de El Banco y las poblaciones ribereñas del departamento de Bolívar,,,15
+19,Magdalena,El Banco,El Banco,Magangué,Chalupas,Rio Magdalena,,,15
+19,Magdalena,El Banco,El Banco,Tamalameque,Chalupas,Rio Magdalena,,,15
+19,Magdalena,El Banco,El Banco,Mompox,Chalupas,Rio Magdalena,,,15
+19,Magdalena,El Banco,Nombre con el que se conoce,¿Concesión o autorización vigente?,Estado de operación actual,¿Cuenta con Infraestructura?,,,15
+19,Magdalena,El Banco,Muelle COOTRANSFLUCAP,No,Activa,Si,,,15
+19,Magdalena,El Banco,Muelle El Peñón - ASOTRAPACAPE,No,Activa,Si,,,15
+19,Magdalena,El Banco,Muelle de CORMAGDALENA o COOTRANSFLUMAG,Si,Inactiva,Si,,,15
+19,Magdalena,El Banco,Embarcadero de Carga de El Banco,No,Activa,No,,,15
+19,Magdalena,El Banco,Puerto de La Playa,No,Activa,No,,,15
+19,Magdalena,Sitionuevo,Sitionuevo,Sabanagrande,Motocanoa,"Rio Magdalena sector Sitionuevo, Magdalena y Sabanagrande, Atlántico",,,20
+19,Magdalena,Remolino,Remolino,Sabanagrande,Chalupas,"Rio Magdalena entre el puerto de Sabanagrande, Atlántico hasta Remolino, Magdalena",,,24
+20,Meta,Puerto Gaitán,Puerto Gaitán,La Primavera,Chalupa,"Río Meta, Manacacías, Puerto Gaitán, Puerto Carreño y Afluentes",,,9
+20,Meta,Puerto Gaitán,Puerto Gaitán,Puerto Carreño,Chalupa,"Río Meta, Manacacías, Puerto Gaitán, Puerto Carreño y Afluentes",,,9
+20,Meta,Puerto Gaitán,La Primavera,Puerto Carreño,Chalupa,"Río Meta, Manacacías, Puerto Gaitán, Puerto Carreño y Afluentes",,,9
+20,Meta,Puerto Gaitán,Puerto Gaitán,La Primavera,Chalupa,"Río Meta, Manacacías, Puerto Gaitán, Puerto Carreño y Afluentes",,,9
+20,Meta,Puerto Gaitán,Puerto Gaitán,Puerto Carreño,Chalupa,"Río Meta, Manacacías, Puerto Gaitán, Puerto Carreño y Afluentes",,,9
+20,Meta,Puerto Gaitán,La Primavera,Puerto Carreño,Chalupa,"Río Meta, Manacacías, Puerto Gaitán, Puerto Carreño y Afluentes",,,9
+20,Meta,Puerto López,Puerto López,Puerto Carreño,Motocanoa,Río Meta,,,20
+20,Meta,Puerto Lleras,Margen derecho rio Ariari,Margen izquierdo rio Ariari,Bote motor,Rio Ariari entre el margen derecho e izquierdo,,,26
+23,Putumayo,Mocoa,Puerto limón,Puerto Zapote,Motocanoa,Rio Caquetá y sus afluentes entre Puerto limón y Puerto Zapote,,,8
+23,Putumayo,Mocoa,Puerto limón,Puerto Zapote,Motocanoa,"Rio Caquetá sector Puerto limón, Puerto Zapote",,,8
+23,Putumayo,Puerto Guzmán,Puerto Rosario,Solano,Motocanoa - Chalupa,"Río Caquetá, muelle fluvial Solano",,,12
+23,Putumayo,Puerto Guzmán,Puerto Rosario,Solita,Motocanoa - Chalupa,"Río Caquetá, muelle fluvial Solano",,,12
+23,Putumayo,Puerto Guzmán,Puerto Rosario,Curillo,Motocanoa - Chalupa,"Río Caquetá, muelle fluvial Solano",,,12
+23,Putumayo,Puerto Guzmán,Puerto Rosario,Solita,Motocanoa - Chalupa,"Río Caquetá, muelle fluvial Solano",,,12
+23,Putumayo,Puerto Guzmán,Solano,Mecaya,Motocanoa - Chalupa,"Río Caquetá, muelle fluvial Solano",,,12
+23,Putumayo,Puerto Guzmán,Monoguete,Curillo,Motocanoa - Chalupa,"Río Caquetá, muelle fluvial Solano",,,12
+23,Putumayo,Puerto Guzmán,Curillo,Mayoyoke,Motocanoa - Chalupa,"Río Caquetá, muelle fluvial Solano",,,12
+23,Putumayo,Puerto Guzmán,Solita,Yurilla,Motocanoa - Chalupa,"Río Caquetá, muelle fluvial Solano",,,12
+23,Putumayo,Puerto Guzmán,El Muelle,La Floresta,Chalupa- Motocanoa,"Río Caquetá, y afluentes",,,12
+23,Putumayo,Puerto Guzmán,El Muelle,Puerto Rosario,Chalupa- Motocanoa,"Río Caquetá, y afluentes",,,12
+23,Putumayo,Puerto Guzmán,El Muelle,La Honda,Chalupa- Motocanoa,"Río Caquetá, y afluentes",,,12
+23,Putumayo,Puerto Asís,Puerto Asís,Leguizamo,Chalupas,Rio Putumayo y sus afluentes,,,30
+23,Putumayo,Puerto Asís,Puerto Asís,Marandua,Chalupas,Rio Putumayo y sus afluentes,,,30
+23,Putumayo,Puerto Asís,Puerto Asís,La Piña,Chalupas,Rio Putumayo y sus afluentes,,,30
+23,Putumayo,Puerto Asís,Puerto Asís,La Rosa,Chalupas,Rio Putumayo y sus afluentes,,,30
+23,Putumayo,Puerto Asís,Puerto Asís,Puerto Ospina,Chalupas,Rio Putumayo y sus afluentes,,,30
+23,Putumayo,Puerto Asís,Puerto Asís,Puerto Leguízamo,Chalupas,"Rio Putumayo, afluentes y Tarapacá en puertos colombianos",,,30
+23,Putumayo,Puerto Asís,Puerto Asís,Puerto Ospina,Chalupas,"Rio Putumayo, afluentes y Tarapacá en puertos colombianos",,,30
+23,Putumayo,Puerto Asís,Puerto Asís,Puerto Bello,Chalupas,"Rio Putumayo, afluentes y Tarapacá en puertos colombianos",,,30
+23,Putumayo,Puerto Asís,Puerto Asís,La Piña,Chalupas,"Rio Putumayo, afluentes y Tarapacá en puertos colombianos",,,30
+23,Putumayo,Puerto Asís,Puerto Leguizamo,Yarminal,Chalupas,"Rio Putumayo, afluentes y Tarapacá en puertos colombianos",,,30
+23,Putumayo,Puerto Asís,Puerto Asís,La Reforma,Chalupas,"Rio Putumayo, afluentes y Tarapacá en puertos colombianos",,,30
+23,Putumayo,Puerto Asís,Puerto Asís,Marandua,Chalupas,"Rio Putumayo, afluentes y Tarapacá en puertos colombianos",,,30
+23,Putumayo,Puerto Asís,Puerto Asís,La Rosa,Chalupas,"Rio Putumayo, afluentes y Tarapacá en puertos colombianos",,,30
+23,Putumayo,Puerto Asís,Puerto Asís,Piñoña Blanco,Chalupas,"Rio Putumayo, afluentes y Tarapacá en puertos colombianos",,,31
+23,Putumayo,Puerto Asís,Hong Kong,Puerto Vega,Motocanoa,"Rio Putumayo sector Hong Kong, Puerto Vega",,,31
+23,Putumayo,Puerto Asís,Puerto Asís (Hong Kong),Puerto Vega,Motocanoa,"Rio Putumayo sector Puerto Asís, Puerto Vega",,,31
+25,Santander,Puerto Wilches,Cantagallo,Puerto Wilches,Motocanoa,"Rio Magdalena, sector Puerto Wilches Santander, Cantagallo Bolivar, Vijagual Santander",,,7
+25,Santander,Puerto Wilches,Vijagual,Puerto Wilches,Motocanoa,"Rio Magdalena, sector Puerto Wilches Santander, Cantagallo Bolivar, Vijagual Santander",,,7
+25,Santander,Barrancabermeja,Barrancabermeja,Casabe,Bote,Rio Magdalena y rios afluentes,,,12
+25,Santander,Barrancabermeja,Muelle oficial de Barrancabermeja,Ciénaga del chucuri,Chalupas,Rio Magdalena entre el sector de San Pablo y Puerto Berrio y sus afluentes,,,12
+25,Santander,Barrancabermeja,Muelle oficial de Barrancabermeja,Corregimiento El Llanito,Chalupas,Rio Magdalena entre el sector de San Pablo y Puerto Berrio y sus afluentes,,,12
+25,Santander,Barrancabermeja,Barrancabermeja,El Banco,Chalupas,"Rio Magdalena y sus afluentes sector Puerto Berrio, El Banco",,,12
+25,Santander,Barrancabermeja,Barrancabermeja,Gamarra,Chalupas,"Rio Magdalena y sus afluentes sector Puerto Berrio, El Banco",,,12
+25,Santander,Barrancabermeja,Barrancabermeja,Puerto Berrio,Chalupas,"Rio Magdalena y sus afluentes sector Puerto Berrio, El Banco",,,12
+25,Santander,Barrancabermeja,Barrancabermeja,San Pablo,Chalupas,"Rio Magdalena y sus afluentes sector Puerto Berrio, El Banco",,,12
+25,Santander,Barrancabermeja,Barrancabermeja,Simití,Chalupas,"Rio Magdalena y sus afluentes sector Puerto Berrio, El Banco",,,12
+25,Santander,Barrancabermeja,Barrancabermeja,Cantagallo,Chalupas,"Rio Magdalena y sus afluentes sector Puerto Berrio, El Banco",,,12
+25,Santander,Barrancabermeja,Barrancabermeja,Cerro Burgos,Chalupas,"Rio Magdalena y sus afluentes sector Puerto Berrio, El Banco",,,12
+25,Santander,Barrancabermeja,Barrancabermeja,San Rafael de Chucuri,Chalupas,"Rio Magdalena y sus afluentes sector Puerto Berrio, El Banco",,,12
+25,Santander,Barrancabermeja,Puerto Wilches,San Pablo,Chalupas,"Rio Magdalena y sus afluentes sector Puerto Berrio, El Banco",,,12
+25,Santander,Barrancabermeja,Puerto Wilches,Barrancabermeja,Chalupa,"Río Magdalena, sector Barrancabermeja - Magangué",,,12
+25,Santander,Barrancabermeja,Cantagallo,Barrancabermeja,Chalupa,"Río Magdalena, sector Barrancabermeja - Magangué",,,12
+25,Santander,Barrancabermeja,Barrancabermeja,Magangué,Chalupa,"Río Magdalena, sector Barrancabermeja - Magangué",,,12
+25,Santander,Barrancabermeja,Barrancabermeja,Rio Opón,Chalupa,"Río Magdalena, sector Barrancabermeja",,,12
+25,Santander,Barrancabermeja,Barrancabermeja,San Rafael de Chucurí,Chalupa,"Río Magdalena, sector Barrancabermeja",,,12
+25,Santander,Barrancabermeja,Barrancabermeja,Puerto Wilches,Chalupa,"Río Magdalena, sector Barrancabermeja",,,12
+25,Santander,Barrancabermeja,Barrancabermeja,Yondó,Chalupa,"Río Magdalena, sector Barrancabermeja",,,12
+25,Santander,Barrancabermeja,Barrancabermeja,Cantagallo,Chalupa,"Río Magdalena, sector Barrancabermeja",,,12
+25,Santander,Barrancabermeja,Barrancabermeja,San Pablo,Chalupa,"Río Magdalena, sector Barrancabermeja",,,13
+25,Santander,Barrancabermeja,Barrancabermeja,Casabe,Chalupa,"Río Magdalena, sector Barrancabermeja",,,13
+25,Santander,Barrancabermeja,Barrancabermeja,Cicuco,Chalupa,"Río Magdalena, sector Barrancabermeja",,,13
+25,Santander,Barrancabermeja,Barrancabermeja,Mompox,Chalupa,"Río Magdalena, sector Barrancabermeja",,,13
+25,Santander,Barrancabermeja,Barrancabermeja,Magangué,Chalupa,"Río Magdalena, sector Barrancabermeja",,,13
+25,Santander,Barrancabermeja,Barrancabermeja,El Banco,Chalupa,"Río Magdalena, sector Barrancabermeja",,,13
+25,Santander,Barrancabermeja,Barrancabermeja,San Pablo,Chalupa,"Río Magdalena, sector Barrancabermeja - Magangué",,,13
+25,Santander,Barrancabermeja,Barrancabermeja,Río Carare,Chalupa,"Río Magdalena, sector Barrancabermeja",,,13
+25,Santander,Barrancabermeja,Barrancabermeja,Retiro,Chalupa,"Río Magdalena, sector Barrancabermeja",,,13
+25,Santander,Barrancabermeja,Barrancabermeja,Plata e Islas,Chalupa,"Río Magdalena, sector Barrancabermeja",,,13
+25,Santander,Barrancabermeja,Barrancabermeja,Quebrada Yanacué,Chalupa,Río Magdalena,,,13
+25,Santander,Barrancabermeja,Barrancabermeja,Ciénaga El Llanito,Chalupa,Río Magdalena,,,13
+25,Santander,Barrancabermeja,Barrancabermeja,Las Carmelitas,Chalupa,Río Magdalena,,,13
+25,Santander,Barrancabermeja,Barrancabermeja,Ciénaga de Opón,Chalupa,Río Magdalena,,,13
+25,Santander,Barrancabermeja,Barrancabermeja,Ciénaga de Chucurí,Chalupa,Río Magdalena,,,13
+25,Santander,Barrancabermeja,Barrancabermeja,Ciénaga de Barbacoas,Chalupa,Río Magdalena,,,13
+25,Santander,San Vicente de Chucurí,San Vicente de Chucuri,Embalse de Topocoro,Chalupas,Sector navegable rio Sogamoso y el embalse Topocoro Santander,,,17
+26,Sucre,Guaranda,Guaranda,Magangué,Chalupas,Rio Magdalena y sus afluentes,,,16
+26,Sucre,Guaranda,Achi,Magangué,Chalupas,Rio Magdalena y sus afluentes,,,16
+26,Sucre,Guaranda,Tres Cruces,Magangué,Chalupas,Rio Magdalena y sus afluentes,,,16
+26,Sucre,Guaranda,Montecristo,Magangué,Chalupas,Rio Magdalena y sus afluentes,,,16
+26,Sucre,Guaranda,Montecristo,Nechí,Chalupas,Rio Magdalena y sus afluentes,,,16
+26,Sucre,Guaranda,Guaranda,Nechí,Chalupas,Rio Magdalena y sus afluentes,,,16
+26,Sucre,Guaranda,Nechí,Tenche,Chalupas,Rio Magdalena y sus afluentes,,,17
+26,Sucre,Guaranda,Guaranda,Montecristo,Chalupas,Rio Magdalena y sus afluentes,,,17
+26,Sucre,Guaranda,Guaranda,Pueblo Lindo,Chalupas,Rio Magdalena y sus afluentes,,,17
+26,Sucre,Guaranda,Guaranda,Betania,Chalupas,Rio Magdalena y sus afluentes,,,17
+26,Sucre,Guaranda,Guaranda,Puerto España,Chalupas,Rio Magdalena y sus afluentes,,,17
+26,Sucre,Guaranda,Guaranda,San Jacinto del Cauca,Chalupas,Rio Magdalena y sus afluentes,,,17
+26,Sucre,Majagual,Majagual,Magangué,Motocanoa,Majagual Magangué,,,30
+27,Tolima,Honda,No Aplica,No Aplica,Canoa,"Municipio de Ambalema y sus veredas, municipio de Beltrán, vereda Gramalotal, municipio de Cambao, municipio de Guataquí y sus veredas y ciudades al norte de Tolima y el noroccidente de Cundinamarca",,,12
+27,Tolima,Honda,Honda,Dorada,Canoa,Río Magdalena entre Puerto Boyacá y Girardot,,,12
+27,Tolima,Honda,Honda,Cambao,Canoa,Río Magdalena entre Puerto Boyacá y Girardot,,,12
+27,Tolima,Honda,Honda,Ambalema,Canoa,Río Magdalena entre Puerto Boyacá y Girardot,,,12
+27,Tolima,Honda,Honda,Puerto Triunfo,Canoa,Río Magdalena entre Puerto Boyacá y Girardot,,,12
+27,Tolima,Prado,Puerto,Cascada del amor,Chalupa,Represa Hidroprado,,,36
+27,Tolima,Prado,Puerto,Islas,Chalupa,Represa Hidroprado,,,36
+27,Tolima,Prado,Puerto,Cascada del amor,Chalupa,Represa Hidroprado,,,36
+27,Tolima,Prado,Puerto,Cascada del amor,Chalupa,Represa Hidroprado,,,36
+27,Tolima,Prado,Puerto,Río Cunday,Chalupa,Represa Hidroprado,,,36
+27,Tolima,Prado,Natagaima,Honda,Chalupa,Represa Hidroprado,,,36
+27,Tolima,Prado,Puerto,Cueva de los Guacharos,Chalupa,Represa Hidroprado,,,36
+27,Tolima,Prado,Puerto,Clemont,Chalupa,Represa Hidroprado,,,36
+28,Valle del Cauca,Buenaventura,No Aplica,No Aplica,Chalupa,"Zona hidrográfica del Pacífico Colombiano: Río Atrato, San Juan, Baudó, Bojayá, Truando, Quiparadó, Cucurripi, Andahia, Bellavista, Quito, Pavasa, Anchicaya, Roposo, Mayurquín, Cajambre, YURU, Mangui, Naya, Calima, San Juan, Micay, Saida, Timbiquí",,,7
+28,Valle del Cauca,Calima el Darién,Circular embalse,Circular embalse,Chalupa,Embalse Calima,,,10
+28,Valle del Cauca,Calima el Darién,Camping Mystic Paradise,La Playita,Chalupa,Lago Calima,,,10
+28,Valle del Cauca,Calima el Darién,Camping Mystic Paradise,Puerto Naranjo,Chalupa,Lago Calima,,,10
+29,Vaupés,Mitú,No Aplica,No Aplica,Chalupa,Rio Vaupés y afluentes,,,6
+30,Vichada,Puerto Carreño,No Aplica,No Aplica,Motocanoa,"Ríos Orinoco, Meta Vita, Juriepe, Dagua, Tuparro y demás afluentes del rio Orinoco en Puertos colombianos",,,11
+30,Vichada,Puerto Carreño,Casuarito,El Tuparro,Motocanoa,Rio Orinoco entre Puerto Carreño y Bocas Rio Guaviare entre puertos colombianos,,,11
+30,Vichada,Puerto Carreño,Casuarito,Parque Nacional El Tuparro,Motocanoa,Rio Orinoco entre Puerto Carreño y Bocas Rio Guaviare entre puertos colombianos,,,11
+30,Vichada,Puerto Carreño,Casuarito,Los Raudales Garcitas,Motocanoa,Rio Orinoco entre Puerto Carreño y Bocas Rio Guaviare entre puertos colombianos,,,11
+30,Vichada,Puerto Carreño,Casuarito,Dagua,Motocanoa,Rio Orinoco entre Puerto Carreño y Bocas Rio Guaviare entre puertos colombianos,,,11
+30,Vichada,Puerto Carreño,Casuarito,Hormiga,Motocanoa,Rio Orinoco entre Puerto Carreño y Bocas Rio Guaviare entre puertos colombianos,,,11
+30,Vichada,Puerto Carreño,Casuarito,Puerto Carreño,Motocanoa,Rio Orinoco entre Puerto Carreño y Bocas Rio Guaviare entre puertos colombianos,,,11
+30,Vichada,Puerto Carreño,Casuarito,Isla Santa Helena,Motocanoa,Rio Orinoco entre Puerto Carreño y Bocas Rio Guaviare entre puertos colombianos,,,11
+30,Vichada,Puerto Carreño,Casuarito,Rio Vita,Motocanoa,Rio Orinoco entre Puerto Carreño y Bocas Rio Guaviare entre puertos colombianos,,,11
+30,Vichada,Puerto Carreño,Puerto Carreño,Casuarito,Chalupas,"Rio Orinoco, Meta, Torno, Tuparro y afluentes cuyos puertos de zarpe y destino sean colombianos",,,11
+30,Vichada,Puerto Carreño,Puerto Carreño,Raudales de Atures,Motocanoa,Río Orinoco,,,12
+30,Vichada,Puerto Carreño,Puerto Carreño,La Venturosa,Motocanoa,Río Meta,,,12
+30,Vichada,Puerto Carreño,Puerto Carreño,Anancay,Motocanoa,Río Bita,,,12
