@@ -32,6 +32,10 @@ Route `location`: `both_located` (both endpoints `registered_site`/`osm_landing`
 
 Tiers are research priorities, not publication approval. Every tier still needs confirmation of current operation, sailing durations, direction and return trips, and intermediate stops. `field_informal_endpoint` and `municipality_informal` repeat the field-report flags.
 
+## Operation evidence
+
+`research/operation_evidence.csv` holds dated findings about current operation (permit notices, suspensions, low water, closed or informal landings, recent schedules), each with a source URL and confidence. A finding is attached to a route when its `match_operator` occurs in the operator name and/or a `match_place` occurs as a whole word in the origin or destination (both must match when both are given). `operation_evidence` lists all attached findings; `operation_hint` gives the most severe one, ignoring low-confidence findings: `suspended`, `disrupted_low_water`, `landing_disrupted`, `landing_informal`, `informal_history`, `landing_planned`, `permit_activity_2026`, `schedule_2026`. The hint does not change the tier.
+
 ## Files
 
 - `route_readiness.csv`: one row per candidate route.
