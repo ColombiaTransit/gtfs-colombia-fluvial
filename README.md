@@ -13,12 +13,12 @@ Nationwide research, organized by river basin and operational network. Cartagena
 - `research/`: source, route, operator, landing site, timetable, fare and evidence registers.
 - `docs/`: methodology and quality documentation.
 - `scripts/`, `tests/`: reproducible processing and validation.
-- `gtfs/lanchas/`: static GTFS for three maritime lancha services (updated ColombiaInfo feeds, provisional; see its README).
+- `gtfs/lanchas/`: static GTFS for three maritime lancha services and the Montería planchones (updated ColombiaInfo feeds, provisional; see its README).
 
 ## Principles
 
 Official registrations are evidence, not proof of current operation. Small operators need not have websites; local observations and official authorities are valid evidence. Distinguish scheduled departures, operating windows, demand-responsive service and service days. Avoid double counting shared operations. Preserve original identifiers and source wording. Do not invent missing travel times or stops.
 
-No fluvial GTFS feed is published yet; `gtfs/lanchas/` holds provisional maritime feeds, not yet validated. Regional feeds will follow data validation with the MobilityData GTFS validator.
+No validated GTFS feed is published yet; `gtfs/lanchas/` holds provisional feeds (three maritime lancha services and the Montería planchones), not yet run through the validator. Regional feeds will follow data validation with the MobilityData GTFS validator.
 
 See `research/sources.csv` and `research/worklist.csv` for progress.

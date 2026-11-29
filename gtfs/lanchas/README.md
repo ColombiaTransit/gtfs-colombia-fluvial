@@ -1,10 +1,10 @@
 # Lancha-feeds (statisch)
 
-Bijgewerkte versies van drie lancha-feeds van ColombiaInfo (planner.colombiainfo.org, 2022). De oorspronkelijke feeds waren verlopen (calendar tot 31-12-2025).
+Bijgewerkte versies van drie lancha-feeds en de planchón-feed van ColombiaInfo (planner.colombiainfo.org, 2022). De oorspronkelijke feeds waren verlopen (calendar tot 31-12-2025).
 
 **Geldigheid:** 1 december 2026 t/m 31 december 2027 · feed_version `2026-11-29`
 
-> ⚠️ Voorlopig: deze feeds zijn nog niet door de MobilityData GTFS-validator gehaald. Een eigen controle (verwijzingen tussen bestanden, tijdsvolgorde, shape-eindpunten bij haltes) gaf geen fouten. Tijden komen uit reisgidsen en boekingssites, niet van de vervoerders zelf; boten vertrekken vaak pas als ze vol zijn. Let op: dit zijn maritieme diensten, buiten de fluviale scope van deze repo.
+> ⚠️ Voorlopig: deze feeds zijn nog niet door de MobilityData GTFS-validator gehaald. Een eigen controle (verwijzingen tussen bestanden, tijdsvolgorde, shape-eindpunten bij haltes) gaf geen fouten. Tijden komen uit reisgidsen en boekingssites, niet van de vervoerders zelf; boten vertrekken vaak pas als ze vol zijn. Let op: de drie lancha-feeds zijn maritieme diensten, buiten de fluviale scope van deze repo; de planchones zijn wel fluviaal.
 
 ## Lancha_Taganga_Tayrona.gtfs.zip
 - route_type 1000 → 4; "Tyrona" → Tayrona; haltenamen verbeterd (Taganga muelle, Cabo San Juan del Guía).
@@ -22,9 +22,22 @@ Bijgewerkte versies van drie lancha-feeds van ColombiaInfo (planner.colombiainfo
 - Tolú 08:30 → Múcura (via Isla Salamanquilla); terug 14:00 en 15:00.
 - Nieuw: Múcura Express (Hotel Isla Múcura), Tolú 12:00, terug 10:00, USD 22 enkele reis.
 
+## Planchones_Monteria.gtfs.zip (fluviaal)
+Planchones zijn houten kabelponten zonder motor die de río Sinú in Montería oversteken; de stroming duwt ze langs een staalkabel naar de overkant. Ze varen zodra er passagiers zijn, zonder dienstregeling, en worden stilgelegd bij hoog water.
+- Bron: ColombiaInfo-feed "Planchon" (2022; 3 planchones, verlopen 1-8-2025, tarief 500 **USD**, ontbrekende richtingen).
+- **15 planchones** (was 3): 14 op het malecón uit Supertransporte, *Caracterización fluvial Córdoba* (bezoeken 2020–2022), met straatverwijzing (calle N met Avenida Primera / Carrera 1W), plus "El Sinú" uit de oude feed (niet in de Supertransporte-lijst).
+- Haltes rechteroever: kruising Calle N × Avenida 1 in OSM, geprojecteerd op de rivieroever. Linkeroever: loodrecht over de rivier (kabelpont), omdat de straatnummering op de linkeroever niet gelijkloopt. Oversteek 120–215 m. **Afgeleid, niet ingemeten.**
+- Agencies: Transbordamos Sinú S.A.S. (8 planchones volgens Supertransporte) en planchoneros independientes.
+- Beide richtingen; `frequencies.txt` elke 5 min (`exact_times=0`), rit 5 min. Bedrijfstijden van La Esmeralda, Estrella del Sinú en El Sinú uit de oude feed; voor de overige 12 is ma–za 05:00–22:00 en zo 06:00–21:00 een **aanname**.
+- Feestdagen 2026–2027 (Ley Emiliani, zelf berekend) rijden als zondag (`calendar_dates.txt`).
+- Tarief verwijderd: geen actuele bron gevonden. route_short_name 287/222/183 uit de oude feed behouden.
+- Niet gemodelleerd: Businú (rivierbus Rancho Grande – Calle 22 – Centro Verde, start aangekondigd voor de eerste week van december 2026).
+- Scripts: `planchon_landings.py` (haltes uit Overpass-export van straten en rivier) en `build_planchones.py`.
+
 ## Bronnen
+- Supertransporte, Caracterización Córdoba (https://www.supertransporte.gov.co/documentos/2022/Julio/Puertos_05/13.Cordoba.pdf); El Heraldo (2017, 2019) over werking en aantallen planchones; OpenStreetMap (© OSM-bijdragers, ODbL)
 - geckoroutes.com Cartagena–Isla Grande (bijgewerkt 1 nov 2025); ferryscanner.com (2026)
 - hotelislamucura.com (Múcura Express); colombiamove.com gids Tolú/San Bernardo (jun 2026)
 - Parques Nacionales / Infobae / parquetayrona.org over sluitingen en heropening Tayrona (2026)
 
-`enrich.py` is het script waarmee de feeds uit de originelen zijn gebouwd.
+`enrich.py` is het script waarmee de drie lancha-feeds uit de originelen zijn gebouwd.
