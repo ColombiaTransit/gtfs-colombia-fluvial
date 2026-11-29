@@ -12,6 +12,7 @@ Nationwide research, organized by river basin and operational network. Cartagena
 - `data/processed/`: normalized and deduplicated datasets.
 - `research/`: source, route, operator, landing site, timetable, fare and evidence registers.
 - `research/field/`: registers extracted from the Supertransporte department field reports (landings incl. informal ones, authorized routes, operators); see its README.
+- `research/readiness/`: departures per route next to the landing evidence, with a GTFS readiness tier (T1–T4) per route and network.
 - `research/osm/`: OpenStreetMap landing and place candidates around route endpoints without a good registered landing (own Overpass server; ODbL).
 - `docs/`: methodology and quality documentation.
 - `scripts/`, `tests/`: reproducible processing and validation.

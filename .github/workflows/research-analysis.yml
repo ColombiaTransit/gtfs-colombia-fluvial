@@ -40,12 +40,14 @@ jobs:
       - name: Join field evidence with candidate route endpoints
         if: hashFiles('research/field/landings.csv') != ''
         run: python scripts/field_evidence.py
+      - name: Combine departures and landing evidence
+        run: python scripts/readiness.py
       - name: Commit results only
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add research/generated/
-          git add research/field/candidate_stop_evidence.csv research/field/candidate_route_evidence.csv 2>/dev/null || true
+          git add research/field/candidate_stop_evidence.csv research/field/candidate_route_evidence.csv research/readiness/ 2>/dev/null || true
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Update fluvial research summaries"
           git push origin HEAD:main
