@@ -1,6 +1,6 @@
 # Lanchas en planchones – statische GTFS-feeds
 
-Statische GTFS-feeds voor boten in Colombia: drie maritieme lancha-diensten, twee rivierdiensten (chalupa's) en de kabelponten (planchones) van Montería. De zips zijn direct bruikbaar; de scripts in deze map bouwen ze opnieuw.
+Statische GTFS-feeds voor boten in Colombia: drie maritieme lancha-diensten, drie rivierdiensten (chalupa's) en de kabelponten (planchones) van Montería. De zips zijn direct bruikbaar; de scripts in deze map bouwen ze opnieuw.
 
 **Geldigheid:** alle feeds 1 december 2026 t/m 31 december 2027 · `feed_version` `2026-11-29` · tijdzone `America/Bogota` · route_type 4 (veerboot).
 
@@ -16,6 +16,7 @@ Statische GTFS-feeds voor boten in Colombia: drie maritieme lancha-diensten, twe
 | `Planchones_Monteria.gtfs.zip` | Río Sinú, Montería | fluviaal (kabelpont) | 14 | 56 | 28 | – | frequentie (elke 5 min), deels aangenomen |
 | `Lancha_Leticia_Puerto_Narino.gtfs.zip` | Amazone | fluviaal | 1 | 6 | 2 | – | makelaar (2026) |
 | `Lancha_Barrancabermeja.gtfs.zip` | Magdalena Medio | fluviaal | 15 | 41 | 11 | – | vergunningen Supertransporte (zonder datum) |
+| `Lancha_El_Banco.gtfs.zip` | Magdalena, El Banco en brazo de Loba | fluviaal | 12 | 37 | 11 | – | vergunningen Supertransporte (zonder datum) |
 
 De drie maritieme feeds vallen buiten de fluviale scope van deze repo, maar staan hier omdat ze uit dezelfde ColombiaInfo-bron komen.
 
@@ -29,11 +30,12 @@ Alle scripts met `python3 -I`, vanuit de root van de repo.
 | Planchones | `planchon_landings.py <overpass.json> <landings.json>` en `build_planchones.py <oude_feed_dir> <landings.json> <out_zip>` | ColombiaInfo-feed "Planchon" en een Overpass-export van straten en rivier in Montería |
 | Leticia – Puerto Nariño | `build_leticia.py <out_zip>` | `data/processed/supertransporte/` |
 | Barrancabermeja | `build_barrancabermeja.py <out_zip>` | `data/processed/supertransporte/`, `research/generated/candidate_routes.csv` |
+| El Banco | `build_el_banco.py <out_zip>` | `data/processed/supertransporte/`, `research/generated/candidate_routes.csv` |
 
 ## Afspraken
 
 - **Bronnen per feed** staan hieronder; elke aanname is **vet** als aanname gemarkeerd.
-- **Geen verzonnen ritten.** Waar een bron maar één richting geeft, ontbreekt de andere (Barrancabermeja).
+- **Geen verzonnen ritten.** Waar een bron maar één richting geeft, ontbreekt de andere (Barrancabermeja, El Banco).
 - **Vaartijden** komen uit een bron waar die er is; anders geschat en zo vermeld.
 - **Laagwater** is geen reden om ritten weg te laten; opschortingen met een bron wel.
 - **Agencies:** waar niet bekend is welk bedrijf welke afvaart vaart, staan de vervoerders samen als één agency. Een `agency_url` is verplicht in GTFS; zonder eigen website verwijst die naar planner.colombiainfo.org.
@@ -42,6 +44,7 @@ Alle scripts met `python3 -I`, vanuit de root van de repo.
 ## Open punten
 
 - Validatie met de MobilityData GTFS-validator.
+- El Banco: terugritten (ook op de uurdiensten naar Barranco de Loba en El Peñón); de dorpsroutes zonder gevonden aanlegplaats (Palenquito, Los Cerritos, Puerto Rico).
 - Barrancabermeja: terugritten uit Puerto Berrío, El Banco, Magangué en San Rafael; actuele vertrektijden (bijv. via een derecho de petición); tussenstops.
 - Leticia – Puerto Nariño: tarief, en of de terugvaart korter duurt.
 - Tayrona: sluitingsdata 2027 bevestigen zodra Parques Nacionales ze aankondigt.
@@ -114,6 +117,35 @@ Nieuwe feed: de chalupa's van en naar Barrancabermeja op de Magdalena (Magdalena
   - Gamarra – Cerro Burgos (Cootragam), opgeschort sinds september 2026.
   - Geen tarieven.
 - Script: `build_barrancabermeja.py` (leest `data/processed/supertransporte/`, `research/generated/candidate_routes.csv`).
+
+### Lancha_El_Banco.gtfs.zip (fluviaal)
+Nieuwe feed: de chalupa's van en naar El Banco (Magdalena) en de dorpen langs de brazo de Loba. De werkwijze is dezelfde als bij Barrancabermeja.
+- **Inhoud:** 12 routes, 37 ritten, 11 haltes.
+- **Agencies:** Cootraflucap, Astrapacape, Cootransfluter, Cootraflurmag en Cootragam.
+- **Uurdiensten:**
+  - El Banco → Barranco de Loba van 06:00 tot 17:00 (Cootraflucap).
+  - El Peñón → El Banco van 06:00 tot 16:00, een oversteek van ongeveer 3 km (Astrapacape).
+- **Dorpsroutes (één ochtendboot naar El Banco):**
+  - 05:00 uit El Pozón, La Victoria en Las Cochitas.
+  - 06:00 uit El Sudán.
+  - 06:30 uit Altos del Rosario en La Pacha.
+  - 07:30 uit Río Viejo.
+  - 10:00 uit Las Minas de Santa Cruz, alleen op maandag, woensdag en vrijdag.
+- **Verder:** El Banco → Magangué om 07:00, 09:00, 11:00 en 13:00 (Cootraflurmag), en Gamarra → El Banco om 07:00 en 15:15 (Cootragam).
+- **Tijden en richtingen:** de vergunde dienstregeling uit de Supertransporte-laag, zonder datum. Het zijn vertrektijden vanaf de eerste plaats van de vergunning; **er zijn geen terugritten verzonnen**. Ook de uurdiensten staan er dus maar in één richting in.
+- **Vaartijd:** **aangenomen** 40 km/u over de routelijn, minimaal 10 minuten. Barranco de Loba 25 min, Magangué 3 u 30, Gamarra 2 u 20.
+- **Haltes:**
+  - **El Banco:** één halte, het muelle van Cootraflucap (met wachtruimte en taquilla). Daar liggen meerdere aanlegplaatsen binnen 300 m van elkaar.
+  - **Altos del Rosario:** La Pacha en Altos del Rosario vertrekken volgens de routelijnen van dezelfde aanlegplaats.
+  - **Las Minas de Santa Cruz:** de routelijn begint bij het muelle van Barranco de Loba, dus die halte is gebruikt.
+  - **Bij benadering:** El Pozón, La Victoria en El Sudán liggen op de plaatsnaam aan de oever (OSM). Las Cochitas ligt op het beginpunt van de routelijn; in OSM heet de dichtstbijzijnde plaats Las Conchitas, ruim 2 km verderop.
+  - **Magangué:** het Embarcadero Sector Naviera. De terminal is sinds 2021 dicht, er wordt van informele punten gevaren.
+- **Niet opgenomen:**
+  - Barrancabermeja – El Banco, die al in `Lancha_Barrancabermeja.gtfs.zip` zit.
+  - Cootraimag Magangué – El Banco (om de dag, onduidelijk welke dagen).
+  - De dorpsroutes uit Palenquito, Los Cerritos en Puerto Rico (geen aanlegplaats of plaats gevonden).
+  - Tarieven.
+- Script: `build_el_banco.py`.
 
 ## Bronnen
 - Supertransporte, Caracterización Córdoba (https://www.supertransporte.gov.co/documentos/2022/Julio/Puertos_05/13.Cordoba.pdf); El Heraldo (2017, 2019) over werking en aantallen planchones; OpenStreetMap (© OSM-bijdragers, ODbL)
