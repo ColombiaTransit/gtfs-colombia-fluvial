@@ -25,4 +25,4 @@ W23,high,open,Verify reopening of Cootragam Gamarra Cerro Burgos after reported 
 W24,high,open,Resolve current Cootragam and Transportadora San Pablo permits and departure allocation with Cootransfluviales
 W25,high,open,Resolve shared Magdalena landing candidates in Gamarra El Banco Cantagallo San Pablo Simiti and Vijagual
 W26,high,in_progress,"Extract Supertransporte department field reports (landings incl. informal, authorized routes, VIGIA operators) and match landings to infrastructure points"
-W27,high,open,"Obtain MinTransporte habilitación/permiso notices and current permit resolutions (with timetables) for passenger operators; links in research/mintransporte_notices.csv; documents need manual download (captcha, geoblock) or a derecho de petición"
+W27,high,in_progress,Obtain MinTransporte notices and current permit resolutions (with timetables); nine notices read 2026-11-29 (no timetables in avisos); permit resolutions still needed via derecho de petición
