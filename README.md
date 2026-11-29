@@ -13,6 +13,7 @@ Nationwide research, organized by river basin and operational network. Cartagena
 - `research/`: source, route, operator, landing site, timetable, fare and evidence registers.
 - `research/field/`: registers extracted from the Supertransporte department field reports (landings incl. informal ones, authorized routes, operators); see its README.
 - `research/operation_evidence.csv`: dated web evidence on current operation (permits, suspensions, low water, landings), joined into the readiness tables.
+- `research/mintransporte_notices.csv`: MinTransporte river transport notices (habilitación / permiso de operación, 2022–2026) with direct links; `relevance` marks passenger operators linked to this research, `download_status` and `local_copy` track manual downloads (the documents sit behind a captcha and a geoblock). Natural persons are masked.
 - `research/readiness/`: departures per route next to the landing evidence, with a GTFS readiness tier (T1–T4) per route and network.
 - `research/osm/`: OpenStreetMap landing and place candidates around route endpoints without a good registered landing (own Overpass server; ODbL).
 - `docs/`: methodology and quality documentation.

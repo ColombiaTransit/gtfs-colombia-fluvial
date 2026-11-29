@@ -13,3 +13,4 @@ dm03,DIMAR,https://services6.arcgis.com/RB7c27NVd25mjSSc/arcgis/rest/services/Pu
 dm04,DIMAR,https://www.dimar.mil.co/ide,data/raw/dimar/dimar_punto_embarque.geojson,10,excluded_offshore_pilot_boarding,processed_copy_retained_no_further_collection,review_required,data/processed/dimar/dimar_punto_embarque.geojson
 st09,Supertransporte,https://www.supertransporte.gov.co/index.php/superintendencia-delegada-de-puertos/visor-del-mapa-de-infraestructura-no-concesionada/,,,viewer_user_supplied,reference_only,review_required,
 st10,Supertransporte,https://www.supertransporte.gov.co/documentos/ (see research/field_reports.csv),,30,26_urls_known_4_to_discover,not_archived_downloaded_temporarily,review_required,research/field/
+mt01,Ministerio de Transporte,https://mintransporte.gov.co/publicaciones/8557/avisos-de-transporte-fluvial/,,45,listing_read_2026-11-29_documents_behind_captcha_and_geoblock,not_archived,review_required,research/mintransporte_notices.csv
