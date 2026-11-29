@@ -1,0 +1,42 @@
+name: OSM landing search
+# Uses OVERPASS_URL (our own Overpass server; API base or interpreter endpoint) from a repository
+# secret or an organization/repository variable. The URL is not printed.
+on:
+  workflow_dispatch:
+    inputs:
+      all_endpoints:
+        description: Search around every candidate endpoint, not only flagged ones
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/osm_landings.py'
+      - '.github/workflows/osm-landings.yml'
+permissions:
+  contents: write
+concurrency:
+  group: fluvial-research-main
+  cancel-in-progress: false
+jobs:
+  search:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Query Overpass around flagged endpoints
+        env:
+          OVERPASS_URL: ${{ secrets.OVERPASS_URL || vars.OVERPASS_URL }}
+        run: python scripts/osm_landings.py ${{ inputs.all_endpoints && '--all' || '' }}
+      - name: Commit OSM candidate registers only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add research/osm/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Update OSM landing candidates"
+          git pull --rebase origin main
+          git push origin HEAD:main
