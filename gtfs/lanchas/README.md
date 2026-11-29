@@ -1,28 +1,71 @@
-# Lancha-feeds (statisch)
+# Lanchas en planchones – statische GTFS-feeds
 
-Bijgewerkte versies van drie lancha-feeds en de planchón-feed, plus nieuwe feeds Leticia – Puerto Nariño en Barrancabermeja. De eerste vier komen uit ColombiaInfo (planner.colombiainfo.org, 2022). De oorspronkelijke feeds waren verlopen (calendar tot 31-12-2025).
+Statische GTFS-feeds voor boten in Colombia: drie maritieme lancha-diensten, twee rivierdiensten (chalupa's) en de kabelponten (planchones) van Montería. De zips zijn direct bruikbaar; de scripts in deze map bouwen ze opnieuw.
 
-**Geldigheid:** 1 december 2026 t/m 31 december 2027 · feed_version `2026-11-29`
+**Geldigheid:** alle feeds 1 december 2026 t/m 31 december 2027 · `feed_version` `2026-11-29` · tijdzone `America/Bogota` · route_type 4 (veerboot).
 
-> ⚠️ Voorlopig: deze feeds zijn nog niet door de MobilityData GTFS-validator gehaald. Een eigen controle (verwijzingen tussen bestanden, tijdsvolgorde, shape-eindpunten bij haltes) gaf geen fouten. Tijden komen uit reisgidsen en boekingssites, niet van de vervoerders zelf; boten vertrekken vaak pas als ze vol zijn. Let op: de drie lancha-feeds zijn maritieme diensten, buiten de fluviale scope van deze repo; de planchones zijn wel fluviaal.
+> ⚠️ **Voorlopig.** De feeds zijn nog niet door de MobilityData GTFS-validator gehaald. Een eigen controle (unieke id's, verwijzingen tussen bestanden, tijdsvolgorde, shape-eindpunten bij haltes) gaf geen fouten. Geen enkele dienstregeling komt rechtstreeks van een vervoerder. Boten vertrekken in de praktijk vaak pas als ze vol zijn.
 
-## Lancha_Taganga_Tayrona.gtfs.zip
+## Overzicht
+
+| Feed | Gebied | Soort | Routes | Ritten | Haltes | Tarief | Bron van de tijden |
+|---|---|---|---:|---:|---:|---|---|
+| `Lancha_Taganga_Tayrona.gtfs.zip` | Santa Marta – Parque Tayrona | maritiem | 1 | 2 | 2 | – | reisgidsen, boekingssites |
+| `Lancha_Cartagena_Isla_Grande.gtfs.zip` | Cartagena – Islas del Rosario | maritiem | 1 | 3 | 3 | ✓ | boekingssites (2025–2026) |
+| `Lancha_Tolu_Rincon_Mucura.gtfs.zip` | Golfo de Morrosquillo – San Bernardo | maritiem | 3 | 7 | 4 | ✓ | reisgids, hotel (2026) |
+| `Planchones_Monteria.gtfs.zip` | Río Sinú, Montería | fluviaal (kabelpont) | 14 | 56 | 28 | – | frequentie (elke 5 min), deels aangenomen |
+| `Lancha_Leticia_Puerto_Narino.gtfs.zip` | Amazone | fluviaal | 1 | 6 | 2 | – | makelaar (2026) |
+| `Lancha_Barrancabermeja.gtfs.zip` | Magdalena Medio | fluviaal | 15 | 41 | 11 | – | vergunningen Supertransporte (zonder datum) |
+
+De drie maritieme feeds vallen buiten de fluviale scope van deze repo, maar staan hier omdat ze uit dezelfde ColombiaInfo-bron komen.
+
+## Opnieuw bouwen
+
+Alle scripts met `python3 -I`, vanuit de root van de repo.
+
+| Feed | Script | Invoer |
+|---|---|---|
+| Taganga, Cartagena, Tolú | `enrich.py <feeds_dir> <out_dir>` | de uitgepakte ColombiaInfo-feeds (2022), niet in de repo |
+| Planchones | `planchon_landings.py <overpass.json> <landings.json>` en `build_planchones.py <oude_feed_dir> <landings.json> <out_zip>` | ColombiaInfo-feed "Planchon" en een Overpass-export van straten en rivier in Montería |
+| Leticia – Puerto Nariño | `build_leticia.py <out_zip>` | `data/processed/supertransporte/` |
+| Barrancabermeja | `build_barrancabermeja.py <out_zip>` | `data/processed/supertransporte/`, `research/generated/candidate_routes.csv` |
+
+## Afspraken
+
+- **Bronnen per feed** staan hieronder; elke aanname is **vet** als aanname gemarkeerd.
+- **Geen verzonnen ritten.** Waar een bron maar één richting geeft, ontbreekt de andere (Barrancabermeja).
+- **Vaartijden** komen uit een bron waar die er is; anders geschat en zo vermeld.
+- **Laagwater** is geen reden om ritten weg te laten; opschortingen met een bron wel.
+- **Agencies:** waar niet bekend is welk bedrijf welke afvaart vaart, staan de vervoerders samen als één agency. Een `agency_url` is verplicht in GTFS; zonder eigen website verwijst die naar planner.colombiainfo.org.
+- **Geen persoonsgegevens:** geen namen van natuurlijke personen of NIT's.
+
+## Open punten
+
+- Validatie met de MobilityData GTFS-validator.
+- Barrancabermeja: terugritten uit Puerto Berrío, El Banco, Magangué en San Rafael; actuele vertrektijden (bijv. via een derecho de petición); tussenstops.
+- Leticia – Puerto Nariño: tarief, en of de terugvaart korter duurt.
+- Tayrona: sluitingsdata 2027 bevestigen zodra Parques Nacionales ze aankondigt.
+- Fijnere shapes langs de rivier (OSM).
+
+## Details per feed
+
+### Lancha_Taganga_Tayrona.gtfs.zip
 - route_type 1000 → 4; "Tyrona" → Tayrona; haltenamen verbeterd (Taganga muelle, Cabo San Juan del Guía).
 - Taganga 10:00 → Cabo San Juan 11:00; terug 16:00 → 17:00.
 - `calendar_dates.txt`: sluitingen "Respira Tayrona" 2027 (1–15 feb, 1–15 jun, 19 okt–2 nov). **Aanname** volgens het patroon van 2025–2026; 2027 is nog niet officieel aangekondigd.
 - Geen tarief (bronnen 100.000–150.000 COP).
 
-## Lancha_Cartagena_Isla_Grande.gtfs.zip
+### Lancha_Cartagena_Isla_Grande.gtfs.zip
 - Muelle de la Bodeguita 09:00 → Isla Grande; terug 14:00 en 15:00 (~1 u, ~10 min tussen Isla Grande-muelle en Playa Libre).
 - Tarief 65.000 COP enkele reis (`fare_attributes.txt`); havenbelasting ~29.000 COP bij vertrek niet inbegrepen.
 - Ongebruikte shape `hl0e` verwijderd.
 
-## Lancha_Tolu_Rincon_Mucura.gtfs.zip
+### Lancha_Tolu_Rincon_Mucura.gtfs.zip
 - **Fout hersteld:** beide Rincón-ritten voeren Múcura → Rincón. Nu 08:00 Rincón → Múcura, 14:00 terug (omgekeerde shape). Rincón-tijden niet bevestigd in 2026.
 - Tolú 08:30 → Múcura (via Isla Salamanquilla); terug 14:00 en 15:00.
 - Nieuw: Múcura Express (Hotel Isla Múcura), Tolú 12:00, terug 10:00, USD 22 enkele reis.
 
-## Planchones_Monteria.gtfs.zip (fluviaal)
+### Planchones_Monteria.gtfs.zip (fluviaal)
 Planchones zijn houten kabelponten zonder motor die de río Sinú in Montería oversteken; de stroming duwt ze langs een staalkabel naar de overkant. Ze varen zodra er passagiers zijn, zonder dienstregeling, en worden stilgelegd bij hoog water.
 - Bron: ColombiaInfo-feed "Planchon" (2022; 3 planchones, verlopen 1-8-2025, tarief 500 **USD**, ontbrekende richtingen).
 - **14 planchones** (was 3) op het malecón uit Supertransporte, *Caracterización fluvial Córdoba* (bezoeken 2020–2022), met straatverwijzing (calle N met Avenida Primera / Carrera 1W). "El Sinú" uit de oude feed is weggelaten: niet in de Supertransporte-lijst en vrijwel op dezelfde plek als La Esmeralda.
@@ -34,7 +77,7 @@ Planchones zijn houten kabelponten zonder motor die de río Sinú in Montería o
 - Niet gemodelleerd: Businú (rivierbus Rancho Grande – Calle 22 – Centro Verde, start aangekondigd voor de eerste week van december 2026).
 - Scripts: `planchon_landings.py` (haltes uit Overpass-export van straten en rivier) en `build_planchones.py`.
 
-## Lancha_Leticia_Puerto_Narino.gtfs.zip (fluviaal)
+### Lancha_Leticia_Puerto_Narino.gtfs.zip (fluviaal)
 Nieuwe feed, niet uit ColombiaInfo. Expreso fluvial (chalupa) Leticia – Puerto Nariño, ongeveer 70 km over de Amazone en de Loretoyacu.
 - **Agency:** één agency voor de drie vervoerders die de route in 2026 bedienen: Transfluviam, Expresos Unidos Tres Fronteras en Líneas Amazonas (Supertransporte, brief van 22 juli 2026). Een reisgids zegt dat ze om beurten varen; welk bedrijf welke afvaart heeft, is niet bekend.
 - **Tijden (dagelijks):** Leticia 09:00, 12:00 en 14:00; Puerto Nariño 10:00, 13:30 en 15:30. Bron: makelaar getmyboat (aanbod 2026).
@@ -46,7 +89,7 @@ Nieuwe feed, niet uit ColombiaInfo. Expreso fluvial (chalupa) Leticia – Puerto
 - **Niet gemodelleerd:** verstoringen bij laagwater (ongeveer aug–okt) en stops onderweg (Macedonia, Mocagua, Amacayacu).
 - Script: `build_leticia.py` (leest `data/processed/supertransporte/`).
 
-## Lancha_Barrancabermeja.gtfs.zip (fluviaal)
+### Lancha_Barrancabermeja.gtfs.zip (fluviaal)
 Nieuwe feed: de chalupa's van en naar Barrancabermeja op de Magdalena (Magdalena Medio). Het is de eerste feed voor de Magdalena-corridor.
 - **Inhoud:** 15 routes, 41 dagelijkse ritten, 11 haltes.
 - **Agencies:** Cootransfluviales, Transportadora San Pablo Ltda. en Cootragam.
@@ -77,8 +120,5 @@ Nieuwe feed: de chalupa's van en naar Barrancabermeja op de Magdalena (Magdalena
 - geckoroutes.com Cartagena–Isla Grande (bijgewerkt 1 nov 2025); ferryscanner.com (2026)
 - hotelislamucura.com (Múcura Express); colombiamove.com gids Tolú/San Bernardo (jun 2026)
 - Parques Nacionales / Infobae / parquetayrona.org over sluitingen en heropening Tayrona (2026)
-
 - Supertransporte, brief 22 juli 2026 over de route Puerto Nariño – Leticia (https://www.supertransporte.gov.co/documentos/2026/Septiembre/DPPP_01/20266300465041.pdf); getmyboat.com (Leticia – Puerto Nariño, 2026); Supertransporte-routelaag en infraestructura no concesionada (data/processed)
 - Supertransporte-routelaag rutas_fluvial_pasajeros (vergunde tijden Magdalena Medio); cootransfluviales.com (kantooruren Terminal Yuma, geen dienstregeling); Vanguardia (2024, muelle flotante Yuma; 2025, boya Puerto Wilches)
-
-`enrich.py` is het script waarmee de drie lancha-feeds uit de originelen zijn gebouwd.
