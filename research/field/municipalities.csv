@@ -1,0 +1,160 @@
+report_id,department,municipality,page,water_bodies,landings_reported,informal_observed,licensed_observed,port_operations,port_operations_safe,passengers_per_day,cargo_per_day,covid_protocols,accompanying_authorities
+01,Amazonas,Puerto Nariño,6,Rio Amazonas,3,Si,Si,Si,No,Sin información,Sin información,No,"INVIAS, la Gobernación de Amazonas, la Alcaldía de Puerto Nariño, CORPOAMAZONÍA, Capitanía de Puerto de Leticia de DIMAR."
+01,Amazonas,Leticia,12,Rio Amazonas,2,Si,Si,Si,No,Sin información,Sin información,No,Ninguna
+02,Antioquia,Puerto Berrío,9,Río Magdalena,3,Si,Si,Si,No,25,Tres (3) toneladas,No,"Inspección Fluvial, Policía Nacional y Alcaldía Municipal"
+02,Antioquia,Puerto Nare,16,Río Magdalena y Nare,6,Si,Si,Si,No,110,2.200 toneladas,No,"Policía Nacional, Inspección Fluvial y Alcaldía Municipal;"
+02,Antioquia,Arboletes,24,Mar Caribe,Muelle Turístico en construcción,No Aplica,No Aplica,No Aplica,No Aplica,No Aplica,No Aplica,No Aplica,Alcaldía Municipal
+02,Antioquia,Necoclí,26,Embalse el Peñol - Guatapé,17,No,Si,Si,Si,Sin información,No aplica,Si,Policía Nacional e Inspección Fluvial
+02,Antioquia,Zaragoza,40,Río Nechí,2,Si,Si,Si,No,65,1 tonelada aproximadamente,Si,"Policía Nacional, Inspección Fluvial y Alcaldía Municipal"
+02,Antioquia,El Bagre,45,Río Nechí - Río Cauca,8,Si,Si,No,No,130,2 toneladas aproximadamente,Si,La Alcaldía Municipal y la Inspección Fluvial (Ministerio de Transporte)
+02,Antioquia,Nechí,51,Ríos Cauca y Nechí,8,Si,Si,No,N/A,110 aproximadamente,2 toneladas aproximadamente,No,"Inspección Fluvial (Ministerio de Transporte), Alcaldía Municipal y Otro"
+02,Antioquia,Caucasia,58,Río Cauca,3,Si,Si,No,N/A,60,2 toneladas aproximadamente,Si,Inspección Fluvial y la Alcaldía Municipal
+02,Antioquia,Puerto Triunfo,62,Río Magdalena y río claro,26,Si,Si,Si,No,Sin información,Sin información,Sin información,Policía Nacional
+02,Antioquia,Valdivia,65,Río Cauca,2,Si,No,No Aplica,No,100,Sin información,No,Alcaldía Municipal
+02,Antioquia,Turbo,70,Río León y Mar Caribe,6,No,Si,Si,Sin información,Sin información,Sin información,Sin información,Inspección Fluvial de Turbo.
+02,Antioquia,Carepa,74,Río León,1,No,Si,Sin información,Sin información,No Aplica,Sin información,Sin información,Inspección Fluvial de Turbo
+03,Arauca,Arauca,6,Rio Arauca,6,Si,No,Si,No,Sin información.,Sin información.,No,Inspección Fluvial (Ministerio de Transporte); Armada Nacional; Alcaldía Municipal de Arauca y Dimar.
+03,Arauca,Arauquita,11,Rio Arauca,4,Si,No,Si,No,Sin información,Sin información,No,Policía Nacional e Inspección de Policía.
+03,Arauca,Puerto Rondón,16,Rio Casanare,1,Si,No,Si,No,Sin información,Sin información,Sin información.,Cootranstame Ltda.
+03,Arauca,Cravo Norte,19,Rio Cravo Norte,1,Si,No,Si,No,Sin información,Sin información,No,Ninguna
+04,Atlántico,Ponedera,6,Río Magdalena,2,Si,No,Si,No,Sin información,Sin información,No,Policía Nacional
+04,Atlántico,Sabanagrande,10,Río Magdalena,1,Si,Si,Si,No,65,Sin información,No,"Policía Nacional, Inspección Fluvial (Ministerio de Transporte)"
+04,Atlántico,Campo de la Cruz,13,Río Magdalena,1,No,Si,Si,No,43,Sin información,No,Policía Nacional
+04,Atlántico,Suan,16,Río Magdalena,1,Si,No,Si,No,Sin informción,Sin información,No,Policía Nacional
+05,Bolívar,Puerto Magangué,8,Río Magdalena,11,Si,Si,Si,No,400,Sin Información,Parcialmente,DITRA – Policía Nacional Inspección Fluvial del Ministerio de Transporte Armada Nacional
+05,Bolívar,Zambrano,21,Río Magdalena,1,Si,No,Si,No,Sin información,Sin información,No,Sin información
+05,Bolívar,Cicuco,24,Río Magdalena,2,Si,Si,No,No Aplica,Sin información,Sin información,Si,Policía Nacional
+05,Bolívar,Calamar,27,Río Grande de la Magdalena y El Canal del Dique.,4,Si,No,No,No,No información,No información,No,DITRA e Inspección Fluvial
+05,Bolívar,Mompós O Mompox,33,Río Magdalena,Tres (3),Si,No,Si,No,Trescientos (300),Sin información,No,Policía Nacional
+05,Bolívar,San Fernando,36,Río Magdalena,1,Si,No,Si,No,150,Sin Información,No,Policía Nacional
+05,Bolívar,Cantagallo,38,Río Magdalena,4,Si,Si,Si,No,Sin Información,Sin Información,No,"Policía Nacional, Alcaldía Municipal, Inspección de Policía"
+05,Bolívar,María la Baja,45,Presa Arroyo Grande,4,Si,No,Si,No,10,Media tonelada,No,Ninguna
+05,Bolívar,Arenal,48,Río Magdalena,2,Si,Si,No,No,200,Una (1) tonelada,No,Alcaldía Municipal
+05,Bolívar,Morales,51,Río Magdalena,4,Si,Si,No,No,200,Dos (2) toneladas,No,Alcaldía Municipal
+05,Bolívar,Regidor,54,Río Magdalena,5,Si,Si,No,No,300,Dos (2) toneladas,No,Alcaldía Municipal
+05,Bolívar,Río Viejo,57,Ciénaga Las Quintas,2,Si,No,Si,No,1.300,Dos (2) toneladas,No,Inspección Fluvial
+06,Boyacá,Puerto Boyacá,7,Río Magdalena y Ciénaga de Palagua,5,Si,Si,Si,Si,Cien (100),2000 toneladas,Si,Inspección Fluvial y la Alcaldía Municipal
+06,Boyacá,Aquitania,11,Lago o Laguna de Tota,8,No,Si,Si,Si,Sin información,No Aplica,Si,Inspección Fluvial Lago de Tota
+06,Boyacá,Macanal,18,Embalse la Esmeralda,21,No,Si,Si,Si,Ciento veinte (120),Sin información,Si,Inspección Fluvial
+07,Caldas,La Dorada,5,Río Magdalena,1,SI,Si,No,Si,No hay información,No hay información,Si,DITRA
+07,Caldas,Norcasia,9,Embalse de Amaní,5,Si,Si,Si,Si,Treinta y cinco (35),14 Toneladas,Si,Policía Nacional
+08,Caquetá,Curillo,8,Rio Caquetá,6,Si,Si,Si,No,Sin información,Sin información,No,"Alcaldía Municipal, Inspección de Policía"
+08,Caquetá,Solita,15,Río Caquetá,7,Si,Si,Si,No,Sin información,Sin información,No,Ninguna
+08,Caquetá,Solano,21,Rio Caquetá,5,Si,Si,Si,No,Sin información,Sin información,Sin información,Inspección Fluvial
+08,Caquetá,Milan,27,Río Caquetá,5,Si,No,Si,No,Sin información,Sin información,No,Alcaldía Municipal
+08,Caquetá,Florencia,32,Rio Orteguaza,3,Si,Si,Si,No,Sin información,Sin información,No,Ninguna
+08,Caquetá,Cartagena del Chairá,38,Rio Caguán,11,Si,Si,Si,No,Sin información,Sin información,No,Inspección fluvial
+08,Caquetá,Puerto Rico,46,Rio Guayas,2,Si,No,Si,No,Sin información,Sin información,No,Ninguna
+08,Caquetá,San Vicente del Caguán,48,Rio Caguán,4,Si,No,Si,No,Sin información,Sin información,No,Secretaria de Planeación
+09,Casanare,Puerto Orocué,5,Río Meta,1,Si,Si,Si,Si,Cincuenta (50),Cuarenta (40) toneladas,Si,Armada Nacional
+10,Cauca,Suarez y Morales,6,Embalse La Salvajina,17,Si,Si,Si,No,400,130 bultos,No,Alcaldía Municipal
+10,Cauca,Guapi,21,Río Guapi,6,No,Si,No,No,200,4 toneladas,No,Dimar y Alcaldía Municipal
+11,Cesar,Tamalameque,6,Rio Magdalena,5,Si,No,Si,No,Sin información.,"Sin información,",No,Ninguna
+11,Cesar,La Gloria,10,Río Magdalena,4,Si,Si,Si,No,300,Dos (2) toneladas,No,No
+11,Cesar,Gamarra,14,Río Magdalena,2,Si,Si,Si,No,300,Dos (2) toneladas,No,Inspección Fluvial
+11,Cesar,Aguachica,19,Río Magdalena y Río Lebrija,4,Si,No,Si,No,100,Una (1) tonelada,No,"Alcaldía Municipal, Inspección de policía."
+11,Cesar,Chimichagua,23,Ciénaga de Zapatosa,Muelle Turístico,Si,No,Si,No,Sin información,Sin información,No,Ninguna
+12,Chocó,Medio Baudó,9,Rio Baudó,1,Si,Si,Si,No,Sin información,Sin información,No,Ninguna
+12,Chocó,Nuquí,12,Rio Nuquí,2,Si,Si,Si,No,Sin información,Sin información,No,Ninguna
+12,Chocó,Bahía Solano,14,Océano Pacifico,2,Si,No,Si,No,Sin información,Sin información,No,Ninguna
+12,Chocó,Unguía,17,Rio Atrato,5,No,Si,Si,No,Sin información,Sin información,No,Inspección Fluvial
+12,Chocó,Acandí,26,Rio Arguití – Rio Acandí – Rio Pinololo – Rio Tolo – Rio Brazo seco.,9,Si,Si,Si,No,Sin información,Sin información,Si,Ninguna
+12,Chocó,Bajo Baudó,37,Río Docampadó – Río Hijua,7,Si,Si,Si,No,Sin información,Sin información,No,Batallón de la Armada de Pizarro
+12,Chocó,Quibdó,43,Río Atrato,4,Si,Si,Si,Si,Sin información,Sin información,Si,Ninguna
+12,Chocó,Tadó,49,Rio San Juan,2,Si,No,Si,No,Sin información,Sin Información,No,Ninguna
+12,Chocó,Istmina,51,Rio San Juan,2,Si,Si,Si,No,Sin información,Sin información,No,Ninguna
+12,Chocó,Novita,55,Río Tamaná,1,Si,No,Si,No,Sin información,Sin información,No,Ninguna
+12,Chocó,Riosucio,57,Río Atrato,2,No,Si,Si,No,Sin información,Sin información,No,Inspección Fluvial
+12,Chocó,Medio Atrato,64,Río Atrato,1,Si,Si,Si,Sin información,Sin información,Sin información,No,Ninguna
+12,Chocó,Bojayá,66,Río Atrato,1,Si,Si,Si,No,Sin información,Sin información,No,Ninguna
+12,Chocó,Cantón de San Pablo,69,Río Quito,1,Si,No,Si,No,Sin información,Sin información,No,Ninguna
+12,Chocó,Litoral del San Juan,71,Río San Juan,11,Si,No,Si,No,Sin información,Sin información,Si,Alcaldía Municipal
+12,Chocó,Carmen del Darien,73,Rio Atrato,1,Si,Si,Si,Si,Sin información,Sin información,Si,Ninguna
+13,Córdoba,Montería,9,Río Sinú,26,Si,Si,Si,No,70,1.5 toneladas aproximadamente,No,Inspección Fluvial
+13,Córdoba,Ayapel,35,Ciénaga de Ayapel y Río San Jorge,6,Si,No,Si,No,Ciento treinta (130) Aprox.,Seis (6) toneladas,No,Inspección de transito
+13,Córdoba,Tierralta,40,Río Sinú y Embalse o Represa de Urrá,18,Si,Si,Si,No,Doscientos (200) aproximadamente,Ciento cincuenta (150) toneladas aproximadamente,No,"Alcaldía Municipal, Inspección de Transito."
+13,Córdoba,Cotorra,51,Río Sinú,1,Si,No,Si,No,Treinta (30),Dos - Tres (2 - 3) toneladas aproximadamente,No,Inspección Fluvial
+13,Córdoba,Moñitos,53,Mar Caribe,1,Si,No,No,Sin información,Sin información,Sin información,No,Alcaldía Municipal
+13,Córdoba,Puerto Escondido,56,Mar Caribe y Río Canalete,2,Si,No,Si,No aplica,Sábados y domingos de cinco a siete (5-7) personas,Sin información,No,Alcaldía Municipal
+13,Córdoba,Lorica,58,Río Sinú,8,Si,No,Si,No,Sesenta (60),Ciento cincuenta (150) toneladas aproximadamente,Si,Inspección Fluvial
+14,Cundinamarca,Puerto Salgar,8,Rio Magdalena,4,Si,Si,Si,Si,Sin información,Sin información,Si,Ninguna
+14,Cundinamarca,Girardot,14,Río Magdalena,2,No,Si,Si,No,40,Sin información.,Si,Inspección Fluvial
+14,Cundinamarca,Guataquí,18,Río Magdalena,1,Si,No,Si,No,18,Sin información,No,Ninguna
+14,Cundinamarca,Gachalá,20,Embalse del Guavio,20,No,Si,Si,Sin información,310,1/2 tonelada,Sin información,Ninguna
+14,Cundinamarca,Beltrán,31,Río Magdalena,1,No,Si,Si,Si,20,Sin información.,Si,Alcaldía Municipal
+14,Cundinamarca,Fúquene,33,Laguna de Fúquene,1,Si,No,Si,No,Sin información,Sin información,No,Ninguna
+14,Cundinamarca,Cogua,36,Embalse del Neusa,5,No,Si,Si,Si,Sin información,Sin información,Si,Ninguna
+15,Guainía,Inirida,6,Río Inírida y río Guaviare,7,Si,Si,Si,No,90 a130,4000 a 7000 toneladas por mes,No,Inspección Fluvial (Ministerio de Transporte) y Alcaldía Municipal
+15,Guainía,Barrancominas,17,Río Guaviare y caño minas,4,Si,No,Si,No,100 por semana,400 toneladas por semana,No,Alcaldía Municipal
+15,Guainía,San Felipe,23,Río Negro,3,Si,No,Si,No,50,50 toneladas,No,Corregidor y Armada Nacional
+16,Guaviare,San José del Guaviare,6,"Río Guaviare, río Guayabero",6,Si,Si,Si,Si,Sin Información,Entre 1000 a 3000 toneladas,No,Inspección Fluvial (Ministerio de Transporte) y Alcaldía Municipal
+16,Guaviare,El Retorno,13,Caño raya y caño grande,3,Si,No,Si,No,Sin Información,650,No,Inspección Fluvial (Ministerio de Transporte) y Alcaldía Municipal
+16,Guaviare,Calamar,18,"Caño grande, río Unilla",1,Si,Si,Si,No,12,1000 toneladas al mes,No,Inspección Fluvial (Ministerio de Transporte) y Alcaldía Municipal
+17,Huila,Neiva,7,Río Magdalena,1,Si,Si,Si,No,Sin información,Sin información,Si,Policía Nacional
+17,Huila,Aipe,11,Río Magdalena,1,No,Si,Si,No,Veinticinco (25),Sesenta (60) toneladas,No,Alcaldía Municipal y Policía Nacional
+17,Huila,Villavieja,15,Río Magdalena,1,No,Si,Si,No,Treinta y nueve (39),No aplica,No,Alcaldía Municipal y Policía Nacional
+17,Huila,Garzón,18,Embalse el Quimbo,2,Si,No,Si,No,Treinta (30),Sin información,No,Alcaldía Municipal y Policía Nacional
+17,Huila,Gigante,23,Embalse el Quimbo,1,No,Si,Si,No,Ocho (8),Sin información,Si,Policía Nacional
+17,Huila,Yaguará,27,Río Magdalena / Embalse de Betania,1,No,Si,Si,No,Diez (10),Sin información,No,Inspección Fluvial
+18,La Guajira,Uribia,5,Mar Caribe,1,No,Si,Si,Si,No aplica,Dos (2) toneladas,No,Alcaldía Municipal y DIMAR
+18,La Guajira,Manaure,8,Mar Caribe,1,No,No,Si,Si,Sin información,Sin información,Si,DIMAR
+19,Magdalena,Santa Barbara de Pinto,8,Río Magdalena,2,Si,No,Si,No,15,Sin información,No,Ninguno
+19,Magdalena,San Sebastián de Buena Vista,11,Río Magdalena,1,Si,No,Si,No,150,Sin información,No,Policía Nacional
+19,Magdalena,El Banco,13,Río Magdalena,5,Si,Si,Si,No,800,Dos (2) toneladas,Si,Inspección Fluvial (Ministerio de Transporte)
+19,Magdalena,Sitionuevo,19,Río Magdalena,1,No,Si,Si,No,Sin información,Sin información,No,Ninguna
+19,Magdalena,Remolino,24,Río Magdalena,1,Si,Si,Si,No,Sin información,Sin información,No,Inspección Fluvial
+19,Magdalena,Salamina,28,Río Magdalena,2,Si,Si,Si,Si,Sin información,Sin información,Si,Inspección Fluvial
+19,Magdalena,El Plato,35,Río Magdalena,2,Si,No,Si,No,Cien (100),Una (1) tonelada,No,Alcaldía Municipal
+19,Magdalena,Pedraza,38,Río Magdalena,6,Si,No,Si,No,Sin información,Sin información,No,Alcaldía Municipal - Secretaría de Gobierno
+19,Magdalena,Santa Marta,46,Mar Caribe,8,Si,No,Si,Si,Sin información,Sin información,Si,Policía Nacional - DIMAR
+19,Magdalena,Cienaga,52,Mar Caribe,3,Si,No,Si,No,Sin información,Sin información,No,Ninguna
+20,Meta,Puerto Gaitán,8,Río Manacacías,2,Si,Si,Si,Si,Sin información,Sin información,No,Inspección Fluvial
+20,Meta,Cabuyaro,16,Río Metica,2,No,Si,Si,No,70,90 toneladas,No,"Inspección Fluvial, Armada Nacional y Alcaldía Municipal"
+20,Meta,Puerto López,19,Rio Meta y Rio Metica,6,No,Si,Si,No,Sin información,Sin información,No,Policía Nacional e Inspección Fluvial
+20,Meta,Puerto Lleras,26,Río Ariari,4,Si,No,Si,No,Sin información,Sin información,No,Alcaldía Municipal
+20,Meta,Fuente de Oro,30,Río Ariari,Dos (2),Si,No,Si,No,20 pasajeros,Entre 1 y 5 toneladas,No,Alcaldía Municipal
+20,Meta,Puerto Rico,33,Rio Ariari,7,Si,No,Si,Si,Sin información,Sin información,No,Secretaria de Gobierno del Municipio de Puerto Rico
+20,Meta,Puerto Concordia,39,Rio Ariari,5,Si,No,Si,No,Sin información,Sin información,No,Inspección de Policía e Inspección Fluvial
+20,Meta,La Macarena,44,Río Guayabero o Caño Piedra,10,Si,Si,Si,No,Sin información,10 toneladas,No,Alcaldía Municipal
+20,Meta,Mapiripán,52,Río Guaviare,3,No,No,No,No,Sin información,Sin información,No,"Armada Nacional y Alcaldía Municipal, Inspección de policía."
+21,Nariño,Pasto,7,Laguna de la Cocha o Lago Guamúez,1,Si,No,Si,No,100,"Sin información,",Si,Policía Nacional
+21,Nariño,Cumbal,11,Laguna de Cumbal o Laguna de La Bolsa,1,Si,No,Si,No,100,Sin información,Si,Alcaldía Municipal
+21,Nariño,Barbacoas,14,Río Telembi - Rio Guagui,10,Si,No,Si,No,400,150 toneladas,No,Policía Nacional – Alcaldía Municipal
+21,Nariño,Tumaco,20,Océano Pacifico,18,Si,No,Si,Si,400,150 toneladas,No,"Alcaldía Municipal, Inspección de policía."
+22,Norte de Santander,Tibú,5,"Río Tarra, río Tibú y caño campo cinco.",2,Sin Información,Sin Información,Sin Información,No,Sin Información,Sin Información,Sin Información,Alcaldía Municipal
+23,Putumayo,Mocoa,7,Río Mocoa y río Caquetá,Uno (1),Si,Si,Si,No,Sin Información,Sin Información,No,Alcaldía Municipal
+23,Putumayo,Puerto Guzmán,11,"Ríos: Caquetá, Mandur, Yurilla, Quebradas: Mecaya, Gallinazo, José María, Aguas Claras, La Floresta y El bobón (Puerto Vaca)",7,Si,Si,Si,No,Sin información,Sin información,No,Alcaldía Municipal
+23,Putumayo,Puerto Caicedo,19,"Río Putumayo, río Chagualyaco, río Picudo",Siete (7),Si,No,No,No,Sin información,Sin información,No,Secretaria de Infraestructura y Econawa Operador Turístico
+23,Putumayo,San Miguel,25,Río San Miguel,Uno (1),Si,No,No,No,Sin Información,Sin Información,No,Alcaldía Municipal
+23,Putumayo,Puerto Asís,29,Río Putumayo,Tres (3),Si,Si,Si,No,Sin Información,Sin Información,No,Sin Información
+23,Putumayo,Puerto Leguizamo,37,Río Putumayo,Siete (7),Si,Si,No,No,Sin información,Sin información,No,DIMAR
+24,Quindío / Risaralda / San Andrés,Cartago,5,Puente Simón Bolívar,Uno (1),Si,No,No,No,Sin Información,Tres (3) toneladas,No,Ninguno
+24,Quindío / Risaralda / San Andrés,La Virginia,8,Muelle Parador Náutico y Muelle turístico de la Virginia,Uno (1),Si,No,No,Sin Información,No hay servicio para pasajeros,Tres (3) toneladas,Si,Ninguna
+25,Santander,Puerto Wilches,6,Río Magdalena,4,Si,Si,No,No aplica,Ciento cuarenta (140),3.375 kg. por camioneta y se movilizan 3 o 4 por remolcador,Si,Policía Nacional e Inspección Fluvial
+25,Santander,Barrancabermeja,11,Río Magdalena,1,No,Si,No,No,Ciento cincuenta (150),Sin Información,No,
+25,Santander,San Vicente de Chucurí,16,Río Sogamoso – Embalse Topocoro,Seis (6) muelles flotantes – Un (1) muelle identificado,Si,Si,No,No aplica,Trescientos cincuenta (350) personas,Sin Información,Si,Policía de Tránsito
+26,Sucre,San Benito Abad,7,Ciénaga Doña Luisa,1,Si,No,Si,No,Sin Información,Sin Información,No,Ninguna
+26,Sucre,Caimito,10,Río San Jorge,Cinco (5),Si,No,Si,No,Cincuenta (50),Setenta (70) toneladas,No,Alcaldía Municipal e Inspección Fluvial
+26,Sucre,Guaranda,16,Río Cauca,Siete (7),Si,Si,Si,No,Doscientos (200),Cien (100),No,Inspección Fluvial
+26,Sucre,Sucre,24,Río San Jorge,Dos (2),Si,Si,Si,Si,Ochenta (80) aproximadamente,Ciento cinco (105) toneladas aproximadamente,Si,Alcaldía Municipal e Inspección Fluvial
+26,Sucre,Majagual,30,Río san Jorge,Dos (2),Si,Si,Si,No,Noventa (90),Ciento cincuenta (150),No,Alcaldía Municipal
+27,Tolima,Puerto Ambalema,7,Río Magdalena,Uno (1),No,Si,No,No,Sin Información,Sin Información,No,No
+27,Tolima,Honda,11,Río Magdalena,Tres (3),No,Si,No,Sin información,Veinte (20) aproximadamente,Sin información,Si,Ninguna
+27,Tolima,Flandes,17,Río Magdalena,Uno (1),No,No,No,No,No,No,No,Inspección Fluvial y Policía Nacional
+27,Tolima,El Espinal,19,Río Magdalena,Uno (1),No,No,No,No,No,No,No,Inspección Fluvial y Policía Nacional
+27,Tolima,El Suarez,21,Río Magdalena,Uno (1),No,No,No,No,No,No,No,Inspección Fluvial y Policía Nacional
+27,Tolima,Purificación,23,Río Magdalena,Dos (2),No,No,No,No,No,No,No,Inspección Fluvial y Policía Nacional
+27,Tolima,Natagaima,26,Río Magdalena,Uno (1),Si,No,No,No,Ochenta (80),Cuatro (4) toneladas,No,Inspección Fluvial y Policía Nacional
+27,Tolima,Piedras,29,Río Magdalena y Río Opía,Dos (2),Si,No,No,No,Dieciocho (18) aproximadamente,No hay,No,Ninguna
+27,Tolima,Del Guamo,32,Ríos Magdalena y Saldaña,Dos (2),No,No,No,No,No,No,No,Inspección Fluvial y Policía Nacional
+27,Tolima,Prado,35,Embalse de Prado,Dos (2),No,Si,No,No,Mil (1000) aproximadamente,No hay,Si,Inspección Fluvial y Policía Nacional
+28,Valle del Cauca,Buenaventura,6,Distrito Portuario,1,No,No,No,N/A,Cuatrocientos (400),Sin Información,N/A,Armada Nacional
+28,Valle del Cauca,Calima el Darién,9,Río Calima - Embalse Calima,Cuatro (4),Si,Si,No,Si,Sin información,Sin información,Sin información,Policía Nacional
+28,Valle del Cauca,Bugalagrande,15,Río Cauca,1,Si,No,No,No,No,No,No,No
+28,Valle del Cauca,Yumbo,18,Río Cauca,Uno (1),Si,No,No,No,Sin información,Sin información,No,Policía Nacional
+28,Valle del Cauca,Yotoco,21,Río Cauca,Dos (2),Si,No,No,No Aplica,Sin información,Sin información,No,Alcaldía Municipal y Policía Nacional
+29,Vaupés,Mitú,5,Río Vaupés,4,No,Si,No,No,Sin Información,Sin Información,No,Policía Nacional
+30,Vichada,Santa Rosalía,6,Río Meta,Uno (1),No,Si,No,No,Cincuenta (50),Cuarenta y ocho (48) toneladas,Si,Armada Nacional
+30,Vichada,La Primavera,8,Río Meta,Uno (1),No,Si,No,No,Cincuenta (50),Cuarenta y ocho (48) toneladas,Si,Armada Nacional
+30,Vichada,Puerto Carreño,10,Río Orinoco,Ocho (8),No,Si,No,No,Sin Información,Sin Información,Si,"Alcaldía Municipal, Inspección Fluvial, Armada Nacional y Capitanía de Puertos."
+30,Vichada,Cumaribo,25,"Laguna Wipane, Río Vichada, Muco Guarrojo y Laguna Biso",Trece (13),No,Si,Si,No,Cien (100),Ochocientas (800) toneladas,No,Alcaldía Municipal

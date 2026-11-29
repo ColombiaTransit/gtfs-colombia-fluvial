@@ -1,0 +1,233 @@
+report_id,municipality,section,landing_title,infra_objectid,infra_name,infra_status,infra_margin,lat,lon,score
+02,Puerto Berrío,1.3.1,Verificación de la Infraestructura y el Transporte Fluvial en el Municipio:,601,Muelles de Puerto Berrio,Activa,,6.490393358000063,-74.39852730899997,0.53
+02,Puerto Nare,2.3.1,Verificación de la Infraestructura y el Transporte Fluvial en el Municipio,294,"Muelle Puerto Inmarco, Puerto Nare",Activa,,6.221570154000062,-74.56973534399998,1.0
+02,Puerto Nare,2.3.1,Verificación de la Infraestructura y el Transporte Fluvial en el Municipio,292,"Embarcadero Malecón, Puerto Nare",Activa,,6.186713332000068,-74.58101463799994,1.0
+02,Puerto Nare,2.3.1,Verificación de la Infraestructura y el Transporte Fluvial en el Municipio,291,Embarcadero Puerto de Abajo la Pesca,Activa,,6.207610000000045,-74.58820999999995,0.73
+02,Puerto Nare,2.3.1,Verificación de la Infraestructura y el Transporte Fluvial en el Municipio,295,Puerto la Zapata,Activa,,6.2014768540000205,-74.58915008599996,0.58
+02,Necoclí,4.1.2,Embarcadero turístico de Necoclí – Artefacto naval,52,Embarcadero Turístico de Necoclí,Activa,,8.420667000000037,-76.78189999999995,0.57
+02,Necoclí,4.1.2,Embarcadero turístico de Necoclí – Artefacto naval,53,Artefacto Naval Necobotes,Activa,,8.443920000000048,-76.79479499999997,0.54
+02,Zaragoza,6.2.1,Embarcadero Puerto de Cootransunidos,153,Puerto de Cootransunidos,Activa,,7.491440000000068,-74.87032199999999,1.0
+02,El Bagre,7.2.1,Embarcadero Puerto de la Acción Comunal,203,Puerto de la Acción Comunal,Activa,,7.602160000000026,-74.81269099999997,1.0
+02,El Bagre,7.2.2,Embarcadero Puerto Cootranechí,204,Puerto de Cootranechí,Activa,,7.603280000000041,-74.81179099999997,1.0
+02,El Bagre,7.2.3,Embarcadero Puerto del Ferry,392,Puerto del Ferry,Activa,,7.605450000000076,-74.80983999999995,1.0
+02,El Bagre,7.2.4,Embarcadero Puerto Tigui,206,Puerto Tigui,Activa,,7.600050000000067,-74.81345199999998,1.0
+02,El Bagre,7.2.5,Embarcadero de Transtigui,394,Embarcadero de Transtigui,Activa,,7.599130000000059,-74.81403399999994,1.0
+02,El Bagre,7.2.6,Embarcadero Puerto Gloria,393,Puerto Gloria,Activa,,7.61220000000003,-74.80431499999997,1.0
+02,El Bagre,7.2.8,Muelle de la empresa Mineros S.A,209,Puerto Mineros S.A.,Activa,,7.59668061900004,-74.81455697099994,1.0
+02,Nechí,8.2.1,Embarcadero Puerto El Migue,11,Puerto El Migue,Activa,,8.089270000000056,-74.77269699999994,1.0
+02,Nechí,8.2.2,Embarcadero Puerto Cootraflucan,26,Puerto de Cootraflucan,Activa,,8.094640000000027,-74.77312999999998,1.0
+02,Nechí,8.2.3,Embarcadero Puerto de la Casona,30,PUERTO LA CASONA,Activa,,8.095810000000029,-74.77336499999996,1.0
+02,Nechí,8.2.4,Embarcadero Puerto Las Flores,43,Puerto Las flores,Activa,,8.096532102000026,-74.77383239899996,1.0
+02,Nechí,8.2.5,Muelle de Nechí,50,Muelle de Nechí o Puerto Libano,Activa,,8.097080000000062,-74.77420499999994,0.54
+02,Nechí,8.2.6,Embarcadero Puerto de la Alcaldía,22,Puerto de la Alcaldía,Activa,,8.081900000000076,-74.77493999999996,1.0
+02,Nechí,8.2.7,Atracadero de embarcaciones pesqueras de Colorado,47,Zona de atraque de embarcaciones pesqueras,Activa,,8.054622554000048,-74.87236017699996,0.49
+02,Nechí,8.2.8,Embarcadero Puerto Colorado,48,Puerto Colorado,Inactiva,,8.055890000000034,-74.87440199999998,1.0
+02,Caucasia,9.2.1,Embarcadero Puerto Los Plátanos,214,Puerto Los Plátanos,Activa,,7.988640000000032,-75.19151999999997,1.0
+02,Caucasia,9.2.2,Embarcadero Puerto España,395,Puerto España,Activa,,7.988790000000051,-75.18956999999995,1.0
+02,Caucasia,9.2.3,Puerto El Ferry,397,PUERTO EL FERRY,Activa,,7.990680000000054,-75.19077599999997,1.0
+02,Valdivia,11.3.1,Embarcadero Puerto Raudal,494,PUERTO RAUDAL,Activa,,7.3634371100000635,-75.32962387599997,1.0
+04,Ponedera,1.1.1,Embarcadero de Ponedera,670,Puerto Ponedera,Activa,,10.644848406000051,-74.74712422099998,1.0
+04,Ponedera,1.1.1,Embarcadero de Ponedera,415,Muelle Ponedera,Inactiva,,10.645680000000027,-74.74720999999994,1.0
+04,Ponedera,1.1.2,Embarcadero El Fogón,416,Embarcadero Fogón,Inactiva,,10.453460000000064,-74.82490999999999,1.0
+08,Curillo,1.2.1,Estacionamiento de la Bomba de Nueva Esperanza,24,Estacionamiento De La Bomba De Nueva Esperanza,Activa,,1.031720000000064,-75.92175699999996,1.0
+08,Curillo,1.2.2,Muelle Principal de Curillo,42,Muelle Principal De Curillo,Activa,,1.0325200000000336,-75.92257999999998,1.0
+08,Curillo,1.2.3,Puerto de la Arena o Brasero de Curillo,14,Puerto De La Arena o Brasero De Curillo,Activa,,1.0337800000000357,-75.92264999999998,1.0
+08,Curillo,1.2.4,Puerto de la Madera,15,Puerto De La Madera,Activa,,1.0341500000000678,-75.92366699999997,1.0
+08,Curillo,1.2.5,Puerto La Rampa,82,Puerto La Rampla,Activa,,1.0334700000000225,-75.92298199999993,1.0
+08,Curillo,1.2.6,Puerto Platanero,27,Puerto Platanero De Curillo,Activa,,1.0309800000000564,-75.92108799999994,0.58
+08,Solita,2.2.1,Embarcadero las Lajas,127,Muelle Las Lajas,Activa,,0.8716600000000199,-75.62169999999998,1.0
+08,Solita,2.2.2,Muelle Principal,34,Muelle Principal De Solita,Activa,,0.871620000000064,-75.62137199999995,0.59
+08,Solita,2.2.2,Muelle Principal,132,Antiguo Muelle Principal,Inactiva,,0.8705200000000559,-75.62011194399997,0.58
+08,Solita,2.2.3,Muelle de la Estación de servicio de Sincelejo,79,Muelle de la Estación de Servicios de Sincelejo,Activa,,0.871180000000038,-75.62112199999996,0.69
+08,Solita,2.2.3,Muelle de la Estación de servicio de Sincelejo,85,Muelle de la Estación de Servicio de la Esperanza,Activa,,0.8711500000000569,-75.62115999999997,0.55
+08,Solita,2.2.4,Muelle de la Estación de Servicio de la Esperanza,85,Muelle de la Estación de Servicio de la Esperanza,Activa,,0.8711500000000569,-75.62115999999997,1.0
+08,Solita,2.2.5,Muelle el Balcón de las Aguas,87,Muelle el Balcón de Las Aguas,Activa,,0.8708900000000313,-75.62077199999999,1.0
+08,Solita,2.2.6,Embarcadero al lado de la Tienda el Campo,96,Embarcadero al lado de la Tienda el Campo,Activa,,0.87077000000005,-75.62053799999995,1.0
+08,Solita,2.2.7,Puerto Los Delfines,134,Puerto Los Delfines,Activa,,0.8702400000000239,-75.61924277799994,1.0
+08,Solano,3.2.2,Muelle Principal,86,Muelle Principal de Solano,Activa,,0.7005900000000338,-75.25585999999998,1.0
+08,Solano,3.2.2,Muelle Principal,89,Muelle de Carga de Solano,Activa,,0.7008100000000468,-75.25577199999998,0.46
+08,Solano,3.2.3,Embarcadero de Carga,89,Muelle de Carga de Solano,Activa,,0.7008100000000468,-75.25577199999998,0.54
+08,Solano,3.2.4,Estación de Combustible Misael,90,Estación de Combustible Misael de Solano,Activa,,0.7003500000000713,-75.25639999999999,0.8
+08,Solano,3.2.5,Muelle de Luis Chichotes,97,Muelle Privado de Luis Chichotes,Activa,,0.6991700000000378,-75.25711299999995,0.71
+08,Milan,4.1.1,Muelle Principal de San Antonio,145,Muelle de San Antonio,Activa,,1.1002000000000294,-75.40259799999995,0.68
+08,Milan,4.1.2,Puerto La Pequeza de Milán,899,Puerto La Pequeza,Activa,,1.2898917040000697,-75.51046003599998,0.58
+08,Milan,4.1.2,Puerto La Pequeza de Milán,147,Puerto La Pequeza,Activa,,1.1002300000000673,-75.40267999999998,0.58
+08,Milan,4.1.3,Muelle Principal de Milán,148,Muelle Principal de Milán,Activa,,1.2902050000000713,-75.51011999999997,1.0
+08,Milan,4.1.4,Puerto Chita,151,Puerto Chita,Activa,,1.2905600000000277,-75.50840199999999,1.0
+08,Milan,4.1.5,Puerto Palomo o Puerto Lechero,154,Puerto Palomo o Puerto Lechero,Activa,,1.2910000000000537,-75.50799799999999,1.0
+08,Florencia,5.3.1,Puerto Transfluvial del Sur,159,Puerto Transfluvial del Sur,Activa,,1.534650000000056,-75.52494999999993,1.0
+08,Florencia,5.3.2,Muelle de Pasajeros Expreso Solano,160,Muelle de Pasajeros Expreso Solano,Activa,,1.5369800000000282,-75.52475999999996,1.0
+08,Florencia,5.3.3,Puerto de Carga,161,Puerto de Carga,Activa,,1.5312320000000454,-75.52557999999993,1.0
+08,Cartagena del Chairá,6.3.1,Muelle de Chalupas o Zapatico Viejo,162,Muelle de Chalupas o Zapatico Viejo de Cartagena del Chairá,Activa,,1.3355100000000562,-74.83929999999998,0.65
+08,Cartagena del Chairá,6.3.2,Embarcadero Puerto Relleno,163,Embarcadero Puerto Relleno,Activa,,1.3321200000000317,-74.83638699999995,1.0
+08,Cartagena del Chairá,6.3.3,Puerto Madera,423,Puerto Madera,Activa,,1.332960000000071,-74.83675999999997,1.0
+08,Cartagena del Chairá,6.3.4,Muelle Flotante de Asotaxi,164,Muelle Flotante de Asotaxi,Activa,,1.333150000000046,-74.83679999999998,1.0
+08,Cartagena del Chairá,6.3.6,Embarcadero Quesillera,166,Embarcadero Quesillera,Activa,,1.3375800000000595,-74.84019499999994,1.0
+08,Cartagena del Chairá,6.3.7,Muelle de Santafé,167,Muelle de Santafé,Activa,,1.0039200000000505,-74.71436199999994,1.0
+08,Cartagena del Chairá,6.3.8,Embarcadero de Pore,168,Embarcadero de Pore,Activa,,1.057640000000049,-74.77193299999993,1.0
+08,Cartagena del Chairá,6.3.9,Embarcadero de Pilones,169,Embarcadero de Pilones,Activa,,1.055970000000059,-74.79044799999997,1.0
+08,Cartagena del Chairá,6.3.10,Embarcadero Panamá,170,Embarcadero Panamá,Activa,,1.0959030000000212,-74.74608999999998,1.0
+08,Cartagena del Chairá,6.3.11,Embarcadero el Remanso,177,Embarcadero El Remanso,Activa,,1.1315800000000422,-74.75091499999996,1.0
+08,Puerto Rico,7.1.1,Embarcadero Corregimiento Río Negro,179,Muelle del Corregimiento de Río Negro,Activa,,1.6109600000000341,-74.99188199999998,1.0
+08,Puerto Rico,7.1.2,Embarcadero Municipio Puerto Rico,181,Embarcadero del Municipio de Puerto Rico,Activa,,1.9098300000000563,-75.14999699999998,1.0
+08,San Vicente del Caguán,8.1.1,Muelle de Tres Esquinas,185,Muelle de Tres Esquinas San Vicente del Caguán,Inactiva,,1.8658600000000547,-74.81075999999996,0.47
+08,San Vicente del Caguán,8.1.2,Muelle de Santa Rosa del Caguán,184,Muelle Santa Rosa del Caguán,Activa,,1.7348700000000576,-74.78357199999994,1.0
+08,San Vicente del Caguán,8.1.3,Puerto Betania,187,Puerto Betania,Activa,,1.6782400000000735,-74.77523699999995,1.0
+08,San Vicente del Caguán,8.1.4,Muelle Principal San Vicente del Caguán,188,Muelle Principal San Vicente del Caguán,Activa,,2.1121400000000676,-74.77210299999996,1.0
+08,San Vicente del Caguán,8.1.4,Muelle Principal San Vicente del Caguán,848,muelle fluvial del municipio de san Vicente del Caguán,Activa,,2.110939637000058,-74.77071075599997,0.6
+08,San Vicente del Caguán,8.1.4,Muelle Principal San Vicente del Caguán,185,Muelle de Tres Esquinas San Vicente del Caguán,Inactiva,,1.8658600000000547,-74.81075999999996,0.59
+10,Guapi,2.1.1,Embarcadero La Muralla,347,Embarcadero La Muralla,Activa,,2.570920000000058,-77.88220549999994,1.0
+10,Guapi,2.1.4,Muelle La Galería,352,Muelle La Galería,Activa,,2.5718500000000404,-77.88295679999999,1.0
+10,Guapi,2.1.5,"Embarcadero Punta del Este, Embarcadero la Esso",357,La Esso,Activa,,2.5731300000000488,-77.88435789999994,1.0
+10,Guapi,2.1.5,"Embarcadero Punta del Este, Embarcadero la Esso",356,Bajada del Meca,Activa,,2.572780000000023,-77.88399279999999,0.73
+10,Guapi,2.1.5,"Embarcadero Punta del Este, Embarcadero la Esso",358,Muelle la Yamaha,Activa,,2.5743400000000634,-77.88533389999998,0.53
+11,Gamarra,3.3.1,Muelle de Gamarra:,190,Muelle Gamarra,Activa,,8.318450000000041,-73.74542079999998,1.0
+11,Gamarra,3.3.2,Embarcadero Los Aceitunos:,297,Embarcadero Los Aceitunos,Activa,,8.322150000000022,-73.74719999999996,1.0
+12,Unguía,4.1.1,Muelle de pasajeros Tanela Centro,118,Muelle Tanela Centro,Activa,,8.195560000000057,-77.02388999999994,0.69
+12,Unguía,4.1.2,Muelle de Carga Tanela,119,Melle de Carga Tanela,Activa,,8.193610000000035,-77.01971999999995,0.72
+12,Unguía,4.1.2,Muelle de Carga Tanela,121,Enbarcadero del Corregimiento de Santa María,Activa,,8.154170000000022,-77.03221999999994,0.66
+12,Unguía,4.1.2,Muelle de Carga Tanela,118,Muelle Tanela Centro,Activa,,8.195560000000057,-77.02388999999994,0.49
+12,Unguía,4.1.4,Muelle de Pasajeros Unguía,122,Puerto de Pasajero de Unguía,Activa,,8.030830000000037,-77.07999999999998,0.59
+12,Unguía,4.1.4,Muelle de Pasajeros Unguía,120,Muelle de Carga Unguía,Activa,,8.030280000000062,-77.07943999999998,0.46
+12,Unguía,4.1.5,Muelle de Carga Unguía,120,Muelle de Carga Unguía,Activa,,8.030280000000062,-77.07943999999998,1.0
+12,Unguía,4.1.5,Muelle de Carga Unguía,122,Puerto de Pasajero de Unguía,Activa,,8.030830000000037,-77.07999999999998,0.47
+12,Acandí,6.1.1,Muelle de Acandí,382,Muelle de Acandí,Activa,,8.515270000000044,-77.27852799999994,1.0
+12,Acandí,6.1.2,Corregimiento de San Francisco,437,Muelle de San Francisco,Activa,,8.35991000000007,-77.10740199999998,1.0
+12,Acandí,6.1.2,Corregimiento de San Francisco,439,Muelle C y C de Trígana,Activa,,8.379860000000065,-77.11426699999998,0.58
+12,Acandí,6.1.3,Muelles de Capurganá,440,Muelle de Carga de Capurganá,Activa,,8.637960000000021,-77.34635399999996,1.0
+12,Acandí,6.1.3,Muelles de Capurganá,438,Muelle de Capurganá,Activa,,8.638310000000047,-77.34617499999996,1.0
+12,Acandí,6.1.3,Muelles de Capurganá,431,Embarcadero Bahía Aguacate,Activa,,8.616240000000062,-77.32824299999999,0.59
+12,Acandí,6.1.3,Muelles de Capurganá,856,Muelle de Capurgana de Pasajeros,Activa,,8.637940492000041,-77.34653729699994,0.56
+12,Acandí,6.1.4,Corregimiento de Sapzurro,435,Muelle de pasajeros de Sapzurro,Activa,,8.660440000000051,-77.36527699999994,1.0
+12,Acandí,6.1.4,Corregimiento de Sapzurro,433,Muelle Principalde Sapzurro,Activa,,8.660180000000025,-77.36512299999998,0.58
+12,Acandí,6.1.4,Corregimiento de Sapzurro,697,Muelle Principal,Activa,,8.515191621000042,-77.27866797299998,0.57
+12,Bajo Baudó,7.2.1,Muelle de Electrobaudó,304,Muelle Electrobaudó,Activa,,4.955810000000042,-77.36078999999995,1.0
+12,Bajo Baudó,7.2.2,Muelle la Esperanza,302,Muelle La Esperanza,Activa,,4.954750000000047,-77.36126999999993,1.0
+12,Bajo Baudó,7.2.4,Muelle El Chino,313,Muelle el Chino,Activa,,4.951770000000067,-77.36425999999994,1.0
+12,Bajo Baudó,7.2.5,Muelle de Santos,317,Muelle de Santos,Activa,,4.951820000000055,-77.36405999999994,1.0
+12,Bajo Baudó,7.2.6,Muelle de Guineal,324,Muelle de Guineal,Activa,,4.708800000000053,-77.30832999999996,1.0
+12,Bajo Baudó,7.2.7,Muelle Belén de Docampadó,327,Muelle de Belén de Docampadó,Activa,,4.687020000000075,-77.21180999999996,1.0
+12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,63,Muelle Mercado de Quibdó 2,Activa,,5.6864400000000614,-76.66229499999997,0.73
+12,Quibdó,8.3.1,Embarcaderos ubicados en el Malecón de Quibdó,62,Muelle Mercado de Quibdó 1,Activa,,5.691370000000063,-76.66197099999994,0.73
+12,Tadó,9.1.1,Embarcadero de carga de Tadó,198,Embarcadero de Tadó,Activa,,5.263480000000072,-76.56413999999995,0.53
+12,Tadó,9.1.2,Embarcadero de pasajeros de Tadó,198,Embarcadero de Tadó,Activa,,5.263480000000072,-76.56413999999995,0.48
+12,Riosucio,12.1.1,Muelle Bocachico de Riosucio Chocó,362,Embarcadero Barrio Escolar - Riosucio Chocó,Activa,,7.433750000000032,-77.11001999999996,0.54
+12,Riosucio,12.1.2,Muelle Barrio Escolar Riosucio,362,Embarcadero Barrio Escolar - Riosucio Chocó,Activa,,7.433750000000032,-77.11001999999996,0.74
+13,Montería,3.1.2,Embarcaderos del Planchón Villa Nueva,429,Planchon Villa Nueva calle 22 margen Izquierda,Inactiva,izquierda,8.754850000000033,-75.89180799999997,0.75
+13,Montería,3.1.2,Embarcaderos del Planchón Villa Nueva,426,Planchon Villa Nueva calle 22 margen derecha,Activa,derecha,8.754850000000033,-75.89180799999997,0.75
+13,Montería,3.1.3,Embarcaderos del Planchón La Esmeralda,700,Planchon La Esmeralda Margen izquierda,Activa,izquierda,8.452196593000053,-75.23667682499996,1.0
+13,Montería,3.1.22,Embarcaderos del Corregimiento Los Garzones,370,Embarcadero y Desembarcadero Embarcación El Almirante,Activa,,8.827660000000037,-75.85725199999996,1.0
+13,Montería,3.1.23,Embarcaderos de Boca de la Ceiba,307,Embarcadero de la embarcación Boca de la Ceiba,Inactiva,,8.827660000000037,-75.85725199999996,1.0
+13,Montería,3.1.23,Embarcaderos de Boca de la Ceiba,373,Embarcadero Abriendo Caminos,Activa,,8.829160000000059,-75.85615599999994,0.49
+13,Montería,3.1.23,Embarcaderos de Boca de la Ceiba,310,Embarcadero embarcación Abriendo caminos,Activa,,8.829160000000059,-75.85615599999994,0.49
+13,Ayapel,2.1.1,Muelle Turístico de Ayapel,387,Muelle Turistico de Ayapel,Activa,,8.314050000000066,-75.13584299999997,1.0
+13,Ayapel,2.1.2,Embarcadero Puerto El Castillo,381,Puerto El castillo,Activa,,8.315040000000067,-75.13550499999997,1.0
+13,Ayapel,2.1.3,Embarcadero Muelle Marina San Miguel,430,Muelle Marina san Miguel,Activa,,8.31639000000007,-75.13575299999997,1.0
+13,Ayapel,2.1.4,Embarcadero Puerto La Piladora Vieja,386,Puerto la píladora vieja,Activa,,8.313360000000046,-75.13648999999998,1.0
+13,Ayapel,2.1.4,Embarcadero Puerto La Piladora Vieja,754,Puerto La Piladora,Activa,,8.316848150000055,-75.13725679199996,0.59
+13,Ayapel,2.1.5,Embarcadero Puerto Cedro,424,Puerto Cedro,Activa,,8.313150000000064,-75.13723499999998,1.0
+13,Ayapel,2.1.6,Embarcadero Puerto de la Ceiba,425,Puerto de la Ceiba,Activa,,8.312250000000063,-75.13926099999998,1.0
+13,Tierralta,3.3.5,Embarcaderos del Planchón El Paraíso,705,Planchón Paraíso - Vereda El Paraíso,Activa,,8.043640871000036,-76.16499864999997,0.57
+13,Tierralta,3.3.6,Puerto Frasquillo,701,MUELLE DE PUERTO FRASQUILLO,Activa,,7.997184593000043,-76.21075932799994,1.0
+13,Tierralta,3.3.6,Puerto Frasquillo,703,PUERTO INFORMAL EN PUERTO FRASQUILLO,Activa,,7.9975166090000585,-76.20991174999995,0.77
+13,Tierralta,3.3.6,Puerto Frasquillo,702,PUERTO DE CARGA PUERTO FRASQUILLO,Activa,,7.99792565100006,-76.21134941399998,0.61
+13,Puerto Escondido,6.1.1,Playas del Bolívar,74,Amarradero Playas del Bolívar,Inactiva,,9.021390000000054,-76.26153799999997,0.69
+13,Puerto Escondido,6.1.2,Playa Puerto Viejo,76,Amarradero Playa Puerto Viejo,Activa,,9.012960000000021,-76.26443699999999,0.67
+13,Lorica,7.1.1,Embarcadero del Barrio San Gabriel,332,Embarcadero San Gabriel,Activa,,9.224880000000041,-75.83630399999998,1.0
+13,Lorica,7.1.2,Embarcaderos situados frente a la CVS,340,Embarcadero Cotocá abajo,Activa,,9.223780000000033,-75.83583999999996,0.68
+13,Lorica,7.1.3,Embarcaderos del Corregimiento Palo de Agua,361,Embarcadero de Lanchas Margen Derecha Barrio Antioquia Palo de agua,Activa,derecha,9.158740000000023,-75.84122999999994,1.0
+13,Lorica,7.1.3,Embarcaderos del Corregimiento Palo de Agua,759,Palo de Agua embarcadero de lanchas Margen izquierda,Activa,izquierda,9.15806210200003,-75.84200680499998,0.78
+13,Lorica,7.1.3,Embarcaderos del Corregimiento Palo de Agua,365,"Embarcadero Margen izquierda Palo de agua, barrio El Carmen, Lorica",Activa,izquierda,9.157930000000022,-75.84190299999995,0.68
+14,Puerto Salgar,1.2.3,Embarcadero Picapiedra,84,Picapiedra,Inactiva,,5.459440000000029,-74.66111111099997,1.0
+14,Gachalá,4.3.1,Puerto las Palmas:,303,PUERTO LAS PALMAS,Activa,,4.695920000000058,-73.51482699999997,1.0
+14,Gachalá,4.3.2,Muelles Flotantes:,334,Puerto morro,Activa,,4.713640000000055,-73.50699999999995,1.0
+14,Gachalá,4.3.2,Muelles Flotantes:,323,Puerto Murca,Activa,,4.686900000000037,-73.50190999999995,1.0
+14,Gachalá,4.3.2,Muelles Flotantes:,319,Puerto mina,Activa,,4.6755900000000565,-73.49639899999994,1.0
+14,Gachalá,4.3.2,Muelles Flotantes:,315,Puerto santa Barbara,Activa,,4.674720000000036,-73.49676399999998,1.0
+14,Gachalá,4.3.3,Zonas de embarque y desembarque:,597,Puerto Tena,Activa,,4.710195282000029,-73.51509315299995,1.0
+14,Gachalá,4.3.3,Zonas de embarque y desembarque:,320,Puerto conejo,Activa,,4.679970000000026,-73.49883499999999,1.0
+14,Gachalá,4.3.3,Zonas de embarque y desembarque:,312,Puerto guzmán,Activa,,4.678320000000042,-73.50204299999996,1.0
+15,Inirida,1.3.1,Embarcadero Coco Nuevo,480,PUERTO COCO NUEVO,Activa,,3.9075300000000652,-67.90874999999994,1.0
+15,Inirida,1.3.1,Embarcadero Coco Nuevo,479,EMBARCADERO COCO VIEJO,Activa,,3.9075800000000527,-67.90099999999995,0.48
+15,Inirida,1.3.2,Puerto El Paujil,483,PUERTO EL PAUJIL,Activa,,3.8761100000000397,-67.93280599999997,1.0
+15,Inirida,1.3.3,Puerto Coco Viejo,479,EMBARCADERO COCO VIEJO,Activa,,3.9075800000000527,-67.90099999999995,1.0
+15,Inirida,1.3.3,Puerto Coco Viejo,480,PUERTO COCO NUEVO,Activa,,3.9075300000000652,-67.90874999999994,0.48
+15,Inirida,1.3.4,Muelle de carga,481,MUELLE DE CARGA,Activa,,3.8660000000000423,-67.93174999999997,1.0
+15,Inirida,1.3.5,Muelle de pasajeros,482,MUELLE DE PASAJEROS,Activa,,3.866890000000069,-67.93205599999999,1.0
+15,Inirida,1.3.6,Muelle de la Comunidad del remanso,484,EL REMANSO,Activa,,3.4719700000000557,-67.96199999999993,0.53
+15,Inirida,1.3.7,Muelle de la Comunidad de venado,485,EL VENADO,Activa,,3.465440000000058,-67.96638899999994,0.52
+15,San Felipe,3.1.1,Muelle Principal de San Felipe Guainía,491,MUELLE PRINCIPAL DE SAN FELIPE,Activa,,1.9131700000000365,-67.06572199999994,0.78
+15,San Felipe,3.1.1,Muelle Principal de San Felipe Guainía,490,EMBARCADERO PESQUERO DE SAN FELIPE,Inactiva,,1.9147800000000643,-67.06716699999998,0.46
+15,San Felipe,3.1.2,Embarcadero Pesquero,491,MUELLE PRINCIPAL DE SAN FELIPE,Activa,,1.9131700000000365,-67.06572199999994,0.78
+15,San Felipe,3.1.2,Embarcadero Pesquero,490,EMBARCADERO PESQUERO DE SAN FELIPE,Inactiva,,1.9147800000000643,-67.06716699999998,0.46
+15,San Felipe,3.1.3,Embarcadero Cangrejo,492,EMBARCADERO CANGREJO,Activa,,1.9147800000000643,-67.06716699999998,1.0
+16,San José del Guaviare,1.3.1,Muelle de pasajeros,603,Muelle de pasajeros,Activa,,2.5725417980000316,-72.64660546599998,1.0
+16,San José del Guaviare,1.3.2,Embarcadero de pescadores,372,Embarcadero de pescadores,Activa,,2.573060000000055,-72.64527999999996,1.0
+16,San José del Guaviare,1.3.3,Muelle de Carga General,905,Muelle de carga,Activa,,2.5719981570000527,-72.64736055499998,1.0
+16,San José del Guaviare,1.3.3,Muelle de Carga General,8,Embarcadero De Carga,Activa,,2.5716600000000653,-72.64778333299995,1.0
+16,San José del Guaviare,1.3.4,Embarcadero de hidrocarburos,216,Embarcadero de Hidrocarburos,Activa,,2.57376000000005,-72.64464722199995,1.0
+16,San José del Guaviare,1.3.5,Embarcadero de los plataneros,908,Muelle Plataneros,Activa,,2.573146419000068,-72.64561597299996,1.0
+16,San José del Guaviare,1.3.5,Embarcadero de los plataneros,9,Embarcadero De Los Plataneros,Activa,,2.5727300000000355,-72.64606944399998,1.0
+16,San José del Guaviare,1.3.6,Muelle la carpa,10,Muelle La Carpa,Activa,,2.465470000000039,-72.93191944399996,1.0
+16,El Retorno,2.1.1,Muelle municipal del Retorno,5,Muelle Municipal Del Retorno,Activa,,2.335830000000044,-72.62722219999995,1.0
+16,El Retorno,2.1.2,Embarcadero del Retorno,5,Muelle Municipal Del Retorno,Activa,,2.335830000000044,-72.62722219999995,0.53
+16,El Retorno,2.1.3,Embarcadero Julio Cruz,7,Embarcadero Julio Cruz,Activa,,2.165960000000041,-72.45719722199993,1.0
+16,Calamar,3.2.1,Muelle de carga de Calamar,374,Muelle de carga Calamar,Activa,,1.9555600000000481,-72.65777999999995,1.0
+16,Calamar,3.2.1,Muelle de carga de Calamar,646,Puerto De Calamar,Inactiva,,10.250519925000049,-74.91263475999995,0.58
+16,Calamar,3.2.1,Muelle de carga de Calamar,405,Puerto de calamar,Activa,,8.203500000000076,-74.08273999999994,0.58
+17,Garzón,4.1.1,Embarcadero El Balseadero,399,Muelle el Balseadero,Activa,,2.2276200000000586,-75.64627999999993,1.0
+17,Garzón,4.1.2,Muelle la Cañada,400,Muelle la Cañada,Activa,,2.1812600000000657,-75.66895999999997,1.0
+19,Santa Barbara de Pinto,1.1.1,Muelle Fluvial de Santa Bárbara de Pinto:,142,Muelle Fluvial Santa Bárbara de Pinto,Activa,,9.42497000000003,-74.70637499999998,1.0
+19,Santa Barbara de Pinto,1.1.1,Muelle Fluvial de Santa Bárbara de Pinto:,840,Muelle principal santa barbara de pinto,Inactiva,,9.420185392000064,-74.71072187699997,0.63
+19,Santa Barbara de Pinto,1.1.2,Embarcadero de la Vereda Tierra Grata:,298,Embarcadero Vereda Tierra Grata,Activa,,9.433520000000044,-74.73574999999994,1.0
+19,Santa Barbara de Pinto,1.1.2,Embarcadero de la Vereda Tierra Grata:,142,Muelle Fluvial Santa Bárbara de Pinto,Activa,,9.42497000000003,-74.70637499999998,0.51
+19,Santa Barbara de Pinto,1.1.2,Embarcadero de la Vereda Tierra Grata:,840,Muelle principal santa barbara de pinto,Inactiva,,9.420185392000064,-74.71072187699997,0.48
+19,Salamina,6.1.1,Embarcadero de Salamina:,843,Puerto de Salamina,Activa,,9.489863795000076,-74.79939374399999,1.0
+19,Salamina,6.1.1,Embarcadero de Salamina:,842,Puerto de Salamina,,,9.433845353000038,-74.73568872899995,1.0
+19,Salamina,6.1.1,Embarcadero de Salamina:,417,Embarcadero Salamina,Inactiva,,10.47625000000005,-74.80576699999995,1.0
+19,Salamina,6.1.2,Embarcadero Puerto de los Jhonsons,419,Puerto de los Jhonsons,Activa,,10.489620000000059,-74.79860599999995,1.0
+19,Pedraza,8.1.1,Embarcadero de Pedraza,784,Puerto de Pedraza,Activa,,10.188384691000067,-74.91804860299999,1.0
+19,Santa Marta,9.1.1,Bahía del Corregimiento de Taganga,779,Bahía de Santa Marta,Activa,,11.242352142000072,-74.21558078899994,0.46
+19,Santa Marta,9.1.2,Bahía del Distrito de Santa Marta,779,Bahía de Santa Marta,Activa,,11.242352142000072,-74.21558078899994,0.77
+19,Santa Marta,9.1.3,Bahía de Santa Marta,779,Bahía de Santa Marta,Activa,,11.242352142000072,-74.21558078899994,1.0
+20,Puerto Gaitán,1.3.1,Muelle de carga de Puerto Gaitán,23,Embarcadero de Puerto Gaitán,Activa,,4.3124332200000595,-72.07519950699998,0.57
+20,Puerto Gaitán,1.3.1,Muelle de carga de Puerto Gaitán,18,Muelle de Puerto Gaitán,Activa,,4.310820000000035,-72.07653999999997,0.57
+20,Puerto Gaitán,1.3.2,Muelle de pasajeros de Puerto Gaitán,23,Embarcadero de Puerto Gaitán,Activa,,4.3124332200000595,-72.07519950699998,0.52
+20,Puerto Gaitán,1.3.2,Muelle de pasajeros de Puerto Gaitán,18,Muelle de Puerto Gaitán,Activa,,4.310820000000035,-72.07653999999997,0.52
+20,Cabuyaro,2.1.1,Muelle Alterno y de Carga y Pasajeros de Cabuyaro,67,Muelle alterno de carga y pasajeros de cabuyaro,Activa,,4.281020000000069,-72.79384799999997,1.0
+20,Cabuyaro,2.1.2,Embarcadero de Cabuyaro,133,Embarcadero Cabuyaro,Inactiva,,4.265300000000025,-72.77692999999994,1.0
+20,Puerto López,3.3.1,Muelle Turístico de Puerto López,141,Muelle Fluvial Turístico Puerto López,Activa,,4.08558000000005,-72.95144999999997,0.72
+20,Puerto López,3.3.1,Muelle Turístico de Puerto López,140,Arrimadero Turístico del Municipio de Puerto López,Inactiva,,4.100300000000061,-72.93768799999998,0.54
+20,Puerto López,3.3.2,Muelle de carga la Banqueta,136,Muelle de Carga la Banqueta,Activa,,4.261940000000038,-72.77504799999997,1.0
+20,Puerto López,3.3.3,Muelle Expreso Ganadero,137,Muelle Expreso Ganadero,Inactiva,,4.103420000000028,-72.93724199999997,1.0
+20,Puerto López,3.3.4,Arrimadero de carga,139,Arrimadero de Carga Puerto López,Inactiva,,4.102755067000032,-72.93815791999998,0.74
+20,Puerto López,3.3.6,Arrimadero de turistas,574,Laguna La venturosa,Activa,,4.102103862000035,-72.96553115799998,1.0
+20,Puerto Lleras,4.2.1,Muelle los pescadores,193,Muelle los pescadores,Activa,,3.2702800000000707,-73.37794999999994,1.0
+20,Puerto Lleras,4.2.2,Puerto Chafurray,195,Puerto Chafurray - Puerto Lleras,Activa,,3.1468900000000417,-73.25064999999995,0.59
+20,Puerto Lleras,4.2.3,Embarcadero Quiebra Patas,260,Quiebra Patas - Puerto Lleras.,Activa,,3.21872365400003,-73.34346946999995,0.72
+20,Puerto Lleras,4.2.4,Puerto Nuevo,266,Puerto Nuevo - Puerto Lleras.,Activa,,3.1181100000000583,-73.23960999999997,0.54
+20,Fuente de Oro,5.1.1,Embarcadero Puerto Poveda,275,Puerto Poveda,Activa,,3.424220000000048,-73.63680999999997,1.0
+20,Fuente de Oro,5.1.2,"Embarcadero el Triunfo, Cooperativa",278,Embarcadero el Triunfo,Activa,,3.3849200000000224,-73.58818999999994,1.0
+20,Puerto Rico,6.1.1,Embarcadero el éxito,271,Embarcadero El Éxito,Activa,,2.9421400000000517,-73.21111869999999,1.0
+20,Puerto Rico,6.1.3,Puerto chispas,274,Puerto Chispas,Activa,,2.8235100000000557,-72.99337169999995,1.0
+20,Puerto Rico,6.1.4,Puerto Olivo,279,Puerto Olivo,Activa,,2.886600000000044,-73.21562249999994,1.0
+20,Puerto Rico,6.1.5,Puerto La Paz,280,Puerto La Paz,Activa,,2.8905800000000568,-73.21628829999997,1.0
+20,Puerto Rico,6.1.6,Puerto Principal Puerto Rico,181,Embarcadero del Municipio de Puerto Rico,Activa,,1.9098300000000563,-75.14999699999998,0.46
+20,Puerto Rico,6.1.7,Embarcadero las palmeras,282,Embarcadero Las Palmeras,Activa,,2.940050000000042,-73.21215589999997,1.0
+20,Puerto Concordia,7.1.1,Muelle Principal - Puerto Concordia,283,Muelle Principal- Puerto Concordia,Activa,,2.624090000000024,-72.76331399999998,1.0
+20,Puerto Concordia,7.1.1,Muelle Principal - Puerto Concordia,286,Puerto de Vehículos - Puerto Concordia,Activa,,2.622220000000027,-72.76316719999994,0.47
+20,Puerto Concordia,7.1.2,Puerto Arenales,882,Puerto Arenales,Activa,,2.3814271610000333,-72.46198792999996,1.0
+20,Puerto Concordia,7.1.2,Puerto Arenales,285,Puerto arenales - Puerto Concordia,Activa,,2.6373100000000704,-72.77245379999994,0.55
+20,Puerto Concordia,7.1.3,Puerto de vehículos,286,Puerto de Vehículos - Puerto Concordia,Activa,,2.622220000000027,-72.76316719999994,0.56
+20,Puerto Concordia,7.1.4,Puerto Pororio,288,Puerto Pororio,Activa,,2.8038100000000554,-72.82506666699999,1.0
+20,Puerto Concordia,7.1.5,Embarcadero el viso,289,Embarcadero El Viso,Activa,,2.6644300000000385,-72.76189999999997,1.0
+20,La Macarena,8.1.1,Muelle Puerto Inderena,117,PUERTO INDERENA,Activa,,2.185480000000041,-73.78942999999998,1.0
+20,La Macarena,8.1.3,Muelle Puerto Tigre,124,Muelle Puerto Tigre,Activa,,2.188544800000045,-73.78756999999996,1.0
+20,La Macarena,8.1.4,Muelle Puerto La Vorágine,174,Puerto la Vóragine,Activa,,2.185380000000066,-73.78667899999994,1.0
+20,La Macarena,8.1.5,Muelle Puerto Nuevo Horizonte,175,Puerto Nuevo Horizonte,Activa,,2.185805000000073,-73.78570999999994,1.0
+20,La Macarena,8.1.6,Centro Turístico Caño Piedra,176,Caño Piedra Centro Turístico,Inactiva,,2.1906700000000683,-73.82920599999994,1.0
+20,Mapiripán,9.1.1,Embarcadero Principal de Mapiripán,189,Embarcadero Principal Mapiripan,Activa,,2.8897100000000364,-72.13027699999998,1.0
+20,Mapiripán,9.1.2,Embarcadero agrícola de Mapiripán,241,Segundo Embarcadero Agrícola de Mapiripán,Activa,,2.8895710000000463,-72.12955999999997,0.73
+21,Barbacoas,3.1.1,Embarcadero Paso Grande,197,Embarcadero Paso Grande,Inactiva,,1.672390000000064,-78.14240599999994,1.0
+21,Tumaco,4.1.14,Muelle del Instituto Departamental de Salud de Nariño o “Malaria”,719,Muelle del Instituto Departamental de Salud de Nariño o “Malaria”,Activa,,1.8041810000000282,-78.77181303399993,1.0
+23,Mocoa,1.3.1,Muelle Puerto Limón,503,PUERTO LIMON,Activa,,1.0270799990000228,-76.53701445799999,1.0
