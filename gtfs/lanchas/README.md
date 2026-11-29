@@ -1,8 +1,10 @@
+# Lancha-feeds (statisch)
+
 Bijgewerkte versies van drie lancha-feeds van ColombiaInfo (planner.colombiainfo.org, 2022). De oorspronkelijke feeds waren verlopen (calendar tot 31-12-2025).
 
 **Geldigheid:** 1 december 2026 t/m 31 december 2027 · feed_version `2026-11-29`
 
-> ⚠️ Pre-release: deze feeds zijn nog niet door de MobilityData GTFS-validator gehaald. Een eigen controle (verwijzingen tussen bestanden, tijdsvolgorde, shape-eindpunten bij haltes) gaf geen fouten. Tijden komen uit reisgidsen en boekingssites, niet van de vervoerders zelf; boten vertrekken vaak pas als ze vol zijn. Let op: dit zijn maritieme diensten, buiten de fluviale scope van deze repo.
+> ⚠️ Voorlopig: deze feeds zijn nog niet door de MobilityData GTFS-validator gehaald. Een eigen controle (verwijzingen tussen bestanden, tijdsvolgorde, shape-eindpunten bij haltes) gaf geen fouten. Tijden komen uit reisgidsen en boekingssites, niet van de vervoerders zelf; boten vertrekken vaak pas als ze vol zijn. Let op: dit zijn maritieme diensten, buiten de fluviale scope van deze repo.
 
 ## Lancha_Taganga_Tayrona.gtfs.zip
 - route_type 1000 → 4; "Tyrona" → Tayrona; haltenamen verbeterd (Taganga muelle, Cabo San Juan del Guía).
