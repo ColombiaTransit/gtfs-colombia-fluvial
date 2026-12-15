@@ -2,7 +2,7 @@
 
 Statische GTFS-feeds voor boten in Colombia: drie maritieme lancha-diensten, drie rivierdiensten (chalupa's) en de kabelponten (planchones) van Montería. De zips zijn direct bruikbaar; de scripts in deze map bouwen ze opnieuw.
 
-**Geldigheid:** alle feeds 1 december 2026 t/m 31 december 2027 · `feed_version` `2026-11-29` · tijdzone `America/Bogota` · route_type 4 (veerboot).
+**Geldigheid:** bestaande statische feeds 1 december 2026 t/m 31 december 2027 · `feed_version` `2026-11-29` · tijdzone `America/Bogota` · route_type 4 (veerboot). Businú wordt per build gegenereerd met drie maanden geldigheid.
 
 > ⚠️ **Validatie:** elke wijziging in `gtfs/` wordt door de MobilityData GTFS-validator gehaald (workflow `gtfs-validate-release.yml`). Daarnaast is er een eigen controle (unieke id's, verwijzingen tussen bestanden, tijdsvolgorde, shape-eindpunten bij haltes). Geen enkele dienstregeling komt rechtstreeks van een vervoerder. Boten vertrekken in de praktijk vaak pas als ze vol zijn.
 
@@ -13,6 +13,7 @@ Statische GTFS-feeds voor boten in Colombia: drie maritieme lancha-diensten, dri
 | `Lancha_Taganga_Tayrona.gtfs.zip` | Santa Marta – Parque Tayrona | maritiem | 1 | 2 | 2 | – | reisgidsen, boekingssites |
 | `Lancha_Cartagena_Isla_Grande.gtfs.zip` | Cartagena – Islas del Rosario | maritiem | 1 | 3 | 3 | ✓ | boekingssites (2025–2026) |
 | `Lancha_Tolu_Rincon_Mucura.gtfs.zip` | Golfo de Morrosquillo – San Bernardo | maritiem | 3 | 7 | 4 | ✓ | reisgids, hotel (2026) |
+| `Businu_Monteria.gtfs.zip` | Río Sinú, Montería | fluviaal (rivierbus) | 1 | 12 | 3 | gratis | gepubliceerde afvaarten; geschatte vaartijden |
 | `Planchones_Monteria.gtfs.zip` | Río Sinú, Montería | fluviaal (kabelpont) | 14 | 56 | 28 | – | frequentie (elke 5 min), deels aangenomen |
 | `Lancha_Leticia_Puerto_Narino.gtfs.zip` | Amazone | fluviaal | 1 | 6 | 2 | – | makelaar (2026) |
 | `Lancha_Barrancabermeja.gtfs.zip` | Magdalena Medio | fluviaal | 15 | 41 | 11 | – | vergunningen Supertransporte (zonder datum) |
@@ -27,6 +28,7 @@ Alle scripts met `python3 -I`, vanuit de root van de repo.
 | Feed | Script | Invoer |
 |---|---|---|
 | Taganga, Cartagena, Tolú | `enrich.py <feeds_dir> <out_dir>` | de uitgepakte ColombiaInfo-feeds (2022), niet in de repo |
+| Businú | `build_businu.py <out_dir>` | eigen Overpass, Supertransporte object 426 als referentie; zie [bronnen](../../research/discoveries/businu-monteria.md) |
 | Planchones | `planchon_landings.py <overpass.json> <landings.json>` en `build_planchones.py <oude_feed_dir> <landings.json> <out_zip>` | ColombiaInfo-feed "Planchon" en een Overpass-export van straten en rivier in Montería |
 | Leticia – Puerto Nariño | `build_leticia.py <out_zip>` | `data/processed/supertransporte/` |
 | Barrancabermeja | `build_barrancabermeja.py <out_zip>` | `data/processed/supertransporte/`, `research/generated/candidate_routes.csv` |
@@ -34,9 +36,9 @@ Alle scripts met `python3 -I`, vanuit de root van de repo.
 
 ## Validatie en releases
 
-De workflow `.github/workflows/gtfs-validate-release.yml` haalt de nieuwste MobilityData GTFS-validator op en valideert alle zips in deze map met `scripts/validate_gtfs.py`.
+De workflow `.github/workflows/gtfs-validate-release.yml` haalt de nieuwste MobilityData GTFS-validator op en genereert Businú, verzamelt de bestaande zips en valideert alle acht feeds met `scripts/validate_gtfs.py`.
 - **Pull request:** alleen validatie. De samenvatting staat op de jobpagina; de volledige rapporten (report.html per feed) staan bij de run als artifact `gtfs-validation`.
-- **Push naar main of handmatig starten:** als geen enkele feed een ERROR heeft, publiceert de workflow een release `gtfs-<datum>-<run>` met alle zips, de validatierapporten en de samenvatting. Waarschuwingen houden een release niet tegen.
+- **Push naar main of handmatig starten:** als geen enkele feed een ERROR heeft, publiceert de workflow een release `gtfs-<datum>-<run>` met alle exact gevalideerde zips (inclusief Businú), de validatierapporten en de samenvatting. Waarschuwingen houden een release niet tegen.
 - Heeft één feed een ERROR, dan komt er geen release.
 
 ## Afspraken

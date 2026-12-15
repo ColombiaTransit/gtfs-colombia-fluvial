@@ -2,7 +2,7 @@
 
 Run from repository root: OVERPASS_URL=... python gtfs/lanchas/build_businu.py out/businu
 Dependencies: shapely, holidays. Optional --osm-json for reproducible offline rebuild.
-No automatic publishing: address-derived landings and travel times require review.
+Published via the main fluvial workflow after validation; geometry and times remain provisional.
 """
 import argparse
 import csv
@@ -14,6 +14,10 @@ import re
 import unicodedata
 import zipfile
 from pathlib import Path
+from datetime import date
+from calendar import monthrange
+from zoneinfo import ZoneInfo
+from datetime import datetime
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
@@ -22,7 +26,14 @@ from shapely.geometry import LineString, Point, mapping
 from shapely.ops import linemerge, nearest_points, substring, unary_union, polygonize
 
 ROOT = Path(__file__).resolve().parents[2]
-START, END = "20261214", "20270314"
+def validity():
+    start = max(date(2026, 12, 14), datetime.now(ZoneInfo("America/Bogota")).date())
+    year, month = divmod(start.year * 12 + start.month - 1 + 3, 12)
+    month += 1
+    end = date(year, month, min(start.day, monthrange(year, month)[1]))
+    return start.strftime("%Y%m%d"), end.strftime("%Y%m%d")
+
+START, END = validity()
 LAT0, LON0 = 8.76, -75.89
 SX = 111320 * math.cos(math.radians(LAT0))
 SY = 110574
@@ -186,7 +197,7 @@ def build(out, stops, legs, lengths):
       "stops.txt":[["stop_id","stop_name","stop_desc","stop_lat","stop_lon"]],
       "routes.txt":[["route_id","agency_id","route_short_name","route_long_name","route_type","route_desc"],
                     ["BUSINU-1","BUSINU","Businú","Centro Verde – Rancho Grande",4,"Servicio gratuito inicialmente. Pase de abordar requerido. Tiempos intermedios estimados."]],
-      "trips.txt":[["route_id","service_id","trip_id","trip_headsign","direction_id","shape_id"]],
+      "trips.txt":[["route_id","service_id","trip_id","trip_headsign","direction_id","shape_id","bikes_allowed"]],
       "stop_times.txt":[["trip_id","arrival_time","departure_time","stop_id","stop_sequence","timepoint"]],
       "shapes.txt":[["shape_id","shape_pt_lat","shape_pt_lon","shape_pt_sequence"]],
       "calendar.txt":[["service_id","monday","tuesday","wednesday","thursday","friday","saturday","sunday","start_date","end_date"],
@@ -194,14 +205,14 @@ def build(out, stops, legs, lengths):
       "calendar_dates.txt":[["service_id","date","exception_type"]],
       "fare_attributes.txt":[["fare_id","price","currency_type","payment_method","transfers","agency_id"],
                              ["FREE",0,"COP",0,"","BUSINU"]],
-      "feed_info.txt":[["feed_publisher_name","feed_publisher_url","feed_lang","feed_start_date","feed_end_date","feed_version"],
-                       ["ColombiaTransit","https://colombiatransit.co/","es",START,END,"2026-12-15-provisional"]],
+      "feed_info.txt":[["feed_publisher_name","feed_publisher_url","feed_lang","feed_start_date","feed_end_date","feed_version","feed_contact_url"],
+                       ["ColombiaTransit","https://colombiatransit.co/","es",START,END,START+"-provisional","https://github.com/ColombiaTransit/gtfs-colombia-fluvial/issues"]],
     }
     for s in stops:
         lon,lat=s["coordinates"]
         tables["stops.txt"].append([s["id"],s["name"],s["address"],lat,lon])
     # Holiday closure is a conservative assumption until confirmed.
-    for day in sorted(holidays.country_holidays("CO",years=[2026,2027])):
+    for day in sorted(holidays.country_holidays("CO",years=range(int(START[:4]),int(END[:4])+1))):
         ds=day.strftime("%Y%m%d")
         if START<=ds<=END and day.weekday()<5:
             tables["calendar_dates.txt"].append(["WK",ds,2])
@@ -215,7 +226,7 @@ def build(out, stops, legs, lengths):
             tables["shapes.txt"].append([f"BUSINU-{direction}",lat,lon,seq])
         for dep in DEPS:
             tid=f"BUSINU-{direction}-{fmt(dep)[:5].replace(':','')}"
-            tables["trips.txt"].append(["BUSINU-1","WK",tid,ordered[-1]["name"],direction,f"BUSINU-{direction}"])
+            tables["trips.txt"].append(["BUSINU-1","WK",tid,ordered[-1]["name"],direction,f"BUSINU-{direction}",1])
             for i,(arr,leave) in enumerate([(dep,dep),(dep+offset,dep+offset+DWELL),(dep+DURATION,dep+DURATION)]):
                 tables["stop_times.txt"].append([tid,fmt(arr),fmt(leave),ordered[i]["id"],i+1,1 if i==0 else 0])
     assert len(tables["trips.txt"])==13 and len(tables["stop_times.txt"])==37
@@ -240,7 +251,8 @@ def main():
     features.append({"type":"Feature","properties":{"name":"Businú – provisional OSM geometry"},"geometry":{"type":"LineString","coordinates":legs[0]+legs[1][1:]}})
     (args.out/"businu.geojson").write_text(json.dumps({"type":"FeatureCollection","features":features},ensure_ascii=False,indent=2))
     build(args.out,stops,legs,lengths)
-    print("Candidate: 3 stops, 1 route, 12 trips; inspect geometry_review.json before publishing.")
+    print("Businu: 3 stops, 1 route, 12 trips; provisional geometry and travel times.")
+    print((args.out/"geometry_review.json").read_text())
 
 
 if __name__=="__main__":

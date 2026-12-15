@@ -1,5 +1,5 @@
 name: GTFS validate and release
-# Validates every GTFS zip in gtfs/lanchas/ with the MobilityData GTFS validator (latest release).
+# Builds Businu and validates it alongside every existing GTFS zip (MobilityData validator).
 # Pull requests: validation only. Push to main or manual run: when every feed has no ERROR,
 # a release is published with all zips and the validation summary attached.
 on:
@@ -25,6 +25,32 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Businu build dependencies
+        run: pip install 'shapely>=2.0,<3' 'holidays>=0.60,<1'
+      - name: Generate feeds
+        env:
+          OVERPASS_URL: ${{ secrets.OVERPASS_URL || vars.OVERPASS_URL }}
+        run: |
+          mkdir -p generated-feeds
+          cp gtfs/lanchas/*.zip generated-feeds/
+          python gtfs/lanchas/build_businu.py businu-review
+          cp businu-review/Businu_Monteria.gtfs.zip generated-feeds/
+      - name: Keep Businu geometry review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: businu-geometry-review
+          path: businu-review/
+          if-no-files-found: warn
+      - name: Keep exact generated feeds
+        uses: actions/upload-artifact@v4
+        with:
+          name: generated-gtfs
+          path: generated-feeds/*.zip
+          if-no-files-found: error
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -37,7 +63,7 @@ jobs:
           gh release view --repo MobilityData/gtfs-validator --json tagName --jq .tagName > validator-version.txt
           echo "Validator $(cat validator-version.txt)"
       - name: Validate all feeds
-        run: python3 scripts/validate_gtfs.py validator.jar gtfs/lanchas validation
+        run: python3 scripts/validate_gtfs.py validator.jar generated-feeds validation
       - name: Add summary to the job page
         if: always()
         run: |
@@ -64,6 +90,10 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: gtfs-validation
+      - uses: actions/download-artifact@v4
+        with:
+          name: generated-gtfs
+          path: generated-feeds
       - name: Publish release with all feeds
         env:
           GH_TOKEN: ${{ github.token }}
@@ -73,10 +103,12 @@ jobs:
             echo "Statische GTFS-feeds uit \`gtfs/lanchas/\` (commit ${GITHUB_SHA::7})."
             echo
             echo "Gevalideerd met de MobilityData GTFS-validator $(cat validator-version.txt): geen fouten."
+            echo "Businú: voorlopige halteposities en vaartijden; zie research/discoveries/businu-monteria.md."
+            echo
             echo "Aannames en bronnen per feed: \`gtfs/lanchas/README.md\`."
             echo
             cat validation/summary.md
           } > notes.md
           (cd validation && zip -qr ../validation-reports.zip . -x summary.md)
-          gh release create "$tag" gtfs/lanchas/*.zip validation-reports.zip \
+          gh release create "$tag" generated-feeds/*.zip validation-reports.zip \
             --title "GTFS-feeds $(date -u +%Y-%m-%d)" --notes-file notes.md --target "$GITHUB_SHA"

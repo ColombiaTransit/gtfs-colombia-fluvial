@@ -1,16 +1,6 @@
 name: Businu candidate GTFS
 on:
   workflow_dispatch:
-  pull_request:
-    paths:
-      - 'gtfs/lanchas/build_businu.py'
-      - 'research/discoveries/businu-monteria.md'
-      - '.github/workflows/businu-candidate.yml'
-  push:
-    branches: [main]
-    paths:
-      - 'gtfs/lanchas/build_businu.py'
-      - '.github/workflows/businu-candidate.yml'
 permissions:
   contents: read
 jobs:
